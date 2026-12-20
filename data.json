@@ -30,7 +30,8 @@
 "fin": "https://donate.ccf.org.tw/19/donation-funds/",
 "ar": "全國",
 "inv": "8585",
-"note": ""
+"note": "",
+"gd": null
 },
 {
 "n": "台灣世界展望會",
@@ -64,7 +65,8 @@
 "fin": "https://www.worldvision.org.tw/year-record",
 "ar": "全國",
 "inv": "7000",
-"note": ""
+"note": "",
+"gd": null
 },
 {
 "n": "財團法人中華民國兒童福利聯盟基金會",
@@ -97,7 +99,11 @@
 "fin": "https://www.children.org.tw/main/annual_achievement",
 "ar": "全國",
 "inv": "885521",
-"note": "官網未列立案字號，待以政府系統確認"
+"note": "官網未列立案字號，待以政府系統確認",
+"gd": {
+"u": "https://www.children.org.tw/joinus/material_collection",
+"s": "依近期需求清單捐（如新生兒尿布、罐頭調理包）；寄出前先填「我要捐贈」表單或聯繫，等回覆確認。不收貼身衣物、二手衣物玩偶、已拆封奶粉尿布。"
+}
 },
 {
 "n": "中華民國兒童癌症基金會",
@@ -130,7 +136,8 @@
 "fin": "https://www.ccfroc.org.tw/tw/Finance",
 "ar": "全國",
 "inv": "88888",
-"note": "官網未列立案字號，待以政府系統確認"
+"note": "官網未列立案字號，待以政府系統確認",
+"gd": null
 },
 {
 "n": "財團法人台灣早產兒基金會",
@@ -163,7 +170,8 @@
 "fin": "https://www.pbf.org.tw/society/financial-report",
 "ar": "全國",
 "inv": "1117",
-"note": "官網未列立案字號，待以政府系統確認"
+"note": "官網未列立案字號，待以政府系統確認",
+"gd": null
 },
 {
 "n": "弘道老人福利基金會",
@@ -196,7 +204,11 @@
 "fin": "https://www.hondao.org.tw/community/1",
 "ar": "全國",
 "inv": "590",
-"note": "官網未列立案字號，待以政府系統確認"
+"note": "官網未列立案字號，待以政府系統確認",
+"gd": {
+"u": "https://www.hondao.org.tw/donation/1",
+"s": "依各地區物資清冊捐贈，請先來電或填表，勿未聯繫就寄送；婉謝二手鞋襪、衣物及開封食品、尿布。附購買發票可開立載金額的捐物收據。"
+}
 },
 {
 "n": "天主教失智老人基金會",
@@ -228,7 +240,11 @@
 "fin": "https://www.cfad.org.tw/donate/46",
 "ar": "全國",
 "inv": "858",
-"note": "官網未列立案字號，待以政府系統確認"
+"note": "官網未列立案字號，待以政府系統確認",
+"gd": {
+"u": "https://www.cfad.org.tw/donate/45",
+"s": "有意捐物請先來電洽詢：(02)2332-0992 轉 123。"
+}
 },
 {
 "n": "財團法人伊甸社會福利基金會",
@@ -262,7 +278,8 @@
 "fin": "https://donations.eden.org.tw/form/Confidence.php",
 "ar": "全國",
 "inv": "25885",
-"note": ""
+"note": "",
+"gd": null
 },
 {
 "n": "勵馨基金會",
@@ -295,7 +312,11 @@
 "fin": "https://www.goh.org.tw/accountability/",
 "ar": "全國",
 "inv": "9118595",
-"note": "官網未列立案字號，待以政府系統確認"
+"note": "官網未列立案字號，待以政府系統確認",
+"gd": {
+"u": "https://www.goh.org.tw/resource-sharing-centers/",
+"s": "新北、台中、台南、高雄設有愛馨物資分享中心，常態募集罐頭、泡麵、米、油、奶粉、尿布等；出發前先看各中心最新募物訊息或來電確認。"
+}
 },
 {
 "n": "安寧照顧基金會",
@@ -327,7 +348,8 @@
 "fin": "https://www.hospice.org.tw/credit",
 "ar": "全國",
 "inv": "199",
-"note": "官網未列立案字號，待以政府系統確認"
+"note": "官網未列立案字號，待以政府系統確認",
+"gd": null
 },
 {
 "n": "財團法人創世社會福利基金會",
@@ -362,7 +384,8 @@
 "fin": "https://www.genesis.org.tw/contents/text?id=25",
 "ar": "全國",
 "inv": "919",
-"note": ""
+"note": "",
+"gd": null
 },
 {
 "n": "財團法人愛盲基金會",
@@ -394,7 +417,8 @@
 "fin": "https://www.tfb.org.tw/contents/text?id=221",
 "ar": "全國",
 "inv": "5880",
-"note": "官網未列立案字號，待以政府系統確認"
+"note": "官網未列立案字號，待以政府系統確認",
+"gd": null
 },
 {
 "n": "財團法人第一社會福利基金會",
@@ -428,7 +452,8 @@
 "fin": "https://www.diyi.org.tw/finacial/index",
 "ar": "全國",
 "inv": "51811",
-"note": "官網未列立案字號，待以政府系統確認"
+"note": "官網未列立案字號，待以政府系統確認",
+"gd": null
 },
 {
 "n": "財團法人人安社會福利慈善事業基金會",
@@ -460,7 +485,11 @@
 "fin": "https://homeless.org.tw/donate/credit",
 "ar": "全國",
 "inv": "918",
-"note": ""
+"note": "",
+"gd": {
+"u": "https://homeless.org.tw/news/event",
+"s": "各地平安站募集物資幫助街友，捐贈前先看官網「平安站需求」公告與捐贈物資懶人包。"
+}
 },
 {
 "n": "財團法人為台灣而教教育基金會",
@@ -492,7 +521,8 @@
 "fin": "https://www.teach4taiwan.org/finance/",
 "ar": "全國",
 "inv": "17747",
-"note": ""
+"note": "",
+"gd": null
 },
 {
 "n": "自然保育與環境資訊基金會",
@@ -524,7 +554,8 @@
 "fin": "",
 "ar": "全國",
 "inv": "1717930",
-"note": "官網未列立案字號，待以政府系統確認"
+"note": "官網未列立案字號，待以政府系統確認",
+"gd": null
 },
 {
 "n": "地球公民基金會",
@@ -556,7 +587,8 @@
 "fin": "https://www.cet-taiwan.org/donation_report",
 "ar": "全國",
 "inv": "8524",
-"note": "官網未列立案字號，待以政府系統確認"
+"note": "官網未列立案字號，待以政府系統確認",
+"gd": null
 },
 {
 "n": "財團法人董氏基金會",
@@ -588,7 +620,8 @@
 "fin": "https://www.jtf.org.tw/JTF12/info.asp",
 "ar": "全國",
 "inv": "531",
-"note": "官網捐款頁待補；官網未列立案字號，待以政府系統確認"
+"note": "官網捐款頁待補；官網未列立案字號，待以政府系統確認",
+"gd": null
 },
 {
 "n": "中華民國自閉症總會",
@@ -621,7 +654,11 @@
 "fin": "https://www.autism.org.tw/page.php?Keyid=48",
 "ar": "全國",
 "inv": "1577",
-"note": ""
+"note": "",
+"gd": {
+"u": "https://www.autism.org.tw/page.php?Keyid=45",
+"s": "官網列有目前需求物品（如垃圾袋），有物資請先聯絡：(02)2394-4258 分機 13；可開立捐物收據。"
+}
 },
 {
 "n": "社團法人台灣失智症協會",
@@ -655,7 +692,8 @@
 "fin": "https://www.tada2002.org.tw/Donate/Index/9",
 "ar": "全國",
 "inv": "5380",
-"note": ""
+"note": "",
+"gd": null
 },
 {
 "n": "中華民國老人福利推動聯盟",
@@ -688,7 +726,8 @@
 "fin": "https://www.oldpeople.org.tw/pop/rows/募款財務報告",
 "ar": "全國",
 "inv": "999",
-"note": ""
+"note": "",
+"gd": null
 },
 {
 "n": "社團法人國際生命線台灣總會",
@@ -721,7 +760,8 @@
 "fin": "",
 "ar": "全國",
 "inv": "1995",
-"note": ""
+"note": "",
+"gd": null
 },
 {
 "n": "中華民國紅十字會總會",
@@ -755,7 +795,8 @@
 "fin": "",
 "ar": "全國",
 "inv": "55135",
-"note": "官網捐款頁待補"
+"note": "官網捐款頁待補",
+"gd": null
 },
 {
 "n": "社團法人中華基督教救助協會",
@@ -789,7 +830,8 @@
 "fin": "",
 "ar": "全國",
 "inv": "51919",
-"note": "官網捐款頁待補"
+"note": "官網捐款頁待補",
+"gd": null
 },
 {
 "n": "社團法人台灣防暴聯盟",
@@ -823,7 +865,8 @@
 "fin": "",
 "ar": "全國",
 "inv": "",
-"note": ""
+"note": "",
+"gd": null
 },
 {
 "n": "中華社會福利聯合勸募協會",
@@ -859,7 +902,8 @@
 "fin": "https://www.unitedway.org.tw/Donate_General.aspx#768ca3b9-c491-4074-a291-8d14b9713630",
 "ar": "全國",
 "inv": "7505",
-"note": ""
+"note": "",
+"gd": null
 },
 {
 "n": "社團法人中華民國荒野保護協會",
@@ -893,7 +937,8 @@
 "fin": "",
 "ar": "全國",
 "inv": "8999",
-"note": "官網捐款頁待補"
+"note": "官網捐款頁待補",
+"gd": null
 },
 {
 "n": "台灣千里步道協會",
@@ -926,7 +971,8 @@
 "fin": "",
 "ar": "全國",
 "inv": "1000423",
-"note": ""
+"note": "",
+"gd": null
 },
 {
 "n": "社團法人台灣重新思考環境教育協會",
@@ -960,7 +1006,8 @@
 "fin": "https://rethinktw.org/category/annual-report/",
 "ar": "全國",
 "inv": "8787",
-"note": ""
+"note": "",
+"gd": null
 },
 {
 "n": "社團法人中華民國保護動物協會",
@@ -993,7 +1040,8 @@
 "fin": "https://www.apatw.org/page/719",
 "ar": "全國",
 "inv": "7299",
-"note": ""
+"note": "",
+"gd": null
 },
 {
 "n": "台灣之心愛護動物協會",
@@ -1026,7 +1074,8 @@
 "fin": "",
 "ar": "全國",
 "inv": "978",
-"note": "官網捐款頁待補"
+"note": "官網捐款頁待補",
+"gd": null
 },
 {
 "n": "台灣動物社會研究會",
@@ -1059,7 +1108,8 @@
 "fin": "https://www.east.org.tw/news?t=%E6%8D%90%E6%AC%BE%E5%BE%B5%E4%BF%A1",
 "ar": "全國",
 "inv": "677677",
-"note": "內政部名冊會址為新北市永和區，與官網地址不同"
+"note": "內政部名冊會址為新北市永和區，與官網地址不同",
+"gd": null
 },
 {
 "n": "中華民國關懷生命協會",
@@ -1092,7 +1142,8 @@
 "fin": "https://www.lca.org.tw/donate/credit",
 "ar": "全國",
 "inv": "7088",
-"note": ""
+"note": "",
+"gd": null
 },
 {
 "n": "社團法人台灣黑熊保育協會",
@@ -1125,7 +1176,8 @@
 "fin": "",
 "ar": "全國",
 "inv": "",
-"note": "內政部名冊會址為新北市板橋區，與官網地址不同"
+"note": "內政部名冊會址為新北市板橋區，與官網地址不同",
+"gd": null
 },
 {
 "n": "中華鯨豚協會",
@@ -1159,7 +1211,8 @@
 "fin": "https://www.whale.org.tw/portal_b1.php?owner_num=b1_622452&button_num=b1",
 "ar": "全國",
 "inv": "9977",
-"note": ""
+"note": "",
+"gd": null
 },
 {
 "n": "社團法人中華民國野鳥學會",
@@ -1192,7 +1245,8 @@
 "fin": "https://www.bird.org.tw/support/finance",
 "ar": "全國",
 "inv": "",
-"note": ""
+"note": "",
+"gd": null
 },
 {
 "n": "財團法人罕見疾病基金會",
@@ -1224,7 +1278,8 @@
 "fin": "",
 "ar": "全國",
 "inv": "9527",
-"note": ""
+"note": "",
+"gd": null
 },
 {
 "n": "財團法人均一平台教育基金會",
@@ -1258,7 +1313,8 @@
 "fin": "",
 "ar": "全國",
 "inv": "",
-"note": ""
+"note": "",
+"gd": null
 },
 {
 "n": "台灣展翅協會",
@@ -1293,7 +1349,8 @@
 "fin": "https://www.ecpat.org.tw/Donation.aspx?ID=69",
 "ar": "全國",
 "inv": "5218",
-"note": ""
+"note": "",
+"gd": null
 },
 {
 "n": "社團法人台灣防止虐待動物協會",
@@ -1327,7 +1384,11 @@
 "fin": "https://www.spca.org.tw/donate/donate-list/1",
 "ar": "全國",
 "inv": "1772",
-"note": ""
+"note": "",
+"gd": {
+"u": "https://www.spca.org.tw/donate/supplies",
+"s": "收犬貓用品與二手籠具等，頁面列有最缺物資與「暫不收」規格；不收已開封、過期的飼料、罐頭。捐贈前可先以 IG 私訊或 Email 確認。"
+}
 },
 {
 "n": "社團法人台灣搖尾巴友善動物協會",
@@ -1360,7 +1421,11 @@
 "fin": "https://www.tailwagging.org.tw/捐款徵信",
 "ar": "全國",
 "inv": "1118",
-"note": "地址取自內政部名冊"
+"note": "地址取自內政部名冊",
+"gd": {
+"u": "https://www.tailwagging.org.tw/捐贈物資",
+"s": "目前最缺罐罐、公狗尿布、飼料（小顆粒、熟齡或高齡犬）等，請先與協會聯繫。"
+}
 },
 {
 "n": "財團法人現代婦女教育基金會",
@@ -1394,7 +1459,8 @@
 "fin": "",
 "ar": "全國",
 "inv": "5238",
-"note": "地址取自 Benevity 公益平台資料，官網捐款頁待補；官網捐款頁待補；官網未列立案字號，待以政府系統確認"
+"note": "地址取自 Benevity 公益平台資料，官網捐款頁待補；官網捐款頁待補；官網未列立案字號，待以政府系統確認",
+"gd": null
 },
 {
 "n": "財團法人中華民國佛教慈濟慈善事業基金會",
@@ -1431,7 +1497,8 @@
 "fin": "https://www.tzuchi.org.tw/年度報告書",
 "ar": "全國",
 "inv": "779",
-"note": "地址為花蓮靜思堂；設立許可字號取自慈濟永續報告網站"
+"note": "地址為花蓮靜思堂；設立許可字號取自慈濟永續報告網站",
+"gd": null
 },
 {
 "n": "社團法人基隆市聾啞福利協進會",
@@ -1463,7 +1530,8 @@
 "fin": "https://www.kldeaf.artcom.tw/ap/sitemap2.aspx?bid=21",
 "ar": "基隆市",
 "inv": "",
-"note": "官網未列立案字號，待以政府系統確認"
+"note": "官網未列立案字號，待以政府系統確認",
+"gd": null
 },
 {
 "n": "社團法人基隆市肢體新生協會",
@@ -1495,7 +1563,8 @@
 "fin": "https://510.org.tw/credit-investment?agencyName=%E7%A4%BE%E5%9C%98%E6%B3%95%E4%BA%BA%E5%9F%BA%E9%9A%86%E5%B8%82%E8%82%A2%E9%AB%94%E6%96%B0%E7%94%9F%E5%8D%94%E6%9C%83",
 "ar": "基隆市",
 "inv": "",
-"note": "官網未列立案字號，待以政府系統確認"
+"note": "官網未列立案字號，待以政府系統確認",
+"gd": null
 },
 {
 "n": "財團法人桃園市私立脊髓損傷潛能發展中心",
@@ -1529,7 +1598,11 @@
 "fin": "",
 "ar": "全國",
 "inv": "518007",
-"note": "官網未列立案字號，待以政府系統確認"
+"note": "官網未列立案字號，待以政府系統確認",
+"gd": {
+"u": "https://www.scsrc.org.tw/show/m/4/s/52",
+"s": "官網刊登中心目前缺乏的設備或物品，捐贈實物可開立收據。"
+}
 },
 {
 "n": "社團法人新竹縣愛鄰社區關懷協會",
@@ -1563,7 +1636,8 @@
 "fin": "https://www.hc-ilink.org.tw/Download.aspx?tid=145",
 "ar": "新竹縣",
 "inv": "20520",
-"note": ""
+"note": "",
+"gd": null
 },
 {
 "n": "台灣石虎保育協會",
@@ -1597,7 +1671,8 @@
 "fin": "https://www.twlcat.org/%e6%8d%90%e6%ac%be%e5%be%b5%e4%bf%a1/",
 "ar": "全國",
 "inv": "94215",
-"note": ""
+"note": "",
+"gd": null
 },
 {
 "n": "財團法人彰化縣私立基督教喜樂保育院",
@@ -1630,7 +1705,11 @@
 "fin": "https://www.joyce929.org.tw/List.aspx?tid=147",
 "ar": "彰化縣",
 "inv": "5276",
-"note": "官網未列立案字號，待以政府系統確認"
+"note": "官網未列立案字號，待以政府系統確認",
+"gd": {
+"u": "https://www.joyce929.org.tw/List.aspx?tid=146",
+"s": "官網公告年度日常用品與設備需求明細，依清單捐贈。"
+}
 },
 {
 "n": "社團法人南投縣康復之友協會",
@@ -1663,7 +1742,8 @@
 "fin": "",
 "ar": "南投縣",
 "inv": "2422925",
-"note": ""
+"note": "",
+"gd": null
 },
 {
 "n": "財團法人天主教若瑟社會福利基金會",
@@ -1697,7 +1777,11 @@
 "fin": "https://www.jsswf.twmail.org/product_1439683.html",
 "ar": "雲林縣",
 "inv": "",
-"note": "官網未列立案字號，待以政府系統確認"
+"note": "官網未列立案字號，待以政府系統確認",
+"gd": {
+"u": "https://www.jsswf.twmail.org/product_1058538.html",
+"s": "官網列有物資需求；捐贈前請先聯繫 05-632-0026 洽談收據開立。"
+}
 },
 {
 "n": "財團法人嘉義市私立保康社會福利慈善事業基金會",
@@ -1730,7 +1814,11 @@
 "fin": "https://www.pkf.org.tw/financial/reports",
 "ar": "嘉義市",
 "inv": "1017",
-"note": "官網未列立案字號，待以政府系統確認"
+"note": "官網未列立案字號，待以政府系統確認",
+"gd": {
+"u": "https://www.pkf.org.tw/contents/things",
+"s": "官網列物資需求與數量；不在清單內的品項請先來信，確認後再捐，開立捐物收據。"
+}
 },
 {
 "n": "財團法人嘉義縣私立嘉惠教養院",
@@ -1763,7 +1851,11 @@
 "fin": "https://www.chiahui.artcom.tw/ap/sitemap2.aspx?bid=56",
 "ar": "嘉義縣",
 "inv": "2390069",
-"note": "官網未列立案字號，待以政府系統確認"
+"note": "官網未列立案字號，待以政府系統確認",
+"gd": {
+"u": "https://www.chiahui.artcom.tw/ap/cust_view.aspx?bid=96",
+"s": "官網列有物資需求，捐物每月公開徵信；聯絡電話 (05)239-0069。"
+}
 },
 {
 "n": "財團法人台南市私立天主教瑞復益智中心",
@@ -1795,7 +1887,11 @@
 "fin": "https://www.straphael.org.tw/donate/accountability",
 "ar": "台南市",
 "inv": "52088",
-"note": ""
+"note": "",
+"gd": {
+"u": "https://www.straphael.org.tw/donate/material-collection",
+"s": "可郵寄、親送或從購物網站訂購寄送，官網列常態與非常態需求物資，開立捐物收據。"
+}
 },
 {
 "n": "財團法人屏東縣私立迦南身心障礙養護院",
@@ -1827,7 +1923,11 @@
 "fin": "https://www.hellocanaan.com/web/about/about.jsp?cp_id=CP1702955646025",
 "ar": "屏東縣",
 "inv": "7707097",
-"note": "官網未列立案字號，待以政府系統確認"
+"note": "官網未列立案字號，待以政府系統確認",
+"gd": {
+"u": "https://www.hellocanaan.com/web/support/demand.jsp",
+"s": "官網列有物資需求（如肉鬆、魚罐頭、清潔用品），捐物公開徵信。"
+}
 },
 {
 "n": "財團法人蘭智社會福利基金會",
@@ -1857,7 +1957,11 @@
 "fin": "https://lan-chui.org.tw/財務與責信/勸募徵信/",
 "ar": "宜蘭縣",
 "inv": "96588",
-"note": "官網未列立案字號，待以政府系統確認"
+"note": "官網未列立案字號，待以政府系統確認",
+"gd": {
+"u": "https://lan-chui.org.tw/%e7%89%a9%e8%b3%87%e6%8d%90%e8%b4%88/",
+"s": "官網有募捐物資頁，列宜蘭各服務據點地址與電話，捐贈前可先洽詢。"
+}
 },
 {
 "n": "社團法人臺灣野灣野生動物保育協會",
@@ -1890,7 +1994,11 @@
 "fin": "",
 "ar": "全國",
 "inv": "7495",
-"note": ""
+"note": "",
+"gd": {
+"u": "https://www.wildonetaiwan.org/supplies",
+"s": "募集野生動物照護用的設備與物資；寄送前請先聯絡確認需求，可開立實物捐贈收據。"
+}
 },
 {
 "n": "財團法人台東縣私立牧心智能發展中心",
@@ -1922,7 +2030,11 @@
 "fin": "https://www.mindfarm.org.tw/OnePage.aspx?tid=142",
 "ar": "台東縣",
 "inv": "5257999",
-"note": ""
+"note": "",
+"gd": {
+"u": "https://www.mindfarm.org.tw/Download.aspx?tid=151",
+"s": "官網「捐物助牧心」頁提供捐物資訊下載。"
+}
 },
 {
 "n": "社團法人澎湖縣照顧服務協會",
@@ -1955,7 +2067,8 @@
 "fin": "https://www.phcs.artcom.tw/ap/cust_view.aspx?bid=1099",
 "ar": "澎湖縣",
 "inv": "9274927",
-"note": "官網未列立案字號，待以政府系統確認"
+"note": "官網未列立案字號，待以政府系統確認",
+"gd": null
 },
 {
 "n": "財團法人晨光社會福利基金會",
@@ -1987,7 +2100,8 @@
 "fin": "https://sunrise.oen.tw/donor-list",
 "ar": "金門縣",
 "inv": "900627",
-"note": "官網未列立案字號，待以政府系統確認"
+"note": "官網未列立案字號，待以政府系統確認",
+"gd": null
 },
 {
 "n": "社團法人連江縣身心障礙協會",
@@ -2017,7 +2131,8 @@
 "fin": "https://www.matsuphysical.artcom.tw/ap/cust_view.aspx?bid=39",
 "ar": "連江縣",
 "inv": "23023",
-"note": "官網未列立案字號，待以政府系統確認"
+"note": "官網未列立案字號，待以政府系統確認",
+"gd": null
 },
 {
 "n": "財團法人博幼社會福利基金會",
@@ -2051,7 +2166,8 @@
 "fin": "https://www.boyo.org.tw/boyoV2/credit_checks",
 "ar": "全國",
 "inv": "131",
-"note": ""
+"note": "",
+"gd": null
 },
 {
 "n": "財團法人陽光社會福利基金會",
@@ -2085,7 +2201,8 @@
 "fin": "https://www.sunshine.org.tw/donate/financial",
 "ar": "全國",
 "inv": "13579",
-"note": "官網未列立案字號，待以政府系統確認"
+"note": "官網未列立案字號，待以政府系統確認",
+"gd": null
 },
 {
 "n": "台灣路竹醫療和平會",
@@ -2121,7 +2238,8 @@
 "fin": "",
 "ar": "全國",
 "inv": "",
-"note": ""
+"note": "",
+"gd": null
 },
 {
 "n": "財團法人彭婉如文教基金會",
@@ -2156,7 +2274,8 @@
 "fin": "https://www.pwr.org.tw/donate",
 "ar": "全國",
 "inv": "",
-"note": "官網未列立案字號，待以政府系統確認"
+"note": "官網未列立案字號，待以政府系統確認",
+"gd": null
 },
 {
 "n": "社團法人中華民國快樂學習協會",
@@ -2190,7 +2309,11 @@
 "fin": "https://afterschool368.org/yearreport.php",
 "ar": "全國",
 "inv": "521171",
-"note": ""
+"note": "",
+"gd": {
+"u": "https://afterschool368.org/joinus3.php",
+"s": "線上填寫物資表單，由協會媒合到需要的課輔班，有需求才會聯繫您；運費自付。"
+}
 },
 {
 "n": "財團法人屏東縣私立基督教伯大尼之家",
@@ -2222,7 +2345,11 @@
 "fin": "",
 "ar": "屏東縣",
 "inv": "90061",
-"note": ""
+"note": "",
+"gd": {
+"u": "https://www.bethany-pt.org/product3.php?lid=1020101613_08546707A&sid=1020101613_112616887",
+"s": "每週更新物資需求（日用品、飼料等），可網購宅配；目前暫停衣物、包、鞋及文具類捐贈。"
+}
 },
 {
 "n": "財團法人屏東基督教勝利之家",
@@ -2257,7 +2384,11 @@
 "fin": "https://drive.google.com/drive/folders/1ED_XqQJDas8XEwVmU8RMOi1itwtQi68k",
 "ar": "屏東縣",
 "inv": "7366294",
-"note": "官網未列立案字號，待以政府系統確認"
+"note": "官網未列立案字號，待以政府系統確認",
+"gd": {
+"u": "https://www.vhome.org.tw/?page_id=943",
+"s": "官網列常備物資需求（如黏貼型成人尿布）與注意事項；大量捐贈請先聯繫，二手衣物以少量、七成新以上為原則。"
+}
 },
 {
 "n": "財團法人高雄市關愛社會福利慈善事業基金會",
@@ -2289,7 +2420,8 @@
 "fin": "https://kcf.org.tw/ndetail.php?cid=25",
 "ar": "高雄市",
 "inv": "7268",
-"note": ""
+"note": "",
+"gd": null
 },
 {
 "n": "財團法人天主教善牧社會福利基金會",
@@ -2324,7 +2456,11 @@
 "fin": "https://www.goodshepherd.org.tw/official/reports",
 "ar": "全國",
 "inv": "8835",
-"note": "官網未列立案字號，待以政府系統確認"
+"note": "官網未列立案字號，待以政府系統確認",
+"gd": {
+"u": "https://www.goodshepherd.org.tw/contents/things",
+"s": "官網定期刊登各單位物資需求，可開立捐物收據；不收二手衣物、鞋及布偶。"
+}
 },
 {
 "n": "社團法人舊鞋救命國際基督關懷協會",
@@ -2358,7 +2494,11 @@
 "fin": "https://www.step30.org/zh-hant/about/credit/8",
 "ar": "全國",
 "inv": "3030",
-"note": ""
+"note": "",
+"gd": {
+"u": "https://www.step30.org/join/readme",
+"s": "只在指定募集期間收舊鞋與輕薄舊衣，非募集期請勿寄送；內衣褲、襪子不收。"
+}
 },
 {
 "n": "財團法人黑潮海洋文教基金會",
@@ -2392,7 +2532,8 @@
 "fin": "https://www.kuroshio.org.tw/newsite/article02.php?class_subitem_id=369",
 "ar": "花蓮縣",
 "inv": "59427",
-"note": ""
+"note": "",
+"gd": null
 },
 {
 "n": "財團法人海洋公民基金會",
@@ -2424,7 +2565,8 @@
 "fin": "https://www.iocean.org.tw/about2/main.php?iid=6",
 "ar": "澎湖縣",
 "inv": "991",
-"note": "官網未列立案字號，待以政府系統確認"
+"note": "官網未列立案字號，待以政府系統確認",
+"gd": null
 },
 {
 "n": "財團法人瑪利亞社會福利基金會",
@@ -2459,7 +2601,11 @@
 "fin": "https://www.maria.org.tw/index.php?incfn=find.php",
 "ar": "全國",
 "inv": "880",
-"note": "立案字號取自 Yahoo 公益平台"
+"note": "立案字號取自 Yahoo 公益平台",
+"gd": {
+"u": "https://www.maria.org.tw/index.php?incfn=inc_stuff.php",
+"s": "官網列社會資源需求表（廚房膳食、日常用品、清潔用品等長期需求）。"
+}
 },
 {
 "n": "財團法人天主教華光社會福利基金會",
@@ -2489,7 +2635,11 @@
 "fin": "https://www.huakuangfamily.org.tw/contents/text?id=30",
 "ar": "新竹縣",
 "inv": "1251",
-"note": "官網未列立案字號，待以政府系統確認"
+"note": "官網未列立案字號，待以政府系統確認",
+"gd": {
+"u": "https://www.huakuangfamily.org.tw/contents/things",
+"s": "官網物資募集頁列有需求品項與數量。"
+}
 },
 {
 "n": "社團法人台灣泡泡龍病友協會",
@@ -2522,7 +2672,8 @@
 "fin": "https://www.eb.org.tw/捐款徵信",
 "ar": "全國",
 "inv": "92880",
-"note": "地址取自官網；內政部名冊會址為高雄市大社區"
+"note": "地址取自官網；內政部名冊會址為高雄市大社區",
+"gd": null
 },
 {
 "n": "財團法人苗栗縣私立幼安教養院",
@@ -2555,7 +2706,11 @@
 "fin": "https://www.yuan.org.tw/page/45",
 "ar": "苗栗縣",
 "inv": "2595",
-"note": ""
+"note": "",
+"gd": {
+"u": "https://www.yuan.org.tw/page/33",
+"s": "官網有物資捐贈頁；目前暫停二手物資及衣物捐贈。"
+}
 },
 {
 "n": "財團法人私立天主教中華聖母社會福利慈善事業基金會",
@@ -2589,7 +2744,8 @@
 "fin": "https://www.solc.org.tw/contents/accountability",
 "ar": "嘉義市",
 "inv": "365",
-"note": "官網未列立案字號，待以政府系統確認"
+"note": "官網未列立案字號，待以政府系統確認",
+"gd": null
 },
 {
 "n": "金門縣野生動物救援暨保育協會",
@@ -2621,7 +2777,11 @@
 "fin": "https://www.kwrca.org.tw/donate",
 "ar": "金門縣",
 "inv": "17905",
-"note": ""
+"note": "",
+"gd": {
+"u": "https://www.kwrca.org.tw/item-donation",
+"s": "收野生動物救傷用物資（飼料、尿布墊、毛巾等）；寄送前先聯絡確認需求，抵稅限全新物資。"
+}
 },
 {
 "n": "社團法人台灣全民食物銀行協會",
@@ -2655,7 +2815,11 @@
 "fin": "",
 "ar": "全國",
 "inv": "4545",
-"note": ""
+"note": "",
+"gd": {
+"u": "https://www.foodbank-taiwan.org.tw/no-waste",
+"s": "最需要罐頭、米、麵、油等食品與衛生紙、尿布等生活用品；可親送，郵寄或冷藏冷凍物資請先來電 (04)2378-0266。"
+}
 },
 {
 "n": "財團法人人禾環境倫理發展基金會",
@@ -2688,7 +2852,8 @@
 "fin": "https://eeft.org.tw/publicinfo/annualreport-2/",
 "ar": "全國",
 "inv": "1256",
-"note": "官網提供轉帳捐款，無線上刷卡"
+"note": "官網提供轉帳捐款，無線上刷卡",
+"gd": null
 },
 {
 "n": "社團法人高雄市野鳥學會",
@@ -2721,7 +2886,8 @@
 "fin": "",
 "ar": "高雄市",
 "inv": "2361086",
-"note": "官網未列立案字號，待以政府系統確認"
+"note": "官網未列立案字號，待以政府系統確認",
+"gd": null
 },
 {
 "n": "財團法人雲林縣私立信義育幼院",
@@ -2753,7 +2919,8 @@
 "fin": "https://www.xinyi.org.tw/load_page/get_credit_checking_page",
 "ar": "雲林縣",
 "inv": "5955836",
-"note": "官網提供轉帳與授權書捐款，無線上刷卡"
+"note": "官網提供轉帳與授權書捐款，無線上刷卡",
+"gd": null
 },
 {
 "n": "財團法人心路社會福利基金會",
@@ -2787,7 +2954,11 @@
 "fin": "https://www.syinlu.org.tw/society/financial_report",
 "ar": "全國",
 "inv": "876",
-"note": "官網未列立案字號，待以政府系統確認"
+"note": "官網未列立案字號，待以政府系統確認",
+"gd": {
+"u": "https://www.syinlu.org.tw/join/material_recruiting",
+"s": "官網列各據點物資需求；請先提供物品照片評估；家電需全新或八成新，不收已拆封衛生用品與二手衣物。"
+}
 },
 {
 "n": "財團法人華山社會福利慈善事業基金會",
@@ -2820,7 +2991,11 @@
 "fin": "https://www.elder.org.tw/contents/text?id=83",
 "ar": "全國",
 "inv": "111",
-"note": "官網未列立案字號，待以政府系統確認"
+"note": "官網未列立案字號，待以政府系統確認",
+"gd": {
+"u": "https://www.elder.org.tw/contents/things",
+"s": "官網列弱勢長輩所需物品，請先與各聯絡窗口聯繫。"
+}
 },
 {
 "n": "財團法人台灣癌症基金會",
@@ -2852,7 +3027,8 @@
 "fin": "https://www.canceraway.org.tw/doclist.php?keyid=125",
 "ar": "全國",
 "inv": "1799",
-"note": ""
+"note": "",
+"gd": null
 },
 {
 "n": "財團法人台北市婦女救援社會福利事業基金會",
@@ -2885,7 +3061,8 @@
 "fin": "",
 "ar": "全國",
 "inv": "8595",
-"note": "官網有線上捐款按鈕，但連結未能讀取；官網捐款頁待補；官網未列立案字號，待以政府系統確認"
+"note": "官網有線上捐款按鈕，但連結未能讀取；官網捐款頁待補；官網未列立案字號，待以政府系統確認",
+"gd": null
 },
 {
 "n": "社團法人台灣動物緊急救援推廣協會",
@@ -2918,7 +3095,8 @@
 "fin": "https://www.savedogs.org/index.php/FinancialReport",
 "ar": "全國",
 "inv": "0958",
-"note": ""
+"note": "",
+"gd": null
 },
 {
 "n": "社團法人台灣綠色公民行動聯盟協會",
@@ -2951,7 +3129,8 @@
 "fin": "https://gcaa.org.tw/about/annualreport/",
 "ar": "全國",
 "inv": "17685",
-"note": ""
+"note": "",
+"gd": null
 },
 {
 "n": "社團法人台灣導盲犬協會",
@@ -2985,7 +3164,8 @@
 "fin": "",
 "ar": "全國",
 "inv": "5299",
-"note": ""
+"note": "",
+"gd": null
 },
 {
 "n": "財團法人中華民國唐氏症基金會",
@@ -3017,7 +3197,8 @@
 "fin": "https://rocdown-syndrome.org.tw/download/2/1",
 "ar": "全國",
 "inv": "321",
-"note": "官網未列立案字號，待以政府系統確認"
+"note": "官網未列立案字號，待以政府系統確認",
+"gd": null
 },
 {
 "n": "財團法人肝病防治學術基金會",
@@ -3049,7 +3230,8 @@
 "fin": "",
 "ar": "全國",
 "inv": "583",
-"note": "地址官網寫「台北市公園路30-1號」，區名為推定；官網未列立案字號，待以政府系統確認"
+"note": "地址官網寫「台北市公園路30-1號」，區名為推定；官網未列立案字號，待以政府系統確認",
+"gd": null
 },
 {
 "n": "財團法人誠致教育基金會",
@@ -3082,7 +3264,8 @@
 "fin": "https://www.chengzhiedu.org/about/reports/annual-report/",
 "ar": "全國",
 "inv": "6161",
-"note": ""
+"note": "",
+"gd": null
 },
 {
 "n": "財團法人臺灣偏鄉兒童教育基金會",
@@ -3116,7 +3299,8 @@
 "fin": "",
 "ar": "全國",
 "inv": "365365",
-"note": "官網未列立案字號，待以政府系統確認"
+"note": "官網未列立案字號，待以政府系統確認",
+"gd": null
 },
 {
 "n": "社團法人台灣懷生相信動物協會",
@@ -3150,7 +3334,8 @@
 "fin": "https://www.faithforanimals.org.tw/list-of-donation",
 "ar": "全國",
 "inv": "3405",
-"note": "地址取自官網；內政部名冊會址為台北市大安區"
+"note": "地址取自官網；內政部名冊會址為台北市大安區",
+"gd": null
 },
 {
 "n": "中華民國搜救總隊",
@@ -3183,7 +3368,8 @@
 "fin": "https://www.rescue.org.tw/internal%20reports/Internal_cash.html",
 "ar": "全國",
 "inv": "",
-"note": "官網只提供劃撥、匯款等捐款方式；未列法人全名與立案字號；官網未列立案字號，待以政府系統確認"
+"note": "官網只提供劃撥、匯款等捐款方式；未列法人全名與立案字號；官網未列立案字號，待以政府系統確認",
+"gd": null
 },
 {
 "n": "社團法人台灣海洋環境教育推廣協會",
@@ -3216,7 +3402,8 @@
 "fin": "",
 "ar": "全國",
 "inv": "",
-"note": "地址取自官網；內政部名冊會址為新北市樹林區"
+"note": "地址取自官網；內政部名冊會址為新北市樹林區",
+"gd": null
 },
 {
 "n": "社團法人台灣環境保護聯盟",
@@ -3250,7 +3437,8 @@
 "fin": "https://tepu.org.tw/?page_id=6658",
 "ar": "全國",
 "inv": "456789",
-"note": ""
+"note": "",
+"gd": null
 },
 {
 "n": "社團法人台灣關愛之家協會",
@@ -3284,7 +3472,8 @@
 "fin": "",
 "ar": "全國",
 "inv": "25985",
-"note": "地址取自官網；內政部名冊會址為興隆路3段255巷"
+"note": "地址取自官網；內政部名冊會址為興隆路3段255巷",
+"gd": null
 },
 {
 "n": "社團法人台灣芒草心慈善協會",
@@ -3317,6 +3506,7 @@
 "fin": "",
 "ar": "全國",
 "inv": "9487",
-"note": "地址取自官網；內政部名冊會址為雅江街"
+"note": "地址取自官網；內政部名冊會址為雅江街",
+"gd": null
 }
 ]
