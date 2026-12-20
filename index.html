@@ -3,7 +3,7 @@
 <head>
 <link rel="artifact-thumbnail" href="thumb.png">
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-g1TarsSANASvwLE4AMUrVTds+dCm/kYU63ipC+GD9Ho='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-9HnZa3TabI25Yn/uU4sdRHJHnUq5ddtx8uxAdr2aT90='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="依服務對象找台灣公益團體：查證資料、捐款連結、發票愛心碼、物資需求，一張地圖看完。">
@@ -191,6 +191,7 @@ dt{color:var(--soft)}dd{margin:0;overflow-wrap:anywhere}
 .inv button{min-height:36px;padding:2px 14px;border-radius:999px;border:1px solid #c49f2e;background:none;color:light-dark(#8a6a12,#e9c46a);font-weight:700;cursor:pointer;font-size:13.5px}
 .fm.iv{background:#c49f2e}
 .fm.gd{background:#6b8e4e}
+.think{margin:4px 0 12px;padding:12px 14px;border-radius:14px;background:var(--chip);border:1px solid var(--line)}.think b{font-family:'Noto Serif TC',serif;color:var(--hot)}.think ol{margin:6px 0 0;padding-left:1.3em;display:grid;gap:6px;font-size:14px;line-height:1.6}.think li span{font-weight:700;margin-right:4px}.rot{margin:0 6px 8px;font-size:12.5px;color:var(--soft)}.fm.km{background:var(--hot)}
 .gdb{margin:4px 0 10px;padding:10px 14px;border-radius:14px;border:1.5px dashed #6b8e4e;background:light-dark(#f1f5ea,rgba(107,142,78,.1))}.gdb b{display:block;margin-bottom:4px}.gdb p{margin:0 0 6px;line-height:1.6}.gdb a{font-weight:600}
 .shbox[hidden]{display:none}
 .clu{cursor:pointer}
@@ -228,7 +229,7 @@ dt{color:var(--soft)}dd{margin:0;overflow-wrap:anywhere}
 <div class="row"><input type="search" id="q" placeholder="搜尋：狗、街友、癌症…" aria-label="搜尋團體"><button class="reco" id="recoBtn" type="button">幫我推薦</button><button class="ibtn" id="aboutBtn" type="button">關於</button></div>
 <div class="subs" id="subs" role="group" aria-label="細項"></div>
 <div class="flt"><select id="city" aria-label="縣市"><option value="">全部縣市</option></select><button type="button" class="tog" id="fPer" aria-pressed="false">有勸募許可</button><button type="button" class="tog" id="fFin" aria-pressed="false">財務公開</button><button type="button" class="tog" id="fInv" aria-pressed="false">可捐發票</button><button type="button" class="tog" id="fGd" aria-pressed="false">可捐物資</button></div>
-<div class="meta"><span id="sum"></span><select class="sort" id="sort" aria-label="排序"><option value="">預設排序</option><option value="city">依縣市分組</option><option value="cat">依服務對象分組</option><option value="new">最近新增</option></select><button type="button" id="reset">清除篩選</button></div>
+<div class="meta"><span id="sum"></span><select class="sort" id="sort" aria-label="排序"><option value="">每日輪換</option><option value="near">離我最近</option><option value="city">依縣市分組</option><option value="cat">依服務對象分組</option><option value="new">最近新增</option></select><button type="button" id="reset">清除篩選</button></div>
 </div>
 <div class="body" id="body"></div>
 </aside>
@@ -261,6 +262,11 @@ dt{color:var(--soft)}dd{margin:0;overflow-wrap:anywhere}
 
 <template id="about"><div class="about det">
 <button class="back" type="button" data-back>← 回到清單</button>
+<h2>為什麼做島嶼善行</h2>
+<p>我平常有捐款的習慣，但每次想支持一個議題，都會發現有好多機構在關注同一件事，不知道該選哪一個。所以做了這個網站，希望大家能更快找到符合自己價值觀的團體，也讓各個社福團體多一個被看見的地方。</p>
+<p>開始思考這件事，是因為聽了百靈果〈<a href="https://www.youtube.com/watch?v=TcbS-WQOok4&amp;t=2204s">聊聊社工</a>〉這一集。陳綢兒少家園的徐瑜說，他們不把太多資源放在募款行銷上。我才發現自己以前的捐款，幾乎都是看到宣傳才捐，卻很少真正了解錢用在哪裡。那些不打廣告、把錢都花在服務上的團體，可能就很少人看見。</p>
+<p>所以這裡的清單每天輪換順序，不看誰的宣傳多；每個團體都附上查證來源和財報連結。希望你捐款前，先好好認識想支持的團體，再做決定。</p>
+<p class="addr">網站由 AI 協助製作，作者不會寫程式，只有想法。有任何建議都歡迎來信。</p>
 <h2>申請收錄或更新資料</h2>
 <p>還沒收錄的公益團體，歡迎來信並附上立案證書或相關證明；已收錄的團體資料有變動，也請來信通知。</p>
 <p><a href="org/">全部團體列表（文字版）</a></p>
@@ -341,6 +347,14 @@ function zoomTo(g){const xs=g.map(o=>o.base[0]),ys=g.map(o=>o.base[1]);fitBox([d
 function fitBox(a,b,cap){const A=area(),w=Math.max(b[0]-a[0],1),h=Math.max(b[1]-a[1],1);
   const k=Math.min(cap||90,Math.max(K*1.5,Math.min(A.w/w,A.h/h)*.7,1));
   go(d3.zoomIdentity.translate(A.x+A.w/2-(a[0]+b[0])/2*k,A.y+A.h/2-(a[1]+b[1])/2*k).scale(k))}
+const today=()=>{const d=new Date();return d.getFullYear()*10000+(d.getMonth()+1)*100+d.getDate()};
+const hsh=(k,seed)=>{let h=(k+1)*2654435761^seed;h=Math.imul(h^(h>>>16),2246822507);h=Math.imul(h^(h>>>13),3266489909);return (h^(h>>>16))>>>0};
+const rotate=L=>{const sd=today();return [...L].sort((a,b)=>hsh(a.k,sd)-hsh(b.k,sd))};
+const dist=(p,q)=>{if(!q)return 1e9;const r=Math.PI/180,dLat=(q[1]-p[1])*r,dLon=(q[0]-p[0])*r;const a=Math.sin(dLat/2)**2+Math.cos(p[1]*r)*Math.cos(q[1]*r)*Math.sin(dLon/2)**2;return 12742*Math.asin(Math.sqrt(a))};
+function locate(){const m=$('sum');if(!navigator.geolocation){m.textContent='這個瀏覽器不支援定位';S.sort='';render();return}
+  m.textContent='正在取得你的位置…';
+  navigator.geolocation.getCurrentPosition(p=>{S.me=[p.coords.longitude,p.coords.latitude];S.sel=-1;S.view='list';render();$('sum').textContent+='（依距離排序，位置只在你的裝置上使用）'},
+   ()=>{S.sort='';render();$('sum').textContent='沒有取得位置權限，改回每日輪換。也可以用上方的縣市篩選。'},{timeout:10000,maximumAge:600000})}
 function list(){
   const L=D.filter(match);
   $('sum').textContent=`顯示 ${L.length} 個團體`;
@@ -348,15 +362,16 @@ function list(){
   const gov=D.filter(o=>o.reg||o.seq||o.per).length;
   const hello=fresh?`<div class="hello"><div class="hi">${ILL}<div><p class="hand">第一次來嗎？</p><h2>依你在乎的對象，找到值得支持的公益團體</h2></div></div>
    <div class="nums"><div><b>${D.length}</b>個公益團體</div><div><b>${CATS.length}</b>種服務對象</div><div><b>${gov}</b>個有政府字號可查</div></div>
-   <ol><li>點上方分類，或直接搜尋關鍵字</li><li>點地圖徽章或下方清單看介紹</li><li>從官網捐款頁直接捐款</li></ol><button class="lucky" type="button" data-lucky><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" style="fill:currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>不知道捐給誰？幫我挑一個</button><button class="lucky alt" type="button" data-wiz>回答 3 個問題，幫我推薦</button><button class="lucky alt" type="button" data-learn>第一次捐款？看捐款小教室</button></div>`:'';
+   <ol><li>點上方分類，或直接搜尋關鍵字</li><li>點地圖徽章或下方清單看介紹</li><li>先認識他們在做什麼、錢怎麼用，再從官網捐款</li></ol><button class="lucky" type="button" data-lucky><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" style="fill:currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>不知道捐給誰？幫我挑一個</button><button class="lucky alt" type="button" data-wiz>回答 3 個問題，幫我推薦</button><button class="lucky alt" type="button" data-learn>第一次捐款？看捐款小教室</button></div>`:'';
   const item=o=>`<button class="item" type="button" data-k="${o.k}"><span class="badge" style="background:${COL[o.c1[0]]}">${esc(o.c1[0][0])}</span><strong>${esc(short(o.n))}</strong><span>${esc((o.c2.join('・')||o.c1.join('・'))+'・'+o.city+o.town)}${o.fin?'<em class="fm">財務公開</em>':''}${o.inv?'<em class="fm iv">可捐發票</em>':''}${o.gd?'<em class="fm gd">可捐物資</em>':''}</span></button>`;
   let out='';
-  if(S.sort==='new')out=[...L].sort((a,b)=>b.k-a.k).map(item).join('');
+  if(S.sort==='near'&&S.me){const ds=o=>dist(S.me,o.ll);out=[...L].sort((a,b)=>ds(a)-ds(b)).map(o=>item(o).replace('</span></button>',`<em class="fm km">約 ${ds(o)<10?ds(o).toFixed(1):Math.round(ds(o))} 公里</em></span></button>`)).join('')}
+  else if(S.sort==='new')out=[...L].sort((a,b)=>b.k-a.k).map(item).join('');
   else if(S.sort==='city'||S.sort==='cat'){const key=S.sort==='city'?(o=>[o.city]):(o=>S.c1&&o.c1.includes(S.c1)?[S.c1]:[o.c1[0]]);
     const G=new Map();L.forEach(o=>key(o).forEach(g=>{if(!G.has(g))G.set(g,[]);G.get(g).push(o)}));
     const order=[...G.keys()].sort((a,b)=>S.sort==='cat'?CATS.findIndex(c=>c[0]===a)-CATS.findIndex(c=>c[0]===b):G.get(b).length-G.get(a).length);
     out=order.map(g=>`<div class="grp"><span>${esc(g)}</span><small>${G.get(g).length} 個</small></div>`+G.get(g).map(item).join('')).join('')}
-  else out=L.map(item).join('');
+  else out=`<p class="rot">清單順序每天輪換，讓每個團體都有一樣的機會被看見，不論他們花多少錢做宣傳。</p>`+rotate(L).map(item).join('');
   $('body').innerHTML=hello+(L.length?out:'<div class="empty">沒有符合的團體，試試清除篩選。</div>');
 }
 function detail(o){
@@ -369,6 +384,7 @@ function detail(o){
   <div class="cta">${o.d?`<a class="give" href="${url(o.d)}"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" style="fill:currentColor;margin-right:8px"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>前往捐款</a>`:''}<a class="site" href="${url(o.w)}">官網</a></div>
   <div class="cta2">${o.fin?`<a class="finl" href="${url(o.fin)}">查看財報／徵信</a>`:'<span class="nofin">官網上找不到財報或徵信頁</span>'}<button class="share" type="button" data-share="${o.k}">分享這個團體</button></div>
   ${o.inv?`<div class="inv"><span>發票愛心碼</span><b>${esc(o.inv)}</b><button type="button" data-inv="${esc(o.inv)}">複製</button><small id="invmsg">結帳時說「要捐發票」並報這組號碼，就能把發票捐給這個團體。</small></div>`:''}${o.gd?`<div class="gdb"><b>可以捐物資</b><p>${esc(o.gd.s)}</p><a href="${url(o.gd.u)}" target="_blank" rel="noopener">看官方物資需求 ↗</a><br><small>需求會變動，寄出前請先看官網最新公告或聯繫團體。</small></div>`:''}<div class="shbox" id="shbox" hidden><input id="shurl" readonly aria-label="分享連結"><span id="shmsg"></span></div>
+  <div class="think"><b>捐款前想一想</b><ol><li><span>他們在做什麼？</span>先讀一下官網的服務內容，看看是不是你認同的做法。</li><li><span>錢用在哪裡？</span>${o.fin?`可以看看他們公開的<a href="${url(o.fin)}">財報與徵信</a>。`:'官網上找不到財報，可以寫信或打電話詢問。'}</li><li><span>能不能去看看？</span>離你近的團體，可以參觀、當志工或直接詢問。捐款後你也是他們的支持者，你的關心能讓照顧變得更好。</li></ol></div>
   <dl>${rows.map(r=>`<dt>${r[0]}</dt><dd>${r[1]}</dd>`).join('')}</dl></div>`;
   $('body').scrollTop=0;
 }
@@ -490,11 +506,11 @@ $('q').addEventListener('input',e=>{S.q=e.target.value.trim();S.sel=-1;S.view='l
 $('city').addEventListener('change',e=>{S.city=e.target.value;S.sel=-1;S.view='list';render()});
 $('fPer').addEventListener('click',()=>{S.per=!S.per;S.sel=-1;S.view='list';render()});
 $('fFin').addEventListener('click',()=>{S.fin=!S.fin;S.sel=-1;S.view='list';render()});
-$('sort').addEventListener('change',e=>{S.sort=e.target.value;S.sel=-1;S.view='list';render()});
+$('sort').addEventListener('change',e=>{S.sort=e.target.value;S.sel=-1;S.view='list';if(S.sort==='near'&&!S.me){locate();return}render()});
 $('fInv').addEventListener('click',()=>{S.inv=!S.inv;S.sel=-1;S.view='list';render()});
 $('fGd').addEventListener('click',()=>{S.gd=!S.gd;S.sel=-1;S.view='list';render()});
 $('reset').addEventListener('click',()=>{Object.assign(S,{c1:'',c2:'',q:'',sel:-1,view:'list',city:'',per:false,fin:false,inv:false});$('q').value='';render();home()});
-$('aboutBtn').addEventListener('click',()=>{S.view='about';S.sel=-1;place();body()});
+$('aboutBtn').addEventListener('click',()=>{S.view='about';S.sel=-1;place();body();$('body').scrollTop=0});
 {const hs=[22,46,82];let i=1,y0=null,h0=0;const set=v=>document.documentElement.style.setProperty('--sheet',v+'vh');const g=$('grab'),p=$('panel');
  g.addEventListener('pointerdown',e=>{y0=e.clientY;h0=p.getBoundingClientRect().height;g.setPointerCapture(e.pointerId)});
  g.addEventListener('pointermove',e=>{if(y0==null)return;p.style.transition='none';set(Math.min(90,Math.max(14,(h0+y0-e.clientY)/innerHeight*100)))});
