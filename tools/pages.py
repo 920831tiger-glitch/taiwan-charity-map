@@ -4,7 +4,7 @@ Run from the repository root:  python3 tools/pages.py
 N is the row index in data.json, the same number used by the map's #org-N links."""
 import json, html, os, datetime
 
-BASE = 'https://920831tiger-glitch.github.io/taiwan-charity-map/'
+BASE = 'https://twislandgood.org/'
 D = json.load(open('data.json', encoding='utf-8'))
 TODAY = datetime.date.today().isoformat()
 os.makedirs('org', exist_ok=True)

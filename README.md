@@ -2,7 +2,7 @@
 
 依服務對象（兒少、長者、身障、動物……）找公益團體的互動地圖。每筆資料都附官方來源、捐款連結、勸募許可與發票愛心碼。
 
-- 網站：https://920831tiger-glitch.github.io/taiwan-charity-map/
+- 網站：https://twislandgood.org/
 - 資料：`data/taiwan_orgs.csv`
 - 網站檔案：`index.html`、`data.json`（由 `tools/build.py` → `tools/data2.py` 產生）、`counties.json`、`lib/`
 
