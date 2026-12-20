@@ -2,14 +2,16 @@
 <html lang="zh-Hant">
 <head>
 <link rel="artifact-thumbnail" href="thumb.png">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="依服務對象找台灣公益團體：查證資料、捐款連結、發票愛心碼、物資需求，一張地圖看完。">
 <meta property="og:title" content="台灣公益團體地圖">
 <meta property="og:description" content="依服務對象找公益團體：查證資料、捐款連結、發票愛心碼、物資需求，一張地圖看完。">
-<meta property="og:image" content="https://920831tiger-glitch.github.io/taiwan-charity-map/thumb.png">
+<meta property="og:image" content="https://920831tiger-glitch.github.io/taiwan-charity-map/thumb.jpg">
 <meta property="og:url" content="https://920831tiger-glitch.github.io/taiwan-charity-map/">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="https://920831tiger-glitch.github.io/taiwan-charity-map/">
 <title>台灣公益團體地圖</title>
 <meta name="claude:search" content="台灣公益團體地圖：全螢幕的台灣互動地圖，公益團體以服務對象上色的徽章標在所在鄉鎮區，可縮放拖曳、依分類與細項篩選、搜尋，點開看到簡介、捐款頁、立案字號與資料來源。大地色系、紙張質感的亮色主題與深巧克力色的暗色主題，類似捐款指南或公益團體名錄。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -208,6 +210,7 @@ dt{color:var(--soft)}dd{margin:0;overflow-wrap:anywhere}
 </style>
 </head>
 <body>
+<noscript><p style="padding:20px">這個地圖需要開啟 JavaScript。也可以看<a href="org/">全部團體列表（文字版）</a>。</p></noscript>
 <svg id="map" role="img" aria-label="台灣公益團體互動地圖"><g id="zg"><g id="cty"></g><g id="clab"></g><g id="pins"></g><g id="clu"></g></g></svg>
 <div id="load">地圖載入中…</div>
 
@@ -258,6 +261,7 @@ dt{color:var(--soft)}dd{margin:0;overflow-wrap:anywhere}
 <button class="back" type="button" data-back>← 回到清單</button>
 <h2>申請收錄或更新資料</h2>
 <p>還沒收錄的公益團體，歡迎來信並附上立案證書或相關證明；已收錄的團體資料有變動，也請來信通知。</p>
+<p><a href="org/">全部團體列表（文字版）</a></p>
 <p class="mail">聯絡信箱：設定中</p>
 <h2>資料怎麼查證</h2>
 <ul><li>協會比對內政部〈<a href="https://data.gov.tw/dataset/13603">全國性人民團體名冊</a>〉。</li>

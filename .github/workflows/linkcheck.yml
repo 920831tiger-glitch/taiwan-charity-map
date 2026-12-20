@@ -1,0 +1,20 @@
+name: 每月連結健檢
+on:
+  schedule:
+    - cron: '0 1 1 * *'   # 每月 1 日 09:00（台灣時間）
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: write
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - id: run
+        run: python3 tools/linkcheck.py
+      - name: 有失效連結時開一則 issue
+        if: steps.run.outputs.dead != '0'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh issue create --repo "$GITHUB_REPOSITORY" --title "連結健檢：$(date +%Y-%m) 有 ${{ steps.run.outputs.dead }} 個可能失效的連結" --body-file linkcheck.md
