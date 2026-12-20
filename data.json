@@ -3508,5 +3508,252 @@
 "inv": "9487",
 "note": "地址取自官網；內政部名冊會址為雅江街",
 "gd": null
+},
+{
+"n": "社團法人台灣動物輔助活動及治療協會",
+"t": "社團法人",
+"c1": [
+"動物",
+"身心障礙"
+],
+"c2": [
+"動物保護與救援"
+],
+"a": "台北市大安區信義路二段208號10樓",
+"city": "台北市",
+"town": "大安區",
+"ll": [
+121.5434,
+25.0269
+],
+"i": "台灣狗醫生：帶狗狗到機構做動物輔助活動與治療",
+"w": "https://www.doctordog.org.tw/",
+"d": "https://www.doctordog.org.tw/donations.php",
+"reg": "台內社字9035264號",
+"per": "",
+"seq": "609",
+"st": "已立案",
+"src": [
+"https://www.doctordog.org.tw/",
+"https://data.gov.tw/dataset/13603"
+],
+"v": "2026-12-20",
+"fin": "",
+"ar": "全國",
+"inv": "916",
+"note": "",
+"gd": null
+},
+{
+"n": "社團法人台灣流浪貓狗關懷協會",
+"t": "社團法人",
+"c1": [
+"動物"
+],
+"c2": [
+"狗園（流浪犬收容）",
+"流浪犬貓中途與認養"
+],
+"a": "台南市佳里區佳化里佳里興36號之5",
+"city": "台南市",
+"town": "佳里區",
+"ll": [
+120.1786,
+23.1671
+],
+"i": "推動「浪愛不流浪」計畫，支援弱勢貓狗園區",
+"w": "https://dogcat.org.tw/",
+"d": "https://dogcat.org.tw/donate/",
+"reg": "內政部台內團字第1100042444號函",
+"per": "衛部救字第1151363374號",
+"seq": "9620",
+"st": "已立案",
+"src": [
+"https://dogcat.org.tw/",
+"https://data.gov.tw/dataset/13603",
+"https://dogcat.org.tw/donate/"
+],
+"v": "2026-12-20",
+"fin": "",
+"ar": "台南市",
+"inv": "09958",
+"note": "官網列郵寄地址為佳里郵政信箱119號；地址取自內政部名冊",
+"gd": null
+},
+{
+"n": "社團法人台灣流浪動物救援協會",
+"t": "社團法人",
+"c1": [
+"動物"
+],
+"c2": [
+"動物保護與救援",
+"流浪犬貓中途與認養"
+],
+"a": "嘉義縣民雄鄉民溪路80號",
+"city": "嘉義縣",
+"town": "民雄鄉",
+"ll": [
+120.4443,
+23.5427
+],
+"i": "救援受傷流浪貓狗，提供醫療、照護與送養",
+"w": "https://thara.eoffering.org.tw/",
+"d": "https://thara.eoffering.org.tw/contents/project",
+"reg": "台內團字第1030302600號",
+"per": "",
+"seq": "2362",
+"st": "已立案",
+"src": [
+"https://thara.eoffering.org.tw/",
+"https://data.gov.tw/dataset/13603"
+],
+"v": "2026-12-20",
+"fin": "",
+"ar": "嘉義縣",
+"inv": "",
+"note": "地址取自官網；內政部名冊會址為民溪路82號",
+"gd": {
+"u": "https://thara.eoffering.org.tw/contents/things",
+"s": "官網有「贊助物品」頁，常募集飼料、罐頭等，可依頁面品項捐贈。"
+}
+},
+{
+"n": "台灣動物保護協進會",
+"t": "社團法人",
+"c1": [
+"動物"
+],
+"c2": [
+"狗園（流浪犬收容）"
+],
+"a": "台中市北屯區旅順路1段57號4樓之1",
+"city": "台中市",
+"town": "北屯區",
+"ll": [
+120.7361,
+24.1841
+],
+"i": "為流浪動物提供收容與保護",
+"w": "https://www.tapadogs.org.tw/",
+"d": "https://www.tapadogs.org.tw/modules/news/article.php?storyid=1",
+"reg": "",
+"per": "衛部救字第1141365196號",
+"seq": "986",
+"st": "已立案",
+"src": [
+"https://www.tapadogs.org.tw/",
+"https://data.gov.tw/dataset/13603"
+],
+"v": "2026-12-20",
+"fin": "",
+"ar": "台中市",
+"inv": "",
+"note": "官網未列地址，取自內政部名冊",
+"gd": null
+},
+{
+"n": "台灣動物不再流浪協會",
+"t": "社團法人",
+"c1": [
+"動物"
+],
+"c2": [
+"流浪犬貓中途與認養"
+],
+"a": "台北市信義區松勤街3號",
+"city": "台北市",
+"town": "信義區",
+"ll": [
+121.5716,
+25.0307
+],
+"i": "經營米克斯樂園認養中心，改變流浪動物的命運",
+"w": "https://mixdogcat.eoffering.org.tw/",
+"d": "https://mixdogcat.eoffering.org.tw/contents/project",
+"reg": "",
+"per": "",
+"seq": "1068",
+"st": "已立案",
+"src": [
+"https://mixdogcat.eoffering.org.tw/",
+"https://data.gov.tw/dataset/13603",
+"https://mixdogcat.eoffering.org.tw/contents/text?id=4"
+],
+"v": "2026-12-20",
+"fin": "",
+"ar": "全國",
+"inv": "599",
+"note": "地址取自捐款平台；內政部名冊會址為新北市汐止區",
+"gd": null
+},
+{
+"n": "社團法人台灣食物銀行聯合會",
+"t": "社團法人",
+"c1": [
+"弱勢家庭與貧困"
+],
+"c2": [
+"食物銀行與物資"
+],
+"a": "台中市東區東光園路177巷2號1樓",
+"city": "台中市",
+"town": "東區",
+"ll": [
+120.6971,
+24.1373
+],
+"i": "整合全台約 40 家食物銀行，協調食物捐贈與續食計畫",
+"w": "https://www.atf.tw/atf/",
+"d": "https://www.atf.tw/atf/",
+"reg": "",
+"per": "",
+"seq": "3450",
+"st": "已立案",
+"src": [
+"https://www.atf.tw/atf/",
+"https://data.gov.tw/dataset/13603"
+],
+"v": "2026-12-20",
+"fin": "",
+"ar": "全國",
+"inv": "5245",
+"note": "官網未列線上捐款頁，連結為官網首頁",
+"gd": null
+},
+{
+"n": "浪愛有家中途貓協會",
+"t": "社團法人",
+"c1": [
+"動物"
+],
+"c2": [
+"流浪犬貓中途與認養"
+],
+"a": "台中市霧峰區民生路236號1樓",
+"city": "台中市",
+"town": "霧峰區",
+"ll": [
+120.7201,
+24.0435
+],
+"i": "救助流浪貓，提供醫療、食物與中途庇護並協助送養",
+"w": "https://langelove.org/",
+"d": "https://langelove.org/shop/donation/",
+"reg": "",
+"per": "",
+"seq": "11305",
+"st": "已立案",
+"src": [
+"https://langelove.org/",
+"https://data.gov.tw/dataset/13603",
+"https://langelove.org/shop/donation/"
+],
+"v": "2026-12-20",
+"fin": "",
+"ar": "台中市",
+"inv": "94188",
+"note": "官網未列立案字號",
+"gd": null
 }
 ]
