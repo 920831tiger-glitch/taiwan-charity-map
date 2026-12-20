@@ -3,7 +3,7 @@
 <head>
 <link rel="artifact-thumbnail" href="thumb.png">
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-6RkIQ8Kjkah7iDBiosl20cegd+i+K7D2f8r/vsn++Lo='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-SqlQc/3lnA3qjG90hzQn/TzslP14BICv2TswxwlPghk='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="依服務對象找台灣公益團體：查證資料、捐款連結、發票愛心碼、物資需求，一張地圖看完。">
@@ -231,7 +231,7 @@ dt{color:var(--soft)}dd{margin:0;overflow-wrap:anywhere}
 <div class="head">
 <div class="row"><input type="search" id="q" placeholder="搜尋：狗、街友、癌症…" aria-label="搜尋團體"><button class="reco" id="recoBtn" type="button">幫我推薦</button><button class="ibtn" id="aboutBtn" type="button">關於</button></div>
 <div class="subs" id="subs" role="group" aria-label="細項"></div>
-<div class="flt"><select id="city" aria-label="縣市"><option value="">全部縣市</option></select><button type="button" class="tog" id="fPer" aria-pressed="false">有勸募許可</button><button type="button" class="tog" id="fFin" aria-pressed="false">財務公開</button><button type="button" class="tog" id="fInv" aria-pressed="false">可捐發票</button><button type="button" class="tog" id="fGd" aria-pressed="false">可捐物資</button></div>
+<div class="flt"><select id="city" aria-label="縣市"><option value="">全部縣市</option></select><select id="town" aria-label="鄉鎮區" hidden><option value="">全部區域</option></select><button type="button" class="tog" id="fPer" aria-pressed="false">有勸募許可</button><button type="button" class="tog" id="fFin" aria-pressed="false">財務公開</button><button type="button" class="tog" id="fInv" aria-pressed="false">可捐發票</button><button type="button" class="tog" id="fGd" aria-pressed="false">可捐物資</button></div>
 <div class="meta"><span id="sum"></span><select class="sort" id="sort" aria-label="排序"><option value="">每日輪換</option><option value="near">離我最近</option><option value="city">依縣市分組</option><option value="cat">依服務對象分組</option><option value="new">最近新增</option></select><button type="button" id="reset">清除篩選</button></div>
 </div>
 <div class="body" id="body"></div>
@@ -304,14 +304,14 @@ const $=i=>document.getElementById(i);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const url=u=>/^https?:\/\//.test(u)?esc(u):'#';
 const S={c1:'',c2:'',q:'',sel:-1,view:'list',city:'',per:false,fin:false,inv:false,gd:false,sort:''};
-try{const s=JSON.parse(localStorage.getItem('cmap2')||'{}');S.c1=s.c1||'';S.c2=s.c2||'';S.city=s.city||'';S.per=!!s.per;S.fin=!!s.fin;S.inv=!!s.inv;S.gd=!!s.gd}catch(e){}
+try{const s=JSON.parse(localStorage.getItem('cmap2')||'{}');S.c1=s.c1||'';S.c2=s.c2||'';S.city=s.city||'';S.town=s.town||'';S.per=!!s.per;S.fin=!!s.fin;S.inv=!!s.inv;S.gd=!!s.gd}catch(e){}
 let D=[],zoom,svg,pg,K=1,TW=null,TA=0,twLoading=false,PATH=null;
 const W0=1000,H0=1400;
 const BASE='https://claude.ai/artifact/Ln5Yk7aP1nfS1t6eBQDVxt';
 const setHash=k=>{try{if(k>=0)history.replaceState(null,'','#org-'+k);else history.replaceState(null,'',location.pathname+location.search)}catch(e){}};
 const fromHash=()=>{const m=/^#org-(\d+)$/.exec(location.hash);return m&&D[+m[1]]?+m[1]:-1};
 const short=n=>n.replace(/^(財團法人|社團法人)/,'');
-const match=o=>(!S.city||o.city===S.city)&&(!S.per||!!o.per)&&(!S.fin||!!o.fin)&&(!S.inv||!!o.inv)&&(!S.gd||!!o.gd)&&(!S.c1||o.c1.includes(S.c1))&&(!S.c2||o.c2.includes(S.c2))&&(!S.q||S.q.split(/\s+/).every(w=>[o.n,o.i,o.a,...o.c1,...o.c2].join(' ').includes(w)));
+const match=o=>(!S.city||o.city===S.city)&&(!S.town||o.town===S.town)&&(!S.per||!!o.per)&&(!S.fin||!!o.fin)&&(!S.inv||!!o.inv)&&(!S.gd||!!o.gd)&&(!S.c1||o.c1.includes(S.c1))&&(!S.c2||o.c2.includes(S.c2))&&(!S.q||S.q.split(/\s+/).every(w=>[o.n,o.i,o.a,...o.c1,...o.c2].join(' ').includes(w)));
 const mob=()=>innerWidth<=720;
 const reduce=()=>matchMedia('(prefers-reduced-motion: reduce)').matches;
 
@@ -370,7 +370,7 @@ function locate(){const m=$('sum');if(!navigator.geolocation){m.textContent='這
 function list(){
   const L=D.filter(match);
   $('sum').textContent=`顯示 ${L.length} 個團體`;
-  const fresh=!S.c1&&!S.q&&!S.city&&!S.per&&!S.fin&&!S.inv&&!S.gd;
+  const fresh=!S.c1&&!S.q&&!S.city&&!S.town&&!S.per&&!S.fin&&!S.inv&&!S.gd;
   const gov=D.filter(o=>o.reg||o.seq||o.per||o.tid).length;
   const hello=fresh?`<div class="hello"><div class="hi">${ILL}<div><p class="hand">第一次來嗎？</p><h2>依你在乎的對象，找到值得支持的公益團體</h2></div></div>
    ${spot()}<div class="nums"><div><b>${D.length}</b>個公益團體</div><div><b>${CATS.length}</b>種服務對象</div><div><b>${gov}</b>個有政府資料可查</div></div>
@@ -401,8 +401,17 @@ function detail(o){
   $('body').scrollTop=0;
 }
 function body(){if(S.view==='learn')$('body').innerHTML=$('learn').innerHTML;else if(S.view==='about')$('body').innerHTML=$('about').innerHTML;else if(S.sel>=0)detail(D[S.sel]);else list()}
-function flt(){$('city').value=S.city;$('fPer').setAttribute('aria-pressed',S.per);$('fFin').setAttribute('aria-pressed',S.fin);$('fInv').setAttribute('aria-pressed',S.inv);$('fGd').setAttribute('aria-pressed',S.gd);$('sort').value=S.sort}
-function render(){flt();setHash(S.view==='list'?S.sel:-1);try{localStorage.setItem('cmap2',JSON.stringify({c1:S.c1,c2:S.c2,city:S.city,per:S.per,fin:S.fin,inv:S.inv,gd:S.gd}))}catch(e){}
+function towns(){const t=$('town');if(!S.city){t.hidden=true;S.town='';return}
+  const L=D.filter(o=>o.city===S.city),T=[...new Set(L.map(o=>o.town))].filter(Boolean).sort((a,b)=>a.localeCompare(b,'zh-Hant'));
+  if(!T.includes(S.town))S.town='';
+  const key=S.city+'|'+T.join();if(t.dataset.key!==key){t.dataset.key=key;t.innerHTML='<option value="">全部區域</option>'+T.map(x=>`<option value="${esc(x)}">${esc(x)}（${L.filter(o=>o.town===x).length}）</option>`).join('')}
+  t.hidden=false;t.value=S.town}
+function zoomTo(c,t){if(!PATH)return;const norm=x=>x.replace(/臺/g,'台');
+  let f=t&&TW?TW.find(f=>norm(f.properties.c)===c&&f.properties.n===t):null;
+  if(!f&&c)f=d3.select('#cty').selectAll('path').data().find(f=>norm(f.properties.COUNTYNAME)===c);
+  if(f){const bb=PATH.bounds(f);fitBox(bb[0],bb[1],60)}}
+function flt(){$('city').value=S.city;towns();$('fPer').setAttribute('aria-pressed',S.per);$('fFin').setAttribute('aria-pressed',S.fin);$('fInv').setAttribute('aria-pressed',S.inv);$('fGd').setAttribute('aria-pressed',S.gd);$('sort').value=S.sort}
+function render(){flt();setHash(S.view==='list'?S.sel:-1);try{localStorage.setItem('cmap2',JSON.stringify({c1:S.c1,c2:S.c2,city:S.city,town:S.town,per:S.per,fin:S.fin,inv:S.inv,gd:S.gd}))}catch(e){}
   tabs();subs();place();body();$('sum').textContent=`顯示 ${D.filter(match).length} 個團體`}
 
 function area(){const w=innerWidth,h=innerHeight;
@@ -517,13 +526,14 @@ $('body').addEventListener('click',e=>{
   if(e.target.closest('[data-back]')){S.sel=-1;S.view='list';render();return}
   const it=e.target.closest('.item');if(it){const o=D[+it.dataset.k];S.sel=o.k;render();fly(o)}});
 $('q').addEventListener('input',e=>{S.q=e.target.value.trim();S.sel=-1;S.view='list';place();list()});
-$('city').addEventListener('change',e=>{S.city=e.target.value;S.sel=-1;S.view='list';render()});
+$('city').addEventListener('change',e=>{S.city=e.target.value;S.town='';S.sel=-1;S.view='list';render();zoomTo(S.city,'')});
+$('town').addEventListener('change',e=>{S.town=e.target.value;S.sel=-1;S.view='list';render();zoomTo(S.city,S.town)});
 $('fPer').addEventListener('click',()=>{S.per=!S.per;S.sel=-1;S.view='list';render()});
 $('fFin').addEventListener('click',()=>{S.fin=!S.fin;S.sel=-1;S.view='list';render()});
 $('sort').addEventListener('change',e=>{S.sort=e.target.value;S.sel=-1;S.view='list';if(S.sort==='near'&&!S.me){locate();return}render()});
 $('fInv').addEventListener('click',()=>{S.inv=!S.inv;S.sel=-1;S.view='list';render()});
 $('fGd').addEventListener('click',()=>{S.gd=!S.gd;S.sel=-1;S.view='list';render()});
-$('reset').addEventListener('click',()=>{Object.assign(S,{c1:'',c2:'',q:'',sel:-1,view:'list',city:'',per:false,fin:false,inv:false});$('q').value='';render();home()});
+$('reset').addEventListener('click',()=>{Object.assign(S,{c1:'',c2:'',q:'',sel:-1,view:'list',city:'',town:'',per:false,fin:false,inv:false,gd:false});$('q').value='';render();home()});
 $('aboutBtn').addEventListener('click',()=>{S.view='about';S.sel=-1;place();body();$('body').scrollTop=0});
 {const hs=[22,46,82];let i=1,y0=null,h0=0;const set=v=>document.documentElement.style.setProperty('--sheet',v+'vh');const g=$('grab'),p=$('panel');
  g.addEventListener('pointerdown',e=>{y0=e.clientY;h0=p.getBoundingClientRect().height;g.setPointerCapture(e.pointerId)});
