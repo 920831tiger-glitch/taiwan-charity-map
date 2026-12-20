@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<link rel="artifact-thumbnail" href="thumb.png">
+<meta property="og:title" content="台灣公益團體地圖">
+<meta property="og:description" content="依服務對象找公益團體：查證資料、捐款連結、發票愛心碼，一張地圖看完。">
+<meta property="og:image" content="https://920831tiger-glitch.github.io/taiwan-charity-map/thumb.png">
+<meta property="og:url" content="https://920831tiger-glitch.github.io/taiwan-charity-map/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>台灣公益團體地圖</title>
+<meta name="claude:search" content="台灣公益團體地圖：全螢幕的台灣互動地圖，公益團體以服務對象上色的徽章標在所在鄉鎮區，可縮放拖曳、依分類與細項篩選、搜尋，點開看到簡介、捐款頁、立案字號與資料來源。大地色系、紙張質感的亮色主題與深巧克力色的暗色主題，類似捐款指南或公益團體名錄。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Noto+Serif+TC:wght@700;900&family=LXGW+WenKai+TC:wght@400&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--sea:light-dark(#e8d8c4,#24170d);--sea2:light-dark(#efe3d1,#2f1f13);
+--land:light-dark(#fbf6ec,#3b2617);--edge:light-dark(#a0522d,#c49f2e);
+--ink:light-dark(#3b2617,#f5ede0);--soft:light-dark(#7f776d,#c4a882);
+--glass:light-dark(rgba(251,246,236,.96),rgba(47,31,19,.94));--line:light-dark(#e3d3bc,rgba(196,159,46,.25));
+--plaque:light-dark(#3b2617,#f5ede0);--plaqueInk:light-dark(#f5ede0,#3b2617);--plaqueRim:light-dark(#bc5e2b,#bc5e2b);
+--chip:light-dark(#fffaf2,rgba(245,237,224,.06));--hot:#bc5e2b;--hm:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12%2021.35l-1.45-1.32C5.4%2015.36%202%2012.28%202%208.5%202%205.42%204.42%203%207.5%203c1.74%200%203.41.81%204.5%202.09C13.09%203.81%2014.76%203%2016.5%203%2019.58%203%2022%205.42%2022%208.5c0%203.78-3.4%206.86-8.55%2011.54L12%2021.35z'/%3E%3C/svg%3E");--glow:none;
+--noise:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .29 0 0 0 0 .21 0 0 0 0 .16 0 0 0 .09 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--sea);color:var(--ink);font:16px/1.55 "Noto Sans TC",system-ui,sans-serif;overflow:hidden}
+a{color:inherit}
+button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid #e9c46a;outline-offset:2px}
+#map{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:none;cursor:grab;
+ background:var(--noise),radial-gradient(circle at 18% 78%,light-dark(rgba(188,94,43,.10),rgba(196,159,46,.07)) 0 22%,transparent 22.2%),radial-gradient(circle at 88% 12%,light-dark(rgba(142,156,87,.12),rgba(142,156,87,.07)) 0 16%,transparent 16.2%),radial-gradient(ellipse at 40% 45%,var(--sea2),var(--sea) 75%)}
+#map:active{cursor:grabbing}
+.cty{fill:var(--land);stroke:var(--edge);stroke-width:1.4;stroke-linejoin:round;vector-effect:non-scaling-stroke;filter:drop-shadow(0 4px 10px light-dark(rgba(74,55,40,.18),rgba(0,0,0,.45)))}
+.clab{font-weight:700;fill:light-dark(#c4a882,#a47764);text-anchor:middle;pointer-events:none;paint-order:stroke;stroke:var(--land)}
+.pin{cursor:pointer}
+.pin .dot{stroke:light-dark(#fffaf0,#f4e6d2);stroke-width:2.5;vector-effect:non-scaling-stroke}
+.pin.dim{opacity:.15}
+.pin .dot{stroke-width:2}
+.pin .ring{fill:none;stroke:var(--hot);stroke-width:4;vector-effect:non-scaling-stroke}
+@media(prefers-reduced-motion:no-preference){.pin .ring{animation:pulse 1.6s ease-out infinite;transform-box:fill-box;transform-origin:center}@keyframes pulse{0%{opacity:1}100%{opacity:.15}}}
+.pin:hover .dot{stroke:var(--hot)}
+
+.plaque{position:fixed;left:16px;top:16px;z-index:3;background:var(--plaque);color:var(--plaqueInk);border-radius:18px;padding:12px 20px 12px;box-shadow:0 12px 30px rgba(59,38,23,.28)}
+.plaque h1{margin:0;font-size:clamp(26px,4vw,38px);line-height:1.05;font-weight:900;font-family:"Noto Serif TC",serif;letter-spacing:.04em}
+.plaque h1::after{content:"";display:block;width:2.2em;height:4px;border-radius:2px;background:var(--plaqueRim);margin-top:8px}
+.plaque h1 .pi{width:.8em;height:.8em;fill:var(--plaqueRim);vertical-align:-.02em;margin-right:.18em}
+.plaque p{margin:6px 0 0;font-size:13px;letter-spacing:.04em;opacity:.9}
+.tabs{position:fixed;top:16px;left:min(300px,36vw);right:16px;z-index:3;display:flex;gap:8px;overflow-x:auto;padding:4px;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tab{flex:none;display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:6px 14px;border-radius:999px;border:1px solid var(--line);
+ background:var(--glass);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);cursor:pointer;font-size:15px;font-weight:500;box-shadow:0 4px 14px rgba(0,0,0,.14)}
+.tab i{width:14px;height:14px;border-radius:0;-webkit-mask:var(--hm) center/contain no-repeat;mask:var(--hm) center/contain no-repeat;background:var(--c);color:var(--c)}
+.tab b{font-weight:700;color:var(--soft);font-size:13px}
+.tab[aria-pressed=true]{background:var(--c);color:#fff;border-color:transparent}
+.tab[aria-pressed=true] b{color:#fff}
+.tab[aria-pressed=true] i{background:#fff}
+.tab:hover{box-shadow:0 6px 16px rgba(188,94,43,.22)}
+
+.panel{position:fixed;z-index:4;right:16px;top:80px;bottom:16px;width:min(420px,38vw);display:flex;flex-direction:column;
+ background:var(--glass);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid var(--line);border-radius:20px;box-shadow:0 18px 50px rgba(0,0,0,.28);overflow:hidden}
+.grab{display:none}
+.head{padding:14px 16px 10px;display:grid;gap:10px;border-bottom:1px solid var(--line)}
+.row{display:flex;gap:8px;align-items:center}
+input[type=search]{flex:1;font:inherit;font-size:16px;min-height:44px;padding:8px 14px;border-radius:12px;border:1px solid var(--line);background:var(--chip);color:var(--ink)}
+.ibtn{min-height:44px;min-width:44px;padding:0 14px;border-radius:12px;border:1px solid var(--line);background:var(--chip);cursor:pointer;font-size:14px;font-weight:700}
+.subs{display:flex;gap:6px;overflow-x:auto;scrollbar-width:thin;padding-bottom:2px}
+.sub{flex:none;min-height:36px;padding:4px 12px;border-radius:999px;border:1px solid var(--line);background:var(--chip);cursor:pointer;font-size:14px}
+.sub[aria-pressed=true]{background:var(--c);border-color:var(--c);color:#fff}
+.flt{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.flt select{font:inherit;font-size:15px;min-height:38px;padding:4px 10px;border-radius:999px;border:1px solid var(--line);background:var(--chip);color:var(--ink)}
+.flt select option{background:#fbf6ec;color:#3b2617}
+.flt select option:checked{background:#bc5e2b;color:#fff}
+.tog{min-height:38px;padding:4px 12px;border-radius:999px;border:1px solid var(--line);background:var(--chip);cursor:pointer;font-size:14px}
+.tog[aria-pressed=true]{background:var(--ink);color:var(--land);border-color:var(--ink)}
+.meta{display:flex;justify-content:space-between;align-items:center;font-size:13px;color:var(--soft)}
+.meta button{border:0;background:none;color:var(--hot);text-decoration:underline;cursor:pointer;min-height:36px;font-size:13px}
+.body{flex:1;overflow:auto;padding:8px 10px 16px;overscroll-behavior:contain}
+.item{display:grid;grid-template-columns:auto minmax(0,1fr);gap:2px 12px;width:100%;text-align:start;padding:10px 12px;border:0;border-radius:14px;background:none;cursor:pointer;align-items:center}
+.item:hover{background:var(--chip)}
+.badge{grid-row:span 2;width:42px;height:42px;border-radius:0;-webkit-mask:var(--hm) center/contain no-repeat;mask:var(--hm) center/contain no-repeat;padding-bottom:4px;font-size:14px!important;background:var(--c);display:grid;place-items:center;color:#fff;font-weight:900;font-size:16px;
+ box-shadow:inset 0 0 0 3px #fff,0 2px 6px rgba(0,0,0,.2);color:#fff}
+.item strong{font-size:16px;line-height:1.35}
+.item span:not(.badge){font-size:13px;color:var(--soft)}
+.hello{margin:6px 4px 12px;padding:16px;border-radius:16px;background:light-dark(#f5ede0,rgba(245,237,224,.05));border:1px solid var(--line)}
+.hi{display:grid;grid-template-columns:96px minmax(0,1fr);gap:12px;align-items:center}
+.ill{width:96px;height:auto;display:block}
+@media(prefers-reduced-motion:no-preference){.ill .coin{animation:drop 2.4s ease-in-out infinite}@keyframes drop{0%,15%{transform:translateY(-6px);opacity:0}35%{opacity:1}70%{transform:translateY(14px);opacity:1}85%,100%{transform:translateY(22px);opacity:0}}}
+.lucky{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;min-height:48px;margin-top:14px;border:0;border-radius:999px;background:var(--hot);color:#fff8ee;font-weight:700;cursor:pointer;font-size:15.5px}
+.lucky:hover{box-shadow:0 6px 18px rgba(188,94,43,.35)}
+.hand{font-family:"LXGW WenKai TC",cursive;color:var(--hot);font-size:17px;margin:0}
+.hello h2{font-family:"Noto Serif TC",serif;font-size:20px;line-height:1.35;margin:4px 0 12px}
+.nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-bottom:12px}
+.nums div{background:var(--chip);border-radius:12px;padding:8px 10px;font-size:12.5px;color:var(--soft);line-height:1.3}
+.nums b{display:block;font-family:"Noto Serif TC",serif;font-size:26px;color:var(--ink)}
+.hello ol{margin:0;padding-left:1.3em;font-size:14px}
+.hello li{margin:2px 0}
+.hello li::marker{color:var(--hot);font-weight:700}
+.empty{padding:28px 12px;text-align:center;color:var(--soft)}
+.det{padding:6px 8px 20px}
+.back{border:0;background:none;cursor:pointer;min-height:40px;color:var(--soft);font-size:14px;padding:0 4px}
+.det h2{margin:6px 0 4px;font-size:22px;line-height:1.3;font-family:"Noto Serif TC",serif}
+.about h2{font-family:"Noto Serif TC",serif}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.tg{font-size:13px;padding:2px 10px;border-radius:999px;border:1px solid var(--line);background:var(--chip)}
+.tg.ok{background:#daa520;color:#3b2617;border-color:transparent}
+.tg.no{background:#1d2433;color:#fff}
+.det p{margin:6px 0}
+.tg.fin{background:#8e9c57;color:#fff;border-color:transparent}
+.fm{display:inline-block;white-space:nowrap;font-style:normal;font-size:12px;margin-left:6px;padding:0 7px;border-radius:999px;background:#8e9c57;color:#fff}
+.cta2{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:-4px 0 6px}
+.finl{display:inline-flex;align-items:center;min-height:44px;padding:6px 16px;border-radius:999px;background:light-dark(#eef0e2,rgba(142,156,87,.2));color:light-dark(#4f5a2c,#d5dcb4);font-weight:700;text-decoration:none;font-size:14.5px}
+.nofin{font-size:13px;color:var(--soft)}
+.share{min-height:44px;padding:6px 16px;border-radius:999px;border:1px dashed var(--hot);background:none;color:var(--hot);font-weight:700;cursor:pointer;font-size:14.5px}
+.shbox{display:grid;gap:4px;margin:4px 0 8px}
+.shbox input{font:inherit;font-size:14px;padding:8px 10px;border-radius:10px;border:1px solid var(--line);background:var(--chip);color:var(--ink);width:100%}
+.shbox span{font-size:13px;color:var(--hot);font-weight:700}
+.addr{font-size:14px;color:var(--soft)}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0}
+.cta a{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:8px 20px;border-radius:14px;font-weight:700;text-decoration:none}
+.give{background:var(--hot);color:#fff8ee;flex:1;border-radius:999px!important}
+.give:hover{box-shadow:0 6px 18px rgba(188,94,43,.35)}
+.site{border-radius:999px!important;border-color:#a0522d!important;color:light-dark(#a0522d,#e8c9a0)}
+.site{border:1px solid var(--line);background:var(--chip)}
+dl{display:grid;grid-template-columns:6.5em minmax(0,1fr);gap:6px 10px;margin:12px 0 0;font-size:14px;border-top:1px solid var(--line);padding-top:12px}
+dt{color:var(--soft)}dd{margin:0;overflow-wrap:anywhere}
+.about h2{font-size:19px;margin:14px 0 6px}
+.about p,.about li{font-size:14.5px}
+.about ul{padding-left:1.2em;margin:0}
+.mail{display:inline-block;background:#e9c46a;color:#3a2a1e;font-weight:700;padding:6px 12px;border-radius:10px}
+.zoom{position:fixed;left:16px;bottom:16px;z-index:3;display:grid;gap:6px}
+.zoom button{width:48px;height:44px;border-radius:12px;border:1px solid var(--line);background:var(--glass);backdrop-filter:blur(10px);cursor:pointer;font-size:20px;font-weight:700}
+.zoom button.t{font-size:14px}
+.note{position:fixed;left:76px;bottom:18px;z-index:3;font-size:12px;color:light-dark(#5a4230,#c4ab8e);max-width:260px;line-height:1.45;margin:0}
+#load{position:fixed;inset:0;display:grid;place-items:center;color:var(--ink);font-weight:700;z-index:2}
+@media(max-width:720px){
+ .plaque{left:12px;top:12px;padding:8px 14px}.plaque p{font-size:12px}
+ .tabs{top:auto;left:0;right:0;bottom:calc(var(--sheet,46vh) + 4px);padding:4px 12px}
+ .panel{left:0;right:0;bottom:0;top:auto;width:auto;height:var(--sheet,46vh);border-radius:20px 20px 0 0;transition:height .2s}
+ .grab{display:flex;justify-content:center;align-items:center;min-height:28px;border:0;background:none;width:100%;cursor:ns-resize;touch-action:none}
+ .grab::before{content:"";width:44px;height:5px;border-radius:3px;background:var(--soft);opacity:.6}
+ .zoom{left:auto;right:12px;top:12px;bottom:auto}.note{display:none}}
+@media(prefers-reduced-motion:reduce){.panel{transition:none}}
+/* recommendation wizard */
+.wiz{position:fixed;inset:0;z-index:20;display:grid;place-items:center;padding:20px;background:light-dark(rgba(245,237,224,.72),rgba(36,23,13,.78));backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);overflow:auto}
+.wiz[hidden]{display:none}
+.wcard{position:relative;width:min(680px,100%);max-height:calc(100dvh - 40px);overflow:auto;background:var(--noise),light-dark(#fbf6ec,#2e1d10);border:2px solid light-dark(#a0522d,#c49f2e);border-radius:24px;box-shadow:0 24px 60px rgba(59,38,23,.35);padding:26px 28px 22px}
+.wtop{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:6px}
+.wdots{display:flex;gap:6px}.wdots i{width:28px;height:6px;border-radius:3px;background:var(--line)}.wdots i.on{background:var(--hot)}
+.wskip{border:0;background:none;color:var(--soft);text-decoration:underline;cursor:pointer;min-height:40px;font-size:14px}
+.wcard h2{font-family:"Noto Serif TC",serif;font-size:clamp(22px,3.2vw,28px);line-height:1.3;margin:6px 0 4px}
+.wcard .hand{margin-top:8px}
+.wcard h2:focus{outline:none}
+.wsub{color:var(--soft);font-size:14.5px;margin:0 0 16px}
+.wopts{display:flex;flex-wrap:wrap;gap:10px}
+.wopt{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:8px 16px;border-radius:999px;border:1.5px solid var(--line);background:var(--chip);cursor:pointer;font-size:15.5px;font-weight:500}
+.wopt i{width:16px;height:16px;-webkit-mask:var(--hm) center/contain no-repeat;mask:var(--hm) center/contain no-repeat;background:var(--c,var(--hot))}
+.wopt[aria-pressed=true]{background:var(--c,var(--hot));border-color:transparent;color:#fff}
+.wopt[aria-pressed=true] i{background:#fff}
+.wopt:hover{box-shadow:0 4px 12px rgba(188,94,43,.2)}
+.wsel{font:inherit;font-size:16px;min-height:48px;padding:6px 14px;border-radius:999px;border:1.5px solid var(--line);background:var(--chip);color:var(--ink)}
+.wsel option{background:#fbf6ec;color:#3b2617}
+.wnav{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:22px;flex-wrap:wrap}
+.wbtn{min-height:48px;padding:8px 24px;border-radius:999px;border:0;background:var(--hot);color:#fff8ee;font-weight:700;cursor:pointer;font-size:16px;display:inline-flex;align-items:center;gap:8px}
+.wbtn:hover{box-shadow:0 6px 18px rgba(188,94,43,.35)}
+.wbtn.ghost{background:none;color:var(--ink);border:1.5px solid var(--line)}
+.wbtn svg{width:18px;height:18px;fill:currentColor}
+.wres{display:grid;gap:10px;margin-top:6px}
+.wr{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 14px;padding:14px;border-radius:16px;background:var(--chip);border:1px solid var(--line)}
+.wr .badge{width:46px;height:46px}
+.wr h3{margin:0;font-size:17px;line-height:1.35;font-family:"Noto Serif TC",serif}
+.wr p{margin:2px 0 0;font-size:14px;color:var(--soft)}
+.why{display:flex;flex-wrap:wrap;gap:5px;margin-top:6px}.why span{font-size:12px;padding:1px 9px;border-radius:999px;background:light-dark(#f1e4d0,rgba(245,237,224,.08));color:light-dark(#7a4a26,#e8c9a0)}
+.wact{grid-column:1/-1;display:flex;gap:8px;flex-wrap:wrap;margin-top:6px}
+.wact a,.wact button{display:inline-flex;align-items:center;justify-content:center;min-height:42px;padding:6px 16px;border-radius:999px;font-weight:700;font-size:14.5px;text-decoration:none;cursor:pointer}
+.wact a{background:var(--hot);color:#fff8ee;border:0}
+.wact button{background:none;border:1.5px solid #a0522d;color:light-dark(#a0522d,#e8c9a0)}
+.wnone{padding:16px;border-radius:14px;background:var(--chip);color:var(--soft)}
+.reco{min-height:44px;padding:0 12px;border-radius:12px;border:0;background:var(--hot);color:#fff8ee;cursor:pointer;font-size:14px;font-weight:700;white-space:nowrap}
+.lucky.alt{background:none;border:1.5px solid var(--hot);color:var(--hot);margin-top:8px}
+@media(max-width:720px){.wiz{padding:10px;place-items:end center}.wcard{padding:18px 16px 16px;border-radius:20px;max-height:calc(100dvh - 20px)}.wopt{min-height:44px;padding:6px 13px;font-size:15px}}
+.inv{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:4px 0 10px;padding:10px 14px;border-radius:14px;border:1.5px dashed #c49f2e;background:light-dark(#fdf6e3,rgba(196,159,46,.08))}
+.inv b{font-family:"Noto Serif TC",serif;font-size:22px;letter-spacing:.08em;color:var(--ink)}
+.inv small{font-size:13px;color:var(--soft);flex-basis:100%}
+.inv button{min-height:36px;padding:2px 14px;border-radius:999px;border:1px solid #c49f2e;background:none;color:light-dark(#8a6a12,#e9c46a);font-weight:700;cursor:pointer;font-size:13.5px}
+.fm.iv{background:#c49f2e}
+.shbox[hidden]{display:none}
+.clu{cursor:pointer}
+.clu circle{fill:var(--hot);stroke:light-dark(#fffaf0,#f4e6d2);vector-effect:non-scaling-stroke;stroke-width:2.5;filter:drop-shadow(0 2px 4px rgba(59,38,23,.35))}
+.clu text{fill:#fff8ee;font-weight:700;text-anchor:middle;dominant-baseline:central;pointer-events:none}
+.clu:hover circle{fill:#a0522d}
+.pin.hid{display:none}
+.cty{cursor:zoom-in}
+.sort{font:inherit;font-size:13px;min-height:32px;border:1px solid var(--line);border-radius:999px;background:var(--chip);color:var(--ink);padding:2px 8px}
+.sort option{background:#fbf6ec;color:#3b2617}
+.grp{position:sticky;top:-8px;z-index:1;margin:10px 4px 2px;padding:6px 10px;border-radius:10px;background:light-dark(#efe3d2,#3b2617);font-family:"Noto Serif TC",serif;font-weight:700;font-size:15px;display:flex;justify-content:space-between}
+.grp small{font-family:"Noto Sans TC";font-weight:500;color:var(--soft)}
+.learn h3{font-family:"Noto Serif TC",serif;font-size:17px;margin:16px 0 6px;display:flex;gap:8px;align-items:center}
+.learn h3 i{width:16px;height:16px;flex:none;-webkit-mask:var(--hm) center/contain no-repeat;mask:var(--hm) center/contain no-repeat;background:var(--hot)}
+.learn p,.learn li{font-size:14.5px}
+.learn ul{padding-left:1.2em;margin:4px 0}
+.learn .tip{padding:10px 14px;border-radius:12px;background:light-dark(#fdf6e3,rgba(196,159,46,.08));border:1.5px dashed #c49f2e;font-size:14px;margin:10px 0}
+.ibtn.lrn{font-weight:700}
+</style>
+</head>
+<body>
+<svg id="map" role="img" aria-label="台灣公益團體互動地圖"><g id="zg"><g id="cty"></g><g id="clab"></g><g id="pins"></g><g id="clu"></g></g></svg>
+<div id="load">地圖載入中…</div>
+
+<div class="plaque"><h1><svg class="pi" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>公益地圖</h1><p>台灣・<span id="total">36</span> 個公益團體・遍及 22 縣市</p></div>
+<nav class="tabs" id="tabs" aria-label="服務對象"></nav>
+
+<div class="zoom"><button type="button" id="zin" aria-label="放大">＋</button><button type="button" id="zout" aria-label="縮小">－</button><button type="button" class="t" id="zhome">全台</button></div>
+<p class="note">徽章標在會址所在的鄉鎮區，不是精確門牌位置。</p>
+
+<aside class="panel" id="panel" aria-label="團體清單">
+<button class="grab" id="grab" type="button" aria-label="調整面板高度"></button>
+<div class="head">
+<div class="row"><input type="search" id="q" placeholder="搜尋：狗、街友、癌症…" aria-label="搜尋團體"><button class="reco" id="recoBtn" type="button">幫我推薦</button><button class="ibtn" id="aboutBtn" type="button">關於</button></div>
+<div class="subs" id="subs" role="group" aria-label="細項"></div>
+<div class="flt"><select id="city" aria-label="縣市"><option value="">全部縣市</option></select><button type="button" class="tog" id="fPer" aria-pressed="false">有勸募許可</button><button type="button" class="tog" id="fFin" aria-pressed="false">財務公開</button><button type="button" class="tog" id="fInv" aria-pressed="false">可捐發票</button></div>
+<div class="meta"><span id="sum"></span><select class="sort" id="sort" aria-label="排序"><option value="">預設排序</option><option value="city">依縣市分組</option><option value="cat">依服務對象分組</option><option value="new">最近新增</option></select><button type="button" id="reset">清除篩選</button></div>
+</div>
+<div class="body" id="body"></div>
+</aside>
+
+<div class="wiz" id="wiz" role="dialog" aria-modal="true" aria-labelledby="wq" hidden><div class="wcard" id="wcard"></div></div>
+
+<template id="learn"><div class="learn det">
+<button class="back" type="button" data-back>← 回到清單</button>
+<h2>捐款小教室</h2>
+<p>第一次捐款，或想捐得更安心？這幾件事先知道。</p>
+<h3><i></i>怎麼確認團體可信</h3>
+<ul><li><b>有沒有立案</b>：協會可查內政部〈全國性人民團體名冊〉或各縣市政府；基金會通常會在官網公布許可字號，也可查司法院法人登記公告。</li>
+<li><b>公開募款要有許可</b>：街頭、網路公開勸募應取得衛福部「公益勸募許可」，文號通常是「衛部救字第…號」，可到衛福部公益勸募管理系統查詢。</li>
+<li><b>看得到錢怎麼用</b>：有公布財務報告、捐款徵信的團體，透明度較高。</li></ul>
+<h3><i></i>捐款收據與報稅</h3>
+<ul><li>捐給已立案的公益、慈善團體，可在綜合所得稅選「列舉扣除」，一般上限為綜合所得總額的 20%。</li>
+<li>捐款時提供身分證字號並同意上傳，很多團體會把資料送到國稅局，報稅時就能直接帶入，不用自己保存收據。</li>
+<li>選標準扣除額的人，捐款不會另外減稅，但一樣是在幫忙。</li></ul>
+<h3><i></i>零門檻：捐發票</h3>
+<ul><li>結帳時說「要捐發票」，再報出團體的發票愛心碼即可。地圖上標「可捐發票」的團體，詳細頁都有愛心碼可以複製。</li>
+<li>使用手機條碼的人，也可以到財政部電子發票整合服務平台設定自動捐贈。</li></ul>
+<h3><i></i>小心假借公益的詐騙</h3>
+<ul><li>只從官網或官方帳戶捐款；不要點陌生訊息裡的捐款連結。</li>
+<li>電話或街頭勸募要求現場轉帳、或拿不出勸募許可文號時，先停一下，向團體官方電話查證。</li>
+<li>遇到可疑情況可撥 165 反詐騙專線。</li></ul>
+<h3><i></i>捐物資前先問一聲</h3>
+<p>團體需要的東西常常很具體，例如尿布尺寸、特定食材或日用品。先看官網的「物資需求」或打電話詢問，才不會送到用不上的東西。</p>
+<p class="tip">本頁為一般性說明，稅務細節以財政部、國稅局公告為準。</p>
+</div></template>
+
+<template id="about"><div class="about det">
+<button class="back" type="button" data-back>← 回到清單</button>
+<h2>申請收錄或更新資料</h2>
+<p>還沒收錄的公益團體，歡迎來信並附上立案證書或相關證明；已收錄的團體資料有變動，也請來信通知。</p>
+<p class="mail">聯絡信箱：設定中</p>
+<h2>資料怎麼查證</h2>
+<ul><li>協會比對內政部〈<a href="https://data.gov.tw/dataset/13603">全國性人民團體名冊</a>〉。</li>
+<li>基金會以官網公布的立案字號、公益勸募許可文號為準，標示「確認中」的仍在查證。</li>
+<li>捐款連結只取自官網，每筆資料標示最後查證日期。</li>
+<li>發票愛心碼比對財政部〈<a href="https://data.gov.tw/dataset/31868">受捐贈機關或團體捐贈碼清單</a>〉。</li></ul>
+<h2>捐款前請注意</h2>
+<p><button class="lucky alt" type="button" data-learn style="margin-top:0">看完整的捐款小教室</button></p>
+<ul><li>本站為民間整理，不代表任何政府機關。</li>
+<li>公開募款應有勸募許可，可到衛福部「公益勸募管理系統」查詢。</li>
+<li>捐給已立案的公益團體可依規定列舉扣除，詳見<a href="https://www.etax.nat.gov.tw/etwmain/tax-info/understanding/tax-knowledge/10rovPO">財政部說明</a>。</li>
+<li>只透過官網或官方帳戶捐款，小心冒名詐騙。</li></ul>
+<p class="addr">第一批資料查證於 2026-12-20。地圖圖資：taiwan-atlas（MIT 授權）。</p>
+</div></template>
+
+<script src="lib/d3.min.js"></script>
+<script src="lib/topojson-client.min.js"></script>
+<script>
+{
+const CATS=[["兒童與青少年","#e0873a"],["長者","#8c5a3c"],["身心障礙","#4f7aa0"],["醫療與疾病","#c4493a"],["弱勢家庭與貧困","#a8466a"],["婦女與性別","#85599a"],["動物","#c99a2e"],["環境與生態","#6a8c48"],["教育與文化","#3d837e"],["災害與人道救援","#6e6259"]];
+const COL=Object.fromEntries(CATS);
+const ILL=`<svg class="ill" viewBox="0 0 140 110" aria-hidden="true"><ellipse cx="70" cy="103" rx="48" ry="6" fill="#3b2617" opacity=".12"/>
+<path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" transform="translate(14,14) scale(1.1)" fill="#8e9c57" opacity=".85"/><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" transform="translate(108,24) scale(.8)" fill="#c67b5c" opacity=".9"/>
+<rect x="30" y="48" width="80" height="54" rx="12" fill="#bc5e2b"/><rect x="30" y="48" width="80" height="15" rx="7.5" fill="#a0522d"/><rect x="50" y="53" width="40" height="5" rx="2.5" fill="#3b2617"/>
+<path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" transform="translate(56,68) scale(1.17)" fill="#f5ede0"/>
+<g class="coin"><circle cx="70" cy="28" r="14" fill="#daa520" stroke="#b8860b" stroke-width="2.5"/><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" transform="translate(63,21.5) scale(.58)" fill="#fbf6ec"/></g>
+<path d="M46 20l-6-4M46 30h-7M94 20l6-4M94 30h7" stroke="#c49f2e" stroke-width="2.5" stroke-linecap="round"/></svg>`;
+const $=i=>document.getElementById(i);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const url=u=>/^https?:\/\//.test(u)?esc(u):'#';
+const S={c1:'',c2:'',q:'',sel:-1,view:'list',city:'',per:false,fin:false,inv:false,sort:''};
+try{const s=JSON.parse(localStorage.getItem('cmap2')||'{}');S.c1=s.c1||'';S.c2=s.c2||'';S.city=s.city||'';S.per=!!s.per;S.fin=!!s.fin;S.inv=!!s.inv}catch(e){}
+let D=[],zoom,svg,pg,K=1;
+const W0=1000,H0=1400;
+const BASE='https://claude.ai/artifact/Ln5Yk7aP1nfS1t6eBQDVxt';
+const setHash=k=>{try{if(k>=0)history.replaceState(null,'','#org-'+k);else history.replaceState(null,'',location.pathname+location.search)}catch(e){}};
+const fromHash=()=>{const m=/^#org-(\d+)$/.exec(location.hash);return m&&D[+m[1]]?+m[1]:-1};
+const short=n=>n.replace(/^(財團法人|社團法人)/,'');
+const match=o=>(!S.city||o.city===S.city)&&(!S.per||!!o.per)&&(!S.fin||!!o.fin)&&(!S.inv||!!o.inv)&&(!S.c1||o.c1.includes(S.c1))&&(!S.c2||o.c2.includes(S.c2))&&(!S.q||S.q.split(/\s+/).every(w=>[o.n,o.i,o.a,...o.c1,...o.c2].join(' ').includes(w)));
+const mob=()=>innerWidth<=720;
+const reduce=()=>matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+function tabs(){
+  $('tabs').innerHTML=[["全部","var(--hot)"],...CATS].map(([c,col])=>{const v=c==='全部'?'':c;const n=D.filter(o=>!v||o.c1.includes(v)).length;
+    return `<button class="tab" type="button" style="--c:${col}" data-v="${esc(v)}" aria-pressed="${S.c1===v}">${v?'<i></i>':''}${esc(c)}<b>${n}</b></button>`}).join('');
+}
+function subs(){
+  const s=S.c1?[...new Set(D.filter(o=>o.c1.includes(S.c1)).flatMap(o=>o.c2))]:[];
+  $('subs').innerHTML=s.map(c=>`<button class="sub" type="button" style="--c:${COL[S.c1]}" data-v="${esc(c)}" aria-pressed="${S.c2===c}">${esc(c)}</button>`).join('');
+  $('subs').hidden=!s.length;
+}
+function place(){
+  if(!pg)return;
+  pg.attr('transform',o=>{o.xy=[o.base[0]+o.off[0]*7/K,o.base[1]+o.off[1]*7/K];return `translate(${o.xy})`})
+    .classed('dim',o=>!match(o));
+  pg.select('.dot').attr('transform',`scale(${.95/K}) translate(-12,-13)`);
+  pg.select('.ring').attr('r',o=>o.k===S.sel?14/K:0);
+  d3.selectAll('.clab').style('font-size',`${13/K}px`).style('stroke-width',`${3/K}px`).style('display',K>10?'none':null);
+  cluster();
+}
+function cluster(){
+  const R=24/K,vis=D.filter(o=>match(o)&&o.k!==S.sel),used=new Set(),groups=[];
+  vis.sort((a,b)=>a.base[1]-b.base[1]||a.k-b.k);
+  for(const o of vis){if(used.has(o.k))continue;
+    const g=vis.filter(p=>!used.has(p.k)&&Math.hypot(p.xy[0]-o.xy[0],p.xy[1]-o.xy[1])<R);
+    if(g.length>=3){g.forEach(p=>used.add(p.k));groups.push(g)}}
+  pg.classed('hid',o=>used.has(o.k));
+  const cs=d3.select('#clu').selectAll('g').data(groups,g=>g.map(o=>o.k).join()).join(en=>{const e=en.append('g').attr('class','clu').attr('role','button').attr('tabindex',0);e.append('circle');e.append('text');return e});
+  cs.attr('transform',g=>`translate(${d3.mean(g,o=>o.xy[0])},${d3.mean(g,o=>o.xy[1])})`).attr('aria-label',g=>`${g.length} 個團體，點一下放大`);
+  cs.select('circle').attr('r',g=>(13+Math.min(9,g.length*.4))/K);
+  cs.select('text').style('font-size',`${13/K}px`).text(g=>g.length);
+  cs.on('click',(e,g)=>zoomTo(g)).on('keydown',(e,g)=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();zoomTo(g)}});
+}
+function zoomTo(g){const xs=g.map(o=>o.base[0]),ys=g.map(o=>o.base[1]);fitBox([d3.min(xs),d3.min(ys)],[d3.max(xs),d3.max(ys)],K*3)}
+function fitBox(a,b,cap){const A=area(),w=Math.max(b[0]-a[0],1),h=Math.max(b[1]-a[1],1);
+  const k=Math.min(cap||90,Math.max(K*1.5,Math.min(A.w/w,A.h/h)*.7,1));
+  go(d3.zoomIdentity.translate(A.x+A.w/2-(a[0]+b[0])/2*k,A.y+A.h/2-(a[1]+b[1])/2*k).scale(k))}
+function list(){
+  const L=D.filter(match);
+  $('sum').textContent=`顯示 ${L.length} 個團體`;
+  const fresh=!S.c1&&!S.q&&!S.city&&!S.per&&!S.fin&&!S.inv;
+  const gov=D.filter(o=>o.reg||o.seq||o.per).length;
+  const hello=fresh?`<div class="hello"><div class="hi">${ILL}<div><p class="hand">第一次來嗎？</p><h2>依你在乎的對象，找到值得支持的公益團體</h2></div></div>
+   <div class="nums"><div><b>${D.length}</b>個公益團體</div><div><b>${CATS.length}</b>種服務對象</div><div><b>${gov}</b>個有政府字號可查</div></div>
+   <ol><li>點上方分類，或直接搜尋關鍵字</li><li>點地圖徽章或下方清單看介紹</li><li>從官網捐款頁直接捐款</li></ol><button class="lucky" type="button" data-lucky><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" style="fill:currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>不知道捐給誰？幫我挑一個</button><button class="lucky alt" type="button" data-wiz>回答 3 個問題，幫我推薦</button><button class="lucky alt" type="button" data-learn>第一次捐款？看捐款小教室</button></div>`:'';
+  const item=o=>`<button class="item" type="button" data-k="${o.k}"><span class="badge" style="background:${COL[o.c1[0]]}">${esc(o.c1[0][0])}</span><strong>${esc(short(o.n))}</strong><span>${esc((o.c2.join('・')||o.c1.join('・'))+'・'+o.city+o.town)}${o.fin?'<em class="fm">財務公開</em>':''}${o.inv?'<em class="fm iv">可捐發票</em>':''}</span></button>`;
+  let out='';
+  if(S.sort==='new')out=[...L].sort((a,b)=>b.k-a.k).map(item).join('');
+  else if(S.sort==='city'||S.sort==='cat'){const key=S.sort==='city'?(o=>[o.city]):(o=>S.c1&&o.c1.includes(S.c1)?[S.c1]:[o.c1[0]]);
+    const G=new Map();L.forEach(o=>key(o).forEach(g=>{if(!G.has(g))G.set(g,[]);G.get(g).push(o)}));
+    const order=[...G.keys()].sort((a,b)=>S.sort==='cat'?CATS.findIndex(c=>c[0]===a)-CATS.findIndex(c=>c[0]===b):G.get(b).length-G.get(a).length);
+    out=order.map(g=>`<div class="grp"><span>${esc(g)}</span><small>${G.get(g).length} 個</small></div>`+G.get(g).map(item).join('')).join('')}
+  else out=L.map(item).join('');
+  $('body').innerHTML=hello+(L.length?out:'<div class="empty">沒有符合的團體，試試清除篩選。</div>');
+}
+function detail(o){
+  const st=o.st==='已立案'&&!(o.reg||o.seq||o.per)?'<span class="tg">立案字號確認中</span>':o.st==='已立案'?'<span class="tg ok">已立案</span>':o.st==='未立案'?'<span class="tg no">未立案</span>':`<span class="tg">${esc(o.st)}</span>`;
+  const rows=[['組織類型',esc(o.t)],['立案字號',esc(o.reg)||'官網未列，確認中'],['勸募許可',esc(o.per)],['內政部名冊',o.seq?`序號 ${esc(o.seq)}`:''],
+    ['資料來源',o.src.map(s=>`<a href="${url(s)}">${esc(s.replace(/^https?:\/\//,'').replace(/\/$/,''))}</a>`).join('<br>')],['發票愛心碼',o.inv?esc(o.inv)+'（財政部受捐贈團體清單）':''],['財務公開',o.fin?`<a href="${url(o.fin)}">${esc(o.fin.replace(/^https?:\/\//,'').slice(0,60))}</a>`:''],['最後查證',esc(o.v)],['備註',esc(o.note)]].filter(r=>r[1]);
+  $('body').innerHTML=`<div class="det"><button class="back" type="button" data-back>← 回到清單</button>
+  <h2>${esc(o.n)}</h2><div class="tags">${st}${o.ar&&o.ar!=="全國"?`<span class="tg">在地・${esc(o.ar)}</span>`:"全國"===o.ar?'<span class="tg">全國服務</span>':''}${o.fin?'<span class="tg fin">財務公開</span>':''}${o.c1.map(c=>`<span class="tg" style="border-color:${COL[c]}">${esc(c)}</span>`).join('')}${o.c2.map(c=>`<span class="tg">${esc(c)}</span>`).join('')}</div>
+  <p>${esc(o.i)}</p><p class="addr">${esc(o.a)}</p>
+  <div class="cta">${o.d?`<a class="give" href="${url(o.d)}"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" style="fill:currentColor;margin-right:8px"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>前往捐款</a>`:''}<a class="site" href="${url(o.w)}">官網</a></div>
+  <div class="cta2">${o.fin?`<a class="finl" href="${url(o.fin)}">查看財報／徵信</a>`:'<span class="nofin">官網上找不到財報或徵信頁</span>'}<button class="share" type="button" data-share="${o.k}">分享這個團體</button></div>
+  ${o.inv?`<div class="inv"><span>發票愛心碼</span><b>${esc(o.inv)}</b><button type="button" data-inv="${esc(o.inv)}">複製</button><small id="invmsg">結帳時說「要捐發票」並報這組號碼，就能把發票捐給這個團體。</small></div>`:''}<div class="shbox" id="shbox" hidden><input id="shurl" readonly aria-label="分享連結"><span id="shmsg"></span></div>
+  <dl>${rows.map(r=>`<dt>${r[0]}</dt><dd>${r[1]}</dd>`).join('')}</dl></div>`;
+  $('body').scrollTop=0;
+}
+function body(){if(S.view==='learn')$('body').innerHTML=$('learn').innerHTML;else if(S.view==='about')$('body').innerHTML=$('about').innerHTML;else if(S.sel>=0)detail(D[S.sel]);else list()}
+function flt(){$('city').value=S.city;$('fPer').setAttribute('aria-pressed',S.per);$('fFin').setAttribute('aria-pressed',S.fin);$('fInv').setAttribute('aria-pressed',S.inv);$('sort').value=S.sort}
+function render(){flt();setHash(S.view==='list'?S.sel:-1);try{localStorage.setItem('cmap2',JSON.stringify({c1:S.c1,c2:S.c2,city:S.city,per:S.per,fin:S.fin,inv:S.inv}))}catch(e){}
+  tabs();subs();place();body();$('sum').textContent=`顯示 ${D.filter(match).length} 個團體`}
+
+function area(){const w=innerWidth,h=innerHeight;
+  if(mob()){const sh=$('panel').getBoundingClientRect().height+56;return {x:0,y:70,w,h:Math.max(160,h-sh-70)}}
+  const pw=$('panel').getBoundingClientRect().width+32;return {x:0,y:70,w:w-pw,h:h-70}}
+function go(t){svg.transition().duration(reduce()?0:650).call(zoom.transform,t)}
+function fly(o){const a=area(),k=Math.max(K,mob()?5:7);
+  go(d3.zoomIdentity.translate(a.x+a.w/2-o.base[0]*k,a.y+a.h/2-o.base[1]*k).scale(k))}
+function home(){const a=area(),k=Math.min(a.w/W0,a.h/H0)*.94;
+  go(d3.zoomIdentity.translate(a.x+(a.w-W0*k)/2,a.y+(a.h-H0*k)/2).scale(k))}
+
+async function boot(){
+  const [topo,data]=await Promise.all([fetch('counties.json').then(r=>r.json()),fetch('data.json').then(r=>r.json())]);
+  D=data.filter(o=>o.ll).map((o,k)=>({...o,k}));
+  $('total').textContent=D.length;
+  const all=topojson.feature(topo,topo.objects.counties);
+  const main={type:'FeatureCollection',features:all.features.filter(f=>!['金門縣','連江縣'].includes(f.properties.COUNTYNAME))};
+  const proj=d3.geoMercator().fitSize([W0,H0],main),path=d3.geoPath(proj);
+  svg=d3.select('#map');
+  d3.select('#cty').selectAll('path').data(main.features).join('path').attr('class','cty').attr('d',path).on('click',(e,f)=>{const bb=path.bounds(f);fitBox(bb[0],bb[1],60)});
+  d3.select('#clab').selectAll('text').data(main.features.filter(f=>d3.geoArea(f)>1.5e-5)).join('text').attr('class','clab')
+    .attr('transform',f=>`translate(${path.centroid(f)})`).text(f=>f.properties.COUNTYNAME);
+  const by={};D.forEach(o=>{const key=o.city+o.town;(by[key]=by[key]||[]).push(o)});
+  Object.values(by).forEach(g=>g.forEach((o,i)=>{o.base=proj(o.ll);const r=i?2*Math.sqrt(i):0,a=i*2.4;o.off=[r*Math.cos(a),r*Math.sin(a)]}));
+  pg=d3.select('#pins').selectAll('g').data(D).join('g').attr('class','pin').attr('tabindex',0).attr('role','button').attr('aria-label',o=>short(o.n));
+  pg.append('circle').attr('class','ring');
+  pg.append('path').attr('class','dot').attr('d','M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z').attr('fill',o=>COL[o.c1[0]]).style('color',o=>COL[o.c1[0]]).style('filter','var(--glow)');
+  pg.append('title').text(o=>short(o.n));
+  const pick=o=>{S.sel=o.k;S.view='list';render();fly(o)};
+  pg.on('click',(e,o)=>pick(o)).on('keydown',(e,o)=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();pick(o)}});
+  zoom=d3.zoom().scaleExtent([.2,90]).on('zoom',e=>{K=e.transform.k;d3.select('#zg').attr('transform',e.transform);place()});
+  svg.call(zoom).on('dblclick.zoom',null);
+  $('zin').onclick=()=>svg.transition().duration(250).call(zoom.scaleBy,1.6);
+  $('zout').onclick=()=>svg.transition().duration(250).call(zoom.scaleBy,1/1.6);
+  $('zhome').onclick=home;
+  $('load').remove();
+  const cities=[...new Set(D.map(o=>o.city))].sort((a,b)=>D.filter(o=>o.city===b).length-D.filter(o=>o.city===a).length);
+  $('city').insertAdjacentHTML('beforeend',cities.map(c=>`<option value="${esc(c)}">${esc(c)}（${D.filter(o=>o.city===c).length}）</option>`).join(''));
+  if(!cities.includes(S.city))S.city='';
+  const h0=fromHash();if(h0>=0)S.sel=h0;
+  render();
+  svg.call(zoom.transform,d3.zoomIdentity);if(h0>=0)setTimeout(()=>fly(D[h0]),50);else{home();if(!seenWiz())openWiz()}
+  addEventListener('hashchange',()=>{const h=fromHash();if(h>=0&&h!==S.sel){S.sel=h;S.view='list';render();fly(D[h])}});
+  let rt;addEventListener('resize',()=>{clearTimeout(rt);rt=setTimeout(()=>S.sel>=0?fly(D[S.sel]):home(),200)});
+}
+
+
+const W={step:0,cats:[],city:'',pref:[]};
+const PREFS=[['per','有公益勸募許可'],['fin','財務公開（有財報／徵信）'],['gov','有政府立案字號可查'],['inv','可以用發票捐贈']];
+const HEART=`<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>`;
+const seenWiz=()=>{try{return localStorage.getItem('cmapWiz')==='1'}catch(e){return false}};
+const markWiz=()=>{try{localStorage.setItem('cmapWiz','1')}catch(e){}};
+let wizFrom=null;
+function openWiz(){wizFrom=document.activeElement;W.step=0;$('wiz').hidden=false;wiz();}
+function closeWiz(){$('wiz').hidden=true;markWiz();if(wizFrom&&wizFrom.focus)try{wizFrom.focus()}catch(e){}}
+function score(o){
+  let s=0,why=[];
+  if(W.cats.length){const m=o.c1.filter(c=>W.cats.includes(c));if(!m.length)return null;s+=3*m.length;why.push(...m)}
+  if(W.city){if(o.city===W.city){s+=4;why.push(o.ar===W.city?'在地・'+W.city:'會址在'+W.city)}else if(o.ar==='全國'){s+=1;why.push('全國服務')}}
+  for(const p of W.pref){const ok=p==='per'?!!o.per:p==='fin'?!!o.fin:p==='inv'?!!o.inv:!!(o.reg||o.seq);if(ok){s+=3;why.push(p==='per'?'有勸募許可':p==='fin'?'財務公開':p==='inv'?'愛心碼 '+o.inv:'有立案字號')}}
+  s+=(o.fin?.5:0)+((o.reg||o.seq||o.per)?.5:0);return {o,s:s+((o.k*7919)%97)/1000,why};
+}
+function results(){return D.map(score).filter(Boolean).sort((a,b)=>b.s-a.s)}
+function wiz(){
+  const dots=`<div class="wdots" aria-label="第 ${W.step+1} 步，共 4 步">${[0,1,2,3].map(i=>`<i class="${i<=W.step?'on':''}"></i>`).join('')}</div>`;
+  const top=`<div class="wtop">${dots}<button class="wskip" type="button" data-wskip>${W.step===3?'關閉，看地圖':'跳過，直接看地圖'}</button></div>`;
+  const nav=(next,label)=>`<div class="wnav">${W.step?'<button class="wbtn ghost" type="button" data-wprev>← 上一步</button>':'<span></span>'}<button class="wbtn" type="button" data-wnext>${label||'下一步 →'}</button></div>`;
+  let h='';
+  if(W.step===0){h=`<p class="hand">幫你找到想支持的團體</p><h2 id="wq">你最想幫助誰？</h2><p class="wsub">可以複選；不選就是都可以。</p>
+   <div class="wopts">${CATS.map(([c,col])=>`<button class="wopt" type="button" style="--c:${col}" data-wcat="${esc(c)}" aria-pressed="${W.cats.includes(c)}"><i></i>${esc(c)}</button>`).join('')}</div>`+nav()}
+  else if(W.step===1){const cities=[...new Set(D.map(o=>o.city))].sort((a,b)=>D.filter(o=>o.city===b).length-D.filter(o=>o.city===a).length);
+   h=`<h2 id="wq">想支持哪裡的團體？</h2><p class="wsub">選了縣市，會優先推薦會址在當地的團體；不限就是全台都看。</p>
+   <div class="wopts"><button class="wopt" type="button" data-wcity="" aria-pressed="${!W.city}">不限地區</button>
+   <select class="wsel" id="wcity" aria-label="選擇縣市"><option value="">選擇縣市…</option>${cities.map(c=>`<option value="${esc(c)}"${W.city===c?' selected':''}>${esc(c)}</option>`).join('')}</select></div>`+nav()}
+  else if(W.step===2){h=`<h2 id="wq">捐款時，你比較在意？</h2><p class="wsub">可以複選；符合的團體會排在前面。</p>
+   <div class="wopts">${PREFS.map(([k,l])=>`<button class="wopt" type="button" data-wpref="${k}" aria-pressed="${W.pref.includes(k)}">${l}</button>`).join('')}</div>`+nav(0,'看推薦結果 ♥')}
+  else{const R=results(),top5=R.slice(0,5);
+   h=`<p class="hand">依照你的選擇</p><h2 id="wq">推薦你這 ${top5.length} 個團體</h2><p class="wsub">共有 ${R.length} 個符合的團體，以下是最符合的幾個。捐款前也可以看看詳細介紹與資料來源。</p>
+   <div class="wres">${top5.length?top5.map(({o,why})=>`<div class="wr"><span class="badge" style="background:${COL[o.c1[0]]}">${esc(o.c1[0][0])}</span><div><h3>${esc(short(o.n))}</h3><p>${esc(o.i)}</p><div class="why">${why.map(w=>`<span>${esc(w)}</span>`).join('')}</div></div>
+   <div class="wact">${o.d?`<a href="${url(o.d)}">♥ 前往捐款</a>`:''}<button type="button" data-wshow="${o.k}">看介紹與地圖位置</button></div></div>`).join(''):'<div class="wnone">沒有完全符合的團體，試試少選一些條件。</div>'}</div>
+   <div class="wnav"><button class="wbtn ghost" type="button" data-wre>↺ 重新選擇</button><button class="wbtn" type="button" data-wall>在地圖上看全部 ${R.length} 個 →</button></div>`}
+  $('wcard').innerHTML=top+h;$('wcard').scrollTop=0;
+  const f=$('wcard').querySelector('h2');if(f){f.tabIndex=-1;f.focus({preventScroll:true})}
+}
+$('wiz').addEventListener('click',e=>{
+  const t=e.target;
+  if(t===$('wiz')||t.closest('[data-wskip]')){closeWiz();return}
+  const c=t.closest('[data-wcat]');if(c){const v=c.dataset.wcat;W.cats=W.cats.includes(v)?W.cats.filter(x=>x!==v):[...W.cats,v];c.setAttribute('aria-pressed',W.cats.includes(v));return}
+  const ci=t.closest('[data-wcity]');if(ci){W.city='';wiz();return}
+  const p=t.closest('[data-wpref]');if(p){const v=p.dataset.wpref;W.pref=W.pref.includes(v)?W.pref.filter(x=>x!==v):[...W.pref,v];p.setAttribute('aria-pressed',W.pref.includes(v));return}
+  if(t.closest('[data-wnext]')){W.step++;wiz();return}
+  if(t.closest('[data-wprev]')){W.step--;wiz();return}
+  if(t.closest('[data-wre]')){W.step=0;W.cats=[];W.city='';W.pref=[];wiz();return}
+  const sh=t.closest('[data-wshow]');if(sh){const o=D[+sh.dataset.wshow];closeWiz();S.sel=o.k;S.view='list';render();fly(o);return}
+  if(t.closest('[data-wall]')){closeWiz();Object.assign(S,{c1:W.cats.length===1?W.cats[0]:'',c2:'',q:'',sel:-1,view:'list',city:W.city,per:W.pref.includes('per'),fin:W.pref.includes('fin'),inv:W.pref.includes('inv')});$('q').value='';render();home()}
+});
+$('wiz').addEventListener('change',e=>{if(e.target.id==='wcity'){W.city=e.target.value;const b=$('wcard').querySelector('[data-wcity]');if(b)b.setAttribute('aria-pressed',!W.city)}});
+addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('wiz').hidden)closeWiz()});
+$('recoBtn').addEventListener('click',openWiz);
+$('tabs').addEventListener('click',e=>{const b=e.target.closest('.tab');if(!b)return;S.c1=b.dataset.v;S.c2='';S.sel=-1;S.view='list';render()});
+$('subs').addEventListener('click',e=>{const b=e.target.closest('.sub');if(!b)return;S.c2=S.c2===b.dataset.v?'':b.dataset.v;S.sel=-1;S.view='list';render()});
+$('body').addEventListener('click',e=>{
+  const sh=e.target.closest('[data-share]');
+  if(sh){const link=BASE+'#org-'+sh.dataset.share;$('shbox').hidden=false;$('shurl').value=link;
+    navigator.clipboard?.writeText(link).then(()=>{$('shmsg').textContent='已複製連結，可以直接貼到社群或 LINE'},()=>{$('shurl').select();$('shmsg').textContent='請長按或複製上面的連結'})??($('shurl').select(),$('shmsg').textContent='請複製上面的連結');return}
+  const iv=e.target.closest('[data-inv]');if(iv){const m=$('invmsg');navigator.clipboard?.writeText(iv.dataset.inv).then(()=>{m.textContent='已複製愛心碼 '+iv.dataset.inv},()=>{m.textContent='請記下愛心碼 '+iv.dataset.inv})??(m.textContent='請記下愛心碼 '+iv.dataset.inv);return}
+  if(e.target.closest('[data-wiz]')){openWiz();return}
+  if(e.target.closest('[data-learn]')){S.view='learn';S.sel=-1;place();body();$('body').scrollTop=0;return}
+  if(e.target.closest('[data-lucky]')){const L=D.filter(match);const o=L[Math.floor(Math.random()*L.length)];if(o){S.sel=o.k;render();fly(o)}return}
+  if(e.target.closest('[data-back]')){S.sel=-1;S.view='list';render();return}
+  const it=e.target.closest('.item');if(it){const o=D[+it.dataset.k];S.sel=o.k;render();fly(o)}});
+$('q').addEventListener('input',e=>{S.q=e.target.value.trim();S.sel=-1;S.view='list';place();list()});
+$('city').addEventListener('change',e=>{S.city=e.target.value;S.sel=-1;S.view='list';render()});
+$('fPer').addEventListener('click',()=>{S.per=!S.per;S.sel=-1;S.view='list';render()});
+$('fFin').addEventListener('click',()=>{S.fin=!S.fin;S.sel=-1;S.view='list';render()});
+$('sort').addEventListener('change',e=>{S.sort=e.target.value;S.sel=-1;S.view='list';render()});
+$('fInv').addEventListener('click',()=>{S.inv=!S.inv;S.sel=-1;S.view='list';render()});
+$('reset').addEventListener('click',()=>{Object.assign(S,{c1:'',c2:'',q:'',sel:-1,view:'list',city:'',per:false,fin:false,inv:false});$('q').value='';render();home()});
+$('aboutBtn').addEventListener('click',()=>{S.view='about';S.sel=-1;place();body()});
+{const hs=[22,46,82];let i=1,y0=null,h0=0;const set=v=>document.documentElement.style.setProperty('--sheet',v+'vh');const g=$('grab'),p=$('panel');
+ g.addEventListener('pointerdown',e=>{y0=e.clientY;h0=p.getBoundingClientRect().height;g.setPointerCapture(e.pointerId)});
+ g.addEventListener('pointermove',e=>{if(y0==null)return;p.style.transition='none';set(Math.min(90,Math.max(14,(h0+y0-e.clientY)/innerHeight*100)))});
+ g.addEventListener('pointerup',e=>{p.style.transition='';if(y0==null)return;const cur=p.getBoundingClientRect().height/innerHeight*100;
+   i=Math.abs(e.clientY-y0)>6?hs.reduce((b,v,j)=>Math.abs(v-cur)<Math.abs(hs[b]-cur)?j:b,0):(i+1)%3;set(hs[i]);y0=null});}
+addEventListener('claude:export',e=>e.detail.setRows('#body',D.filter(match).map(o=>({名稱:o.n,服務對象:o.c1.join('、'),細項:o.c2.join('、'),地址:o.a,官網:o.w,捐款頁:o.d,立案字號:o.reg,勸募許可:o.per,發票愛心碼:o.inv,最後查證:o.v}))));
+if(window.d3&&window.topojson)boot().catch(()=>{$('load').textContent='地圖載入失敗，請重新整理'});else $('load').textContent='地圖元件載入失敗，請重新整理';
+}
+</script>
+</body>
+</html>

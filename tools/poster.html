@@ -1,0 +1,39 @@
+<!DOCTYPE html><html lang="zh-Hant"><head><meta charset="utf-8"><link rel="stylesheet" href="fonts.css">
+<style>
+*{box-sizing:border-box;margin:0}body{background:#ccc}
+#poster{width:1200px;height:630px;position:relative;overflow:hidden;background:#F5EDE0;font-family:'Noto Sans TC',sans-serif;color:#3B2617}
+#poster:before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 78% 50%,#e8d8c4 0,#efe3d2 45%,#F5EDE0 75%)}
+.l{position:absolute;left:70px;top:48px;width:600px}
+.pl{display:inline-block;background:#3B2617;color:#f5e6cc;font-family:'Noto Serif TC';font-weight:900;font-size:30px;padding:10px 26px;border-radius:12px;border:2px solid #c49f2e;letter-spacing:2px}
+.pl b{color:#e0873a}
+h1{font-family:'Noto Serif TC';font-weight:900;font-size:54px;line-height:1.28;margin-top:26px;letter-spacing:1px}
+h1 em{font-style:normal;color:#bc5e2b}
+.st{display:flex;gap:12px;margin-top:28px}
+.st div{white-space:nowrap;background:#fbf6ec;border:2px solid #a0522d;border-radius:999px;padding:8px 18px;font-size:20px;font-weight:700}
+.st div b{color:#bc5e2b;font-size:28px;margin-right:4px}
+.cats{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:24px;font-size:19px;font-weight:500;color:#5a4030}
+.cats span:before{content:"♥";margin-right:5px;color:var(--c)}
+svg{position:absolute;right:20px;top:0}
+.cta{position:absolute;right:56px;bottom:34px;background:#bc5e2b;color:#fff;font-weight:700;font-size:22px;padding:10px 26px;border-radius:999px}
+</style></head><body>
+<div id="poster"><div class="l"><div class="pl"><b>♥</b> 公益地圖</div>
+<h1>依你在乎的對象，<br>找到值得支持的<br><em>台灣公益團體</em></h1>
+<div class="st"><div><b>100</b>個公益團體</div><div><b>22</b>個縣市</div><div><b>74</b>個財務公開</div></div>
+<div class="cats" id="cats"></div></div>
+<svg id="m" width="520" height="630"></svg><div class="cta">♥ 每筆資料附來源</div></div>
+<script src="lib/d3.min.js"></script><script src="lib/topojson-client.min.js"></script>
+<script>
+const C={"兒童與青少年":"#e0873a","長者":"#8c5a3c","身心障礙":"#4f7aa0","醫療與疾病":"#c4493a","弱勢家庭與貧困":"#a8466a","婦女與性別":"#85599a","動物":"#c99a2e","環境與生態":"#6a8c48","教育與文化":"#3d837e","災害與人道救援":"#6e6259"};
+document.getElementById('cats').innerHTML=Object.entries(C).map(([k,v])=>`<span style="--c:${v}">${k}</span>`).join('');
+Promise.all([fetch('counties.json').then(r=>r.json()),fetch('data.json').then(r=>r.json())]).then(([t,d])=>{
+const f=topojson.feature(t,t.objects.counties);
+const main={type:'FeatureCollection',features:f.features.filter(x=>d3.geoCentroid(x)[0]>119.9)};
+const p=d3.geoMercator().fitExtent([[30,20],[500,615]],main),g=d3.geoPath(p),s=d3.select('#m');
+s.append('g').selectAll('path').data(f.features).join('path').attr('d',g).attr('fill','#fbf6ec').attr('stroke','#a0522d').attr('stroke-width',1.2);
+const H='M0,3 C-6,-3 -6,-9 -2.5,-9 C-1,-9 0,-7.5 0,-6.5 C0,-7.5 1,-9 2.5,-9 C6,-9 6,-3 0,3Z';
+const seen={};
+d.forEach(o=>{if(!o.ll)return;const k=o.ll.join();const n=seen[k]=(seen[k]||0)+1;let[x,y]=p(o.ll);
+const a=n*2.4,r=n>1?8*Math.sqrt(n):0;x+=r*Math.cos(a);y+=r*Math.sin(a);
+s.append('path').attr('d',H).attr('transform',`translate(${x},${y}) scale(1.9)`).attr('fill',C[o.c1[0]]||'#bc5e2b').attr('stroke','#fff').attr('stroke-width',.6);});
+document.body.dataset.done=1;});
+</script></body></html>

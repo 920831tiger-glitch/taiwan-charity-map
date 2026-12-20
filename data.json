@@ -1,0 +1,3322 @@
+[
+{
+"n": "財團法人台灣兒童暨家庭扶助基金會",
+"t": "財團法人",
+"c1": [
+"兒童與青少年",
+"弱勢家庭與貧困"
+],
+"c2": [
+"弱勢兒少助學"
+],
+"a": "台中市西區民權路228號",
+"city": "台中市",
+"town": "西區",
+"ll": [
+120.6647,
+24.1439
+],
+"i": "照顧貧困、受虐及高風險家庭的兒少",
+"w": "https://www.ccf.org.tw/",
+"d": "https://donate.ccf.org.tw/19",
+"reg": "台(84)內社字第8475595號",
+"per": "",
+"seq": "",
+"st": "已立案",
+"src": [
+"https://www.ccf.org.tw/"
+],
+"v": "2026-12-20",
+"fin": "https://donate.ccf.org.tw/19/donation-funds/",
+"ar": "全國",
+"inv": "8585",
+"note": ""
+},
+{
+"n": "台灣世界展望會",
+"t": "財團法人",
+"c1": [
+"兒童與青少年",
+"災害與人道救援"
+],
+"c2": [
+"弱勢兒少助學",
+"國際人道援助"
+],
+"a": "台北市文山區保儀路129號5樓",
+"city": "台北市",
+"town": "文山區",
+"ll": [
+121.574,
+24.9887
+],
+"i": "兒童資助、社區發展與緊急人道救援",
+"w": "https://www.worldvision.org.tw/",
+"d": "https://www.worldvision.org.tw/donations",
+"reg": "",
+"per": "衛部救字第1151363427號;衛部救字第1151363491號",
+"seq": "",
+"st": "已立案",
+"src": [
+"https://www.worldvision.org.tw/"
+],
+"v": "2026-12-20",
+"fin": "https://www.worldvision.org.tw/year-record",
+"ar": "全國",
+"inv": "7000",
+"note": ""
+},
+{
+"n": "財團法人中華民國兒童福利聯盟基金會",
+"t": "財團法人",
+"c1": [
+"兒童與青少年"
+],
+"c2": [
+"兒少保護",
+"兒少安置與寄養"
+],
+"a": "台北市內湖區瑞光路583巷21號7樓",
+"city": "台北市",
+"town": "內湖區",
+"ll": [
+121.5924,
+25.0838
+],
+"i": "兒少與家庭服務、收出養與倡議",
+"w": "https://www.children.org.tw/",
+"d": "https://www.children.org.tw/donate/quick_donate",
+"reg": "",
+"per": "",
+"seq": "",
+"st": "已立案",
+"src": [
+"https://www.children.org.tw/"
+],
+"v": "2026-12-20",
+"fin": "https://www.children.org.tw/main/annual_achievement",
+"ar": "全國",
+"inv": "885521",
+"note": "官網未列立案字號，待以政府系統確認"
+},
+{
+"n": "中華民國兒童癌症基金會",
+"t": "財團法人",
+"c1": [
+"醫療與疾病",
+"兒童與青少年"
+],
+"c2": [
+"癌症"
+],
+"a": "台北市中正區青島西路11號6樓",
+"city": "台北市",
+"town": "中正區",
+"ll": [
+121.5198,
+25.0325
+],
+"i": "癌症兒童與家庭的關懷訪視、心理支持與補助",
+"w": "https://www.ccfroc.org.tw/",
+"d": "https://web.intersoft.com.tw/donation/OnlineCCFROC/ActivityDonate.aspx?&ActID=37",
+"reg": "",
+"per": "",
+"seq": "",
+"st": "已立案",
+"src": [
+"https://www.ccfroc.org.tw/"
+],
+"v": "2026-12-20",
+"fin": "https://www.ccfroc.org.tw/tw/Finance",
+"ar": "全國",
+"inv": "88888",
+"note": "官網未列立案字號，待以政府系統確認"
+},
+{
+"n": "財團法人台灣早產兒基金會",
+"t": "財團法人",
+"c1": [
+"醫療與疾病",
+"兒童與青少年"
+],
+"c2": [
+"早期療育"
+],
+"a": "台北市中山區民生東路一段42號8樓之12",
+"city": "台北市",
+"town": "中山區",
+"ll": [
+121.5383,
+25.0698
+],
+"i": "補助早產兒醫療與居家照護，推廣早產預防",
+"w": "https://www.pbf.org.tw/",
+"d": "https://www.pbf.org.tw/donate/channel",
+"reg": "",
+"per": "",
+"seq": "",
+"st": "已立案",
+"src": [
+"https://www.pbf.org.tw/"
+],
+"v": "2026-12-20",
+"fin": "https://www.pbf.org.tw/society/financial-report",
+"ar": "全國",
+"inv": "1117",
+"note": "官網未列立案字號，待以政府系統確認"
+},
+{
+"n": "弘道老人福利基金會",
+"t": "財團法人",
+"c1": [
+"長者"
+],
+"c2": [
+"獨居長者送餐與關懷",
+"長照與日照"
+],
+"a": "臺中市西區民權路234號3樓",
+"city": "台中市",
+"town": "西區",
+"ll": [
+120.6647,
+24.1439
+],
+"i": "陪伴長者健康老化、照顧失能與獨居長者",
+"w": "https://www.hondao.org.tw/",
+"d": "https://donations.hondao.org.tw/contents/project",
+"reg": "",
+"per": "",
+"seq": "",
+"st": "已立案",
+"src": [
+"https://www.hondao.org.tw/"
+],
+"v": "2026-12-20",
+"fin": "https://www.hondao.org.tw/community/1",
+"ar": "全國",
+"inv": "590",
+"note": "官網未列立案字號，待以政府系統確認"
+},
+{
+"n": "天主教失智老人基金會",
+"t": "財團法人",
+"c1": [
+"長者"
+],
+"c2": [
+"失智照護"
+],
+"a": "台北市萬華區德昌街125巷11號",
+"city": "台北市",
+"town": "萬華區",
+"ll": [
+121.4973,
+25.0294
+],
+"i": "失智症照護、長者關懷與失智友善推廣",
+"w": "https://www.cfad.org.tw/",
+"d": "https://donate.cfad.org.tw/",
+"reg": "",
+"per": "",
+"seq": "",
+"st": "已立案",
+"src": [
+"https://www.cfad.org.tw/"
+],
+"v": "2026-12-20",
+"fin": "https://www.cfad.org.tw/donate/46",
+"ar": "全國",
+"inv": "858",
+"note": "官網未列立案字號，待以政府系統確認"
+},
+{
+"n": "財團法人伊甸社會福利基金會",
+"t": "財團法人",
+"c1": [
+"身心障礙",
+"兒童與青少年",
+"長者"
+],
+"c2": [
+"肢體障礙"
+],
+"a": "台北市文山區萬和街6號4樓",
+"city": "台北市",
+"town": "文山區",
+"ll": [
+121.574,
+24.9887
+],
+"i": "身心障礙者、兒童與長者的社會福利服務",
+"w": "https://www.eden.org.tw/",
+"d": "https://donations.eden.org.tw/",
+"reg": "台83內社字第8379702號",
+"per": "",
+"seq": "",
+"st": "已立案",
+"src": [
+"https://www.eden.org.tw/"
+],
+"v": "2026-12-20",
+"fin": "https://donations.eden.org.tw/form/Confidence.php",
+"ar": "全國",
+"inv": "25885",
+"note": ""
+},
+{
+"n": "勵馨基金會",
+"t": "財團法人",
+"c1": [
+"婦女與性別",
+"兒童與青少年"
+],
+"c2": [
+"家暴與性侵防治"
+],
+"a": "新北市新店區順安街2-1號1樓",
+"city": "新北市",
+"town": "新店區",
+"ll": [
+121.5316,
+24.9305
+],
+"i": "協助受暴婦女、兒少與性侵害被害人",
+"w": "https://www.goh.org.tw/",
+"d": "https://www.goh.org.tw/donate/",
+"reg": "",
+"per": "衛部救字第1141364434號",
+"seq": "",
+"st": "已立案",
+"src": [
+"https://www.goh.org.tw/"
+],
+"v": "2026-12-20",
+"fin": "https://www.goh.org.tw/accountability/",
+"ar": "全國",
+"inv": "9118595",
+"note": "官網未列立案字號，待以政府系統確認"
+},
+{
+"n": "安寧照顧基金會",
+"t": "財團法人",
+"c1": [
+"醫療與疾病"
+],
+"c2": [
+"安寧療護"
+],
+"a": "新北市淡水區民生路45號",
+"city": "新北市",
+"town": "淡水區",
+"ll": [
+121.4634,
+25.1895
+],
+"i": "推廣安寧療護，陪伴末期病人與家屬",
+"w": "https://www.hospice.org.tw/",
+"d": "https://www.hospice.org.tw/donate",
+"reg": "",
+"per": "",
+"seq": "",
+"st": "已立案",
+"src": [
+"https://www.hospice.org.tw/"
+],
+"v": "2026-12-20",
+"fin": "https://www.hospice.org.tw/credit",
+"ar": "全國",
+"inv": "199",
+"note": "官網未列立案字號，待以政府系統確認"
+},
+{
+"n": "財團法人創世社會福利基金會",
+"t": "財團法人",
+"c1": [
+"醫療與疾病",
+"長者",
+"弱勢家庭與貧困"
+],
+"c2": [
+"長照與日照",
+"街友"
+],
+"a": "台北市中正區北平東路28號4樓",
+"city": "台北市",
+"town": "中正區",
+"ll": [
+121.5198,
+25.0325
+],
+"i": "植物人安養與到宅服務",
+"w": "https://www.genesis.org.tw/",
+"d": "https://www.genesis.org.tw/contents/project",
+"reg": "台(83)內社字第8378535號",
+"per": "衛部救字第1141365055號",
+"seq": "",
+"st": "已立案",
+"src": [
+"https://www.genesis.org.tw/"
+],
+"v": "2026-12-20",
+"fin": "https://www.genesis.org.tw/contents/text?id=25",
+"ar": "全國",
+"inv": "919",
+"note": ""
+},
+{
+"n": "財團法人愛盲基金會",
+"t": "財團法人",
+"c1": [
+"身心障礙"
+],
+"c2": [
+"視障"
+],
+"a": "台北市中正區忠孝西路一段50號13樓之19",
+"city": "台北市",
+"town": "中正區",
+"ll": [
+121.5198,
+25.0325
+],
+"i": "視障者生活重建、點字與有聲書、低視能照護",
+"w": "https://www.tfb.org.tw/",
+"d": "https://tfb.ugiving.org.tw/contents/project",
+"reg": "",
+"per": "",
+"seq": "",
+"st": "已立案",
+"src": [
+"https://www.tfb.org.tw/"
+],
+"v": "2026-12-20",
+"fin": "https://www.tfb.org.tw/contents/text?id=221",
+"ar": "全國",
+"inv": "5880",
+"note": "官網未列立案字號，待以政府系統確認"
+},
+{
+"n": "財團法人第一社會福利基金會",
+"t": "財團法人",
+"c1": [
+"身心障礙",
+"兒童與青少年"
+],
+"c2": [
+"智能與發展障礙",
+"早期療育"
+],
+"a": "台北市南港區重陽路223號B1",
+"city": "台北市",
+"town": "南港區",
+"ll": [
+121.6097,
+25.0361
+],
+"i": "心智障礙者早療、生活訓練、就業與住宿服務",
+"w": "https://www.diyi.org.tw/",
+"d": "https://www.diyi.org.tw/donate/index",
+"reg": "",
+"per": "",
+"seq": "",
+"st": "已立案",
+"src": [
+"https://www.diyi.org.tw/"
+],
+"v": "2026-12-20",
+"fin": "https://www.diyi.org.tw/finacial/index",
+"ar": "全國",
+"inv": "51811",
+"note": "官網未列立案字號，待以政府系統確認"
+},
+{
+"n": "財團法人人安社會福利慈善事業基金會",
+"t": "財團法人",
+"c1": [
+"弱勢家庭與貧困"
+],
+"c2": [
+"街友"
+],
+"a": "台北市士林區中正路420號9樓",
+"city": "台北市",
+"town": "士林區",
+"ll": [
+121.5509,
+25.1256
+],
+"i": "提供街友生活所需並協助重返社會",
+"w": "https://www.homeless.org.tw/",
+"d": "https://homeless.org.tw/donate/index",
+"reg": "台內中社字第0910019151號",
+"per": "衛部救字第1141364922號",
+"seq": "",
+"st": "已立案",
+"src": [
+"https://www.homeless.org.tw/"
+],
+"v": "2026-12-20",
+"fin": "https://homeless.org.tw/donate/credit",
+"ar": "全國",
+"inv": "918",
+"note": ""
+},
+{
+"n": "財團法人為台灣而教教育基金會",
+"t": "財團法人",
+"c1": [
+"教育與文化"
+],
+"c2": [
+"偏鄉教育"
+],
+"a": "台北市中正區寶慶路25號2樓",
+"city": "台北市",
+"town": "中正區",
+"ll": [
+121.5198,
+25.0325
+],
+"i": "培育人才到高需求地區任教，減少教育不平等",
+"w": "https://www.teach4taiwan.org/",
+"d": "https://donation.teach4taiwan.org/",
+"reg": "新北教社字第1060339602號",
+"per": "衛部救字第1151362358號",
+"seq": "",
+"st": "已立案",
+"src": [
+"https://www.teach4taiwan.org/"
+],
+"v": "2026-12-20",
+"fin": "https://www.teach4taiwan.org/finance/",
+"ar": "全國",
+"inv": "17747",
+"note": ""
+},
+{
+"n": "自然保育與環境資訊基金會",
+"t": "財團法人",
+"c1": [
+"環境與生態"
+],
+"c2": [
+"森林與棲地保育"
+],
+"a": "新北市新店區民權路48號3樓",
+"city": "新北市",
+"town": "新店區",
+"ll": [
+121.5316,
+24.9305
+],
+"i": "環境資訊傳播與自然保育（前身台灣環境資訊協會）",
+"w": "https://e-info.org.tw/",
+"d": "https://tnf.neticrm.tw/civicrm/contribute/transact?reset=1&id=12",
+"reg": "",
+"per": "衛部救字第1141364365號",
+"seq": "",
+"st": "已立案",
+"src": [
+"https://e-info.org.tw/"
+],
+"v": "2026-12-20",
+"fin": "",
+"ar": "全國",
+"inv": "1717930",
+"note": "官網未列立案字號，待以政府系統確認"
+},
+{
+"n": "地球公民基金會",
+"t": "財團法人",
+"c1": [
+"環境與生態"
+],
+"c2": [
+"氣候與能源"
+],
+"a": "高雄市前金區中華四路282號5樓",
+"city": "高雄市",
+"town": "前金區",
+"ll": [
+120.2945,
+22.6271
+],
+"i": "環境調查、政策監督與公民教育",
+"w": "https://www.cet-taiwan.org/",
+"d": "https://www.cet-taiwan.org/donate",
+"reg": "",
+"per": "",
+"seq": "",
+"st": "已立案",
+"src": [
+"https://www.cet-taiwan.org/"
+],
+"v": "2026-12-20",
+"fin": "https://www.cet-taiwan.org/donation_report",
+"ar": "全國",
+"inv": "8524",
+"note": "官網未列立案字號，待以政府系統確認"
+},
+{
+"n": "財團法人董氏基金會",
+"t": "財團法人",
+"c1": [
+"醫療與疾病"
+],
+"c2": [
+"心理健康與自殺防治"
+],
+"a": "台北市松山區復興北路57號12樓之3",
+"city": "台北市",
+"town": "松山區",
+"ll": [
+121.5577,
+25.0598
+],
+"i": "心理健康、憂鬱防治、菸害防制與食品營養",
+"w": "https://www.jtf.org.tw/",
+"d": "",
+"reg": "",
+"per": "",
+"seq": "",
+"st": "已立案",
+"src": [
+"https://www.jtf.org.tw/"
+],
+"v": "2026-12-20",
+"fin": "https://www.jtf.org.tw/JTF12/info.asp",
+"ar": "全國",
+"inv": "531",
+"note": "官網捐款頁待補；官網未列立案字號，待以政府系統確認"
+},
+{
+"n": "中華民國自閉症總會",
+"t": "社團法人",
+"c1": [
+"身心障礙"
+],
+"c2": [
+"自閉症"
+],
+"a": "台北市中正區寧波西街62號3樓",
+"city": "台北市",
+"town": "中正區",
+"ll": [
+121.5198,
+25.0325
+],
+"i": "服務全國自閉症者與家庭",
+"w": "https://www.autism.org.tw/",
+"d": "https://www.autism.org.tw/page.php?Keyid=44",
+"reg": "台內社字第8504979號",
+"per": "",
+"seq": "20049",
+"st": "已立案",
+"src": [
+"https://www.autism.org.tw/",
+"https://data.gov.tw/dataset/13603"
+],
+"v": "2026-12-20",
+"fin": "https://www.autism.org.tw/page.php?Keyid=48",
+"ar": "全國",
+"inv": "1577",
+"note": ""
+},
+{
+"n": "社團法人台灣失智症協會",
+"t": "社團法人",
+"c1": [
+"長者",
+"醫療與疾病"
+],
+"c2": [
+"失智照護"
+],
+"a": "台北市中山區中山北路三段29號3樓之2",
+"city": "台北市",
+"town": "中山區",
+"ll": [
+121.5383,
+25.0698
+],
+"i": "失智者與家屬支持服務、瑞智學堂",
+"w": "https://www.tada2002.org.tw/",
+"d": "https://tada2002.neticrm.tw/civicrm/contribute/transact?reset=1&id=2",
+"reg": "",
+"per": "",
+"seq": "21416",
+"st": "已立案",
+"src": [
+"https://www.tada2002.org.tw/",
+"https://data.gov.tw/dataset/13603"
+],
+"v": "2026-12-20",
+"fin": "https://www.tada2002.org.tw/Donate/Index/9",
+"ar": "全國",
+"inv": "5380",
+"note": ""
+},
+{
+"n": "中華民國老人福利推動聯盟",
+"t": "社團法人",
+"c1": [
+"長者"
+],
+"c2": [
+"獨居長者送餐與關懷"
+],
+"a": "台北市大同區長安西路205號2樓",
+"city": "台北市",
+"town": "大同區",
+"ll": [
+121.5132,
+25.064
+],
+"i": "推動老人福利、維護長者權益",
+"w": "https://www.oldpeople.org.tw/",
+"d": "https://www.oldpeople.org.tw/pop/feature/donation",
+"reg": "",
+"per": "",
+"seq": "20876",
+"st": "已立案",
+"src": [
+"https://www.oldpeople.org.tw/",
+"https://data.gov.tw/dataset/13603"
+],
+"v": "2026-12-20",
+"fin": "https://www.oldpeople.org.tw/pop/rows/募款財務報告",
+"ar": "全國",
+"inv": "999",
+"note": ""
+},
+{
+"n": "社團法人國際生命線台灣總會",
+"t": "社團法人",
+"c1": [
+"醫療與疾病"
+],
+"c2": [
+"心理健康與自殺防治"
+],
+"a": "台北市松山區南京東路四段183號9樓之1",
+"city": "台北市",
+"town": "松山區",
+"ll": [
+121.5577,
+25.0598
+],
+"i": "1995 協談專線與文字協談，自殺防治",
+"w": "https://www.life1995.org.tw/",
+"d": "https://www.life1995.org.tw/?aid=402",
+"reg": "",
+"per": "",
+"seq": "20826",
+"st": "已立案",
+"src": [
+"https://www.life1995.org.tw/",
+"https://data.gov.tw/dataset/13603"
+],
+"v": "2026-12-20",
+"fin": "",
+"ar": "全國",
+"inv": "1995",
+"note": ""
+},
+{
+"n": "中華民國紅十字會總會",
+"t": "社團法人",
+"c1": [
+"災害與人道救援"
+],
+"c2": [
+"國內災害救援",
+"國際人道援助"
+],
+"a": "台北市萬華區艋舺大道303號",
+"city": "台北市",
+"town": "萬華區",
+"ll": [
+121.4973,
+25.0294
+],
+"i": "災害救援、急救教育與人道援助",
+"w": "https://www.redcross.org.tw/",
+"d": "",
+"reg": "",
+"per": "",
+"seq": "33",
+"st": "已立案",
+"src": [
+"https://www.redcross.org.tw/",
+"https://data.gov.tw/dataset/13603"
+],
+"v": "2026-12-20",
+"fin": "",
+"ar": "全國",
+"inv": "55135",
+"note": "官網捐款頁待補"
+},
+{
+"n": "社團法人中華基督教救助協會",
+"t": "社團法人",
+"c1": [
+"弱勢家庭與貧困"
+],
+"c2": [
+"食物銀行與物資",
+"急難救助"
+],
+"a": "新北市永和區保生路1號20樓",
+"city": "新北市",
+"town": "永和區",
+"ll": [
+121.5168,
+25.0082
+],
+"i": "1919 食物銀行與急難救助",
+"w": "https://www.1919.org.tw/",
+"d": "",
+"reg": "",
+"per": "",
+"seq": "428",
+"st": "已立案",
+"src": [
+"https://www.1919.org.tw/",
+"https://data.gov.tw/dataset/13603"
+],
+"v": "2026-12-20",
+"fin": "",
+"ar": "全國",
+"inv": "51919",
+"note": "官網捐款頁待補"
+},
+{
+"n": "社團法人台灣防暴聯盟",
+"t": "社團法人",
+"c1": [
+"婦女與性別",
+"兒童與青少年"
+],
+"c2": [
+"家暴與性侵防治"
+],
+"a": "台北市中山區中山北路2段27巷11號9樓",
+"city": "台北市",
+"town": "中山區",
+"ll": [
+121.5383,
+25.0698
+],
+"i": "性別暴力、兒少保護與數位安全（劃撥 50051975）",
+"w": "https://www.tcav.org.tw/",
+"d": "https://www.tcav.org.tw/",
+"reg": "台內團字第1040082688號",
+"per": "",
+"seq": "21673",
+"st": "已立案",
+"src": [
+"https://www.tcav.org.tw/",
+"https://data.gov.tw/dataset/13603"
+],
+"v": "2026-12-20",
+"fin": "",
+"ar": "全國",
+"inv": "",
+"note": ""
+},
+{
+"n": "中華社會福利聯合勸募協會",
+"t": "社團法人",
+"c1": [
+"弱勢家庭與貧困",
+"身心障礙",
+"兒童與青少年",
+"長者"
+],
+"c2": [
+"急難救助"
+],
+"a": "台北市大安區復興南路2段363號4樓",
+"city": "台北市",
+"town": "大安區",
+"ll": [
+121.5434,
+25.0269
+],
+"i": "集中募款後分配給全台社福團體",
+"w": "https://www.unitedway.org.tw/",
+"d": "https://www.unitedway.org.tw/donate.aspx",
+"reg": "台內社字第8189471號",
+"per": "衛部救字第1141364317號",
+"seq": "20994",
+"st": "已立案",
+"src": [
+"https://www.unitedway.org.tw/",
+"https://data.gov.tw/dataset/13603"
+],
+"v": "2026-12-20",
+"fin": "https://www.unitedway.org.tw/Donate_General.aspx#768ca3b9-c491-4074-a291-8d14b9713630",
+"ar": "全國",
+"inv": "7505",
+"note": ""
+},
+{
+"n": "社團法人中華民國荒野保護協會",
+"t": "社團法人",
+"c1": [
+"環境與生態"
+],
+"c2": [
+"森林與棲地保育",
+"海洋與淨灘"
+],
+"a": "台北市中正區詔安街204號",
+"city": "台北市",
+"town": "中正區",
+"ll": [
+121.5198,
+25.0325
+],
+"i": "棲地保育、環境教育與無塑海洋",
+"w": "https://www.sow.org.tw/",
+"d": "",
+"reg": "",
+"per": "",
+"seq": "330",
+"st": "已立案",
+"src": [
+"https://www.sow.org.tw/",
+"https://data.gov.tw/dataset/13603"
+],
+"v": "2026-12-20",
+"fin": "",
+"ar": "全國",
+"inv": "8999",
+"note": "官網捐款頁待補"
+},
+{
+"n": "台灣千里步道協會",
+"t": "社團法人",
+"c1": [
+"環境與生態"
+],
+"c2": [
+"森林與棲地保育"
+],
+"a": "新北市新店區中興路三段236號3樓",
+"city": "新北市",
+"town": "新店區",
+"ll": [
+121.5316,
+24.9305
+],
+"i": "手作步道與環境倫理推廣",
+"w": "https://www.tmitrail.org.tw/",
+"d": "https://www.tmitrail.org.tw/support",
+"reg": "",
+"per": "",
+"seq": "1779",
+"st": "已立案",
+"src": [
+"https://www.tmitrail.org.tw/",
+"https://data.gov.tw/dataset/13603"
+],
+"v": "2026-12-20",
+"fin": "",
+"ar": "全國",
+"inv": "1000423",
+"note": ""
+},
+{
+"n": "社團法人台灣重新思考環境教育協會",
+"t": "社團法人",
+"c1": [
+"環境與生態"
+],
+"c2": [
+"海洋與淨灘",
+"減塑與回收"
+],
+"a": "台北市中正區羅斯福路二段9號8樓之三",
+"city": "台北市",
+"town": "中正區",
+"ll": [
+121.5198,
+25.0325
+],
+"i": "淨灘、環境教育與海洋廢棄物倡議",
+"w": "https://rethinktw.org/",
+"d": "https://rethinktw.org/donate/",
+"reg": "台內團字第1050089249號",
+"per": "",
+"seq": "3317",
+"st": "已立案",
+"src": [
+"https://rethinktw.org/",
+"https://data.gov.tw/dataset/13603"
+],
+"v": "2026-12-20",
+"fin": "https://rethinktw.org/category/annual-report/",
+"ar": "全國",
+"inv": "8787",
+"note": ""
+},
+{
+"n": "社團法人中華民國保護動物協會",
+"t": "社團法人",
+"c1": [
+"動物"
+],
+"c2": [
+"狗園（流浪犬收容）"
+],
+"a": "臺北市大安區信義路四段263號3樓之6",
+"city": "台北市",
+"town": "大安區",
+"ll": [
+121.5434,
+25.0269
+],
+"i": "台灣第一個動保團體，經營八里保育場收容流浪動物",
+"w": "https://www.apatw.org/",
+"d": "https://www.apatw.org/donate",
+"reg": "台內社字第555670號",
+"per": "",
+"seq": "65",
+"st": "已立案",
+"src": [
+"https://www.apatw.org/",
+"https://data.gov.tw/dataset/13603"
+],
+"v": "2026-12-20",
+"fin": "https://www.apatw.org/page/719",
+"ar": "全國",
+"inv": "7299",
+"note": ""
+},
+{
+"n": "台灣之心愛護動物協會",
+"t": "社團法人",
+"c1": [
+"動物"
+],
+"c2": [
+"TNR 絕育"
+],
+"a": "臺中市清水區建國路90號1樓",
+"city": "台中市",
+"town": "清水區",
+"ll": [
+120.5772,
+24.2937
+],
+"i": "流浪犬貓絕育（TNvR）、偏鄉免費絕育與送養",
+"w": "https://www.hotac.org.tw/",
+"d": "",
+"reg": "",
+"per": "",
+"seq": "20063",
+"st": "已立案",
+"src": [
+"https://www.hotac.org.tw/",
+"https://data.gov.tw/dataset/13603"
+],
+"v": "2026-12-20",
+"fin": "",
+"ar": "全國",
+"inv": "978",
+"note": "官網捐款頁待補"
+},
+{
+"n": "台灣動物社會研究會",
+"t": "社團法人",
+"c1": [
+"動物"
+],
+"c2": [
+"農場動物福利"
+],
+"a": "台北市中正區羅斯福路四段162號3樓之3",
+"city": "台北市",
+"town": "中正區",
+"ll": [
+121.5198,
+25.0325
+],
+"i": "經濟、實驗、同伴與野生動物的政策倡議",
+"w": "https://www.east.org.tw/",
+"d": "https://www.east.org.tw/support",
+"reg": "台內社字第八九〇九四〇〇號",
+"per": "",
+"seq": "505",
+"st": "已立案",
+"src": [
+"https://www.east.org.tw/",
+"https://data.gov.tw/dataset/13603"
+],
+"v": "2026-12-20",
+"fin": "https://www.east.org.tw/news?t=%E6%8D%90%E6%AC%BE%E5%BE%B5%E4%BF%A1",
+"ar": "全國",
+"inv": "677677",
+"note": "內政部名冊會址為新北市永和區，與官網地址不同"
+},
+{
+"n": "中華民國關懷生命協會",
+"t": "社團法人",
+"c1": [
+"動物"
+],
+"c2": [
+"農場動物福利"
+],
+"a": "台北市中山區民生東路2段120號3樓",
+"city": "台北市",
+"town": "中山區",
+"ll": [
+121.5383,
+25.0698
+],
+"i": "動保倡議、教育與行動",
+"w": "https://www.lca.org.tw/",
+"d": "https://lca.org.tw/civicrm/contribute/transact?reset=1&id=14",
+"reg": "",
+"per": "衛部救字第1151361943號",
+"seq": "20472",
+"st": "已立案",
+"src": [
+"https://www.lca.org.tw/",
+"https://data.gov.tw/dataset/13603"
+],
+"v": "2026-12-20",
+"fin": "https://www.lca.org.tw/donate/credit",
+"ar": "全國",
+"inv": "7088",
+"note": ""
+},
+{
+"n": "社團法人台灣黑熊保育協會",
+"t": "社團法人",
+"c1": [
+"動物"
+],
+"c2": [
+"野生動物救傷"
+],
+"a": "花蓮縣玉里鎮城南一街7號1樓",
+"city": "花蓮縣",
+"town": "玉里鎮",
+"ll": [
+121.3608,
+23.3717
+],
+"i": "台灣黑熊保育與研究",
+"w": "https://www.taiwanbear.org.tw/",
+"d": "https://www.taiwanbear.org.tw/donations/",
+"reg": "",
+"per": "",
+"seq": "1543",
+"st": "已立案",
+"src": [
+"https://www.taiwanbear.org.tw/",
+"https://data.gov.tw/dataset/13603"
+],
+"v": "2026-12-20",
+"fin": "",
+"ar": "全國",
+"inv": "",
+"note": "內政部名冊會址為新北市板橋區，與官網地址不同"
+},
+{
+"n": "中華鯨豚協會",
+"t": "社團法人",
+"c1": [
+"動物"
+],
+"c2": [
+"鯨豚保育",
+"海龜與海洋生物"
+],
+"a": "新北市樹林區俊英街12號",
+"city": "新北市",
+"town": "樹林區",
+"ll": [
+121.4011,
+24.9799
+],
+"i": "擱淺鯨豚與海龜救援、保育研究與教育",
+"w": "https://www.whale.org.tw/",
+"d": "https://www.whale.org.tw/portal_c1_cnt_page.php?owner_num=c1_561041&button_num=c1&folder_id=75632&cnt_id=729247&sn_judge=1",
+"reg": "",
+"per": "",
+"seq": "19548",
+"st": "已立案",
+"src": [
+"https://www.whale.org.tw/",
+"https://data.gov.tw/dataset/13603"
+],
+"v": "2026-12-20",
+"fin": "https://www.whale.org.tw/portal_b1.php?owner_num=b1_622452&button_num=b1",
+"ar": "全國",
+"inv": "9977",
+"note": ""
+},
+{
+"n": "社團法人中華民國野鳥學會",
+"t": "社團法人",
+"c1": [
+"動物"
+],
+"c2": [
+"鳥類保育"
+],
+"a": "台北市大同區塔城街50巷3號2樓",
+"city": "台北市",
+"town": "大同區",
+"ll": [
+121.5132,
+25.064
+],
+"i": "野鳥欣賞、研究與保育",
+"w": "https://www.bird.org.tw/",
+"d": "https://www.bird.org.tw/civicrm/contribute/transact?reset=1&id=1",
+"reg": "",
+"per": "",
+"seq": "139",
+"st": "已立案",
+"src": [
+"https://www.bird.org.tw/",
+"https://data.gov.tw/dataset/13603"
+],
+"v": "2026-12-20",
+"fin": "https://www.bird.org.tw/support/finance",
+"ar": "全國",
+"inv": "",
+"note": ""
+},
+{
+"n": "財團法人罕見疾病基金會",
+"t": "財團法人",
+"c1": [
+"醫療與疾病"
+],
+"c2": [
+"罕見疾病"
+],
+"a": "台北市中山區長春路20號6樓",
+"city": "台北市",
+"town": "中山區",
+"ll": [
+121.5383,
+25.0698
+],
+"i": "罕病病友醫療補助、家庭支持與政策倡議",
+"w": "https://www.tfrd.org.tw/tfrd/home",
+"d": "https://www.tfrd.org.tw/tfrd/help_a",
+"reg": "衛署醫字第88022340號",
+"per": "衛部救字第1141364459號",
+"seq": "",
+"st": "已立案",
+"src": [
+"https://www.tfrd.org.tw/tfrd/home"
+],
+"v": "2026-12-20",
+"fin": "",
+"ar": "全國",
+"inv": "9527",
+"note": ""
+},
+{
+"n": "財團法人均一平台教育基金會",
+"t": "財團法人",
+"c1": [
+"教育與文化",
+"兒童與青少年"
+],
+"c2": [
+"偏鄉教育"
+],
+"a": "台北市中正區寶慶路25號2樓",
+"city": "台北市",
+"town": "中正區",
+"ll": [
+121.5198,
+25.0325
+],
+"i": "免費線上教學影片與練習平台，縮小學習落差",
+"w": "https://www.junyiacademy.org/",
+"d": "https://official.junyiacademy.org/donate/",
+"reg": "府教多字第1060177094號",
+"per": "衛部救字第1141365149號",
+"seq": "",
+"st": "已立案",
+"src": [
+"https://www.junyiacademy.org/",
+"https://official.junyiacademy.org/donate/"
+],
+"v": "2026-12-20",
+"fin": "",
+"ar": "全國",
+"inv": "",
+"note": ""
+},
+{
+"n": "台灣展翅協會",
+"t": "社團法人",
+"c1": [
+"兒童與青少年",
+"婦女與性別"
+],
+"c2": [
+"兒少保護",
+"家暴與性侵防治"
+],
+"a": "台北市中山區民權東路2段26號4樓之5",
+"city": "台北市",
+"town": "中山區",
+"ll": [
+121.5383,
+25.0698
+],
+"i": "防制兒少性剝削、被害人服務與上網安全",
+"w": "https://www.ecpat.org.tw/",
+"d": "https://www.ecpat.org.tw/Donation.aspx?ID=65",
+"reg": "",
+"per": "",
+"seq": "20415",
+"st": "已立案",
+"src": [
+"https://www.ecpat.org.tw/",
+"https://data.gov.tw/dataset/13603"
+],
+"v": "2026-12-20",
+"fin": "https://www.ecpat.org.tw/Donation.aspx?ID=69",
+"ar": "全國",
+"inv": "5218",
+"note": ""
+},
+{
+"n": "社團法人台灣防止虐待動物協會",
+"t": "社團法人",
+"c1": [
+"動物"
+],
+"c2": [
+"動物保護與救援",
+"流浪犬貓中途與認養"
+],
+"a": "臺北市大安區和平東路3段346巷2-1號1樓",
+"city": "台北市",
+"town": "大安區",
+"ll": [
+121.5434,
+25.0269
+],
+"i": "虐待動物調查通報、動物福利教育與中途認養",
+"w": "https://www.spca.org.tw/",
+"d": "https://www.spca.org.tw/donate/money",
+"reg": "台內社字第1000016341號",
+"per": "",
+"seq": "20213",
+"st": "已立案",
+"src": [
+"https://www.spca.org.tw/",
+"https://data.gov.tw/dataset/13603"
+],
+"v": "2026-12-20",
+"fin": "https://www.spca.org.tw/donate/donate-list/1",
+"ar": "全國",
+"inv": "1772",
+"note": ""
+},
+{
+"n": "社團法人台灣搖尾巴友善動物協會",
+"t": "社團法人",
+"c1": [
+"動物"
+],
+"c2": [
+"流浪犬貓中途與認養"
+],
+"a": "新竹市東區明湖路1008巷25弄6號",
+"city": "新竹市",
+"town": "東區",
+"ll": [
+120.9926,
+24.7904
+],
+"i": "照顧老、病、殘犬，招募陪伴家庭長期照護",
+"w": "https://www.tailwagging.org.tw/",
+"d": "https://tailwagging.neticrm.tw/civicrm/contribute/transact?reset=1&id=24",
+"reg": "台內團字第1110059103號",
+"per": "衛部救字第1141365117號",
+"seq": "11275",
+"st": "已立案",
+"src": [
+"https://www.tailwagging.org.tw/",
+"https://data.gov.tw/dataset/13603"
+],
+"v": "2026-12-20",
+"fin": "https://www.tailwagging.org.tw/捐款徵信",
+"ar": "全國",
+"inv": "1118",
+"note": "地址取自內政部名冊"
+},
+{
+"n": "財團法人現代婦女教育基金會",
+"t": "財團法人",
+"c1": [
+"婦女與性別"
+],
+"c2": [
+"家暴與性侵防治",
+"婦女培力"
+],
+"a": "台北市中正區羅斯福路一段7號7樓之1",
+"city": "台北市",
+"town": "中正區",
+"ll": [
+121.5198,
+25.0325
+],
+"i": "受暴婦幼扶助、性侵害被害人復原與性別正義倡議",
+"w": "https://www.38.org.tw/",
+"d": "",
+"reg": "",
+"per": "",
+"seq": "",
+"st": "已立案",
+"src": [
+"https://www.38.org.tw/",
+"https://causes.benevity.org/causes/158-BSV_2BT0CZX0QK?lang=en"
+],
+"v": "2026-12-20",
+"fin": "",
+"ar": "全國",
+"inv": "5238",
+"note": "地址取自 Benevity 公益平台資料，官網捐款頁待補；官網捐款頁待補；官網未列立案字號，待以政府系統確認"
+},
+{
+"n": "財團法人中華民國佛教慈濟慈善事業基金會",
+"t": "財團法人",
+"c1": [
+"災害與人道救援",
+"弱勢家庭與貧困"
+],
+"c2": [
+"國內災害救援",
+"國際人道援助",
+"急難救助"
+],
+"a": "花蓮縣花蓮市中央路三段703號",
+"city": "花蓮縣",
+"town": "花蓮市",
+"ll": [
+121.6087,
+23.9963
+],
+"i": "慈善、醫療、教育與國內外災害救援",
+"w": "https://www.tzuchi.org.tw/",
+"d": "https://tcit3.tzuchi.net/OCCD/",
+"reg": "六九社五字第二二三五號",
+"per": "",
+"seq": "",
+"st": "已立案",
+"src": [
+"https://www.tzuchi.org.tw/",
+"https://tzuchi-csr.org.tw/OrganizationalProfile.php",
+"https://www.hccc.gov.tw/Utility/DisplayFile?id=5258"
+],
+"v": "2026-12-20",
+"fin": "https://www.tzuchi.org.tw/年度報告書",
+"ar": "全國",
+"inv": "779",
+"note": "地址為花蓮靜思堂；設立許可字號取自慈濟永續報告網站"
+},
+{
+"n": "社團法人基隆市聾啞福利協進會",
+"t": "社團法人",
+"c1": [
+"身心障礙"
+],
+"c2": [
+"聽障"
+],
+"a": "基隆市中正區中正路102號7樓之5",
+"city": "基隆市",
+"town": "中正區",
+"ll": [
+121.7766,
+25.1449
+],
+"i": "基隆聽語障朋友的福利服務與權益協助",
+"w": "https://www.kldeaf.artcom.tw/ap/index.aspx",
+"d": "https://510.org.tw/donations/10zgZ4",
+"reg": "",
+"per": "",
+"seq": "",
+"st": "已立案",
+"src": [
+"https://www.kldeaf.artcom.tw/ap/index.aspx"
+],
+"v": "2026-12-20",
+"fin": "https://www.kldeaf.artcom.tw/ap/sitemap2.aspx?bid=21",
+"ar": "基隆市",
+"inv": "",
+"note": "官網未列立案字號，待以政府系統確認"
+},
+{
+"n": "社團法人基隆市肢體新生協會",
+"t": "社團法人",
+"c1": [
+"身心障礙"
+],
+"c2": [
+"肢體障礙"
+],
+"a": "基隆市中山區復興路212巷12弄5-5號",
+"city": "基隆市",
+"town": "中山區",
+"ll": [
+121.7329,
+25.15
+],
+"i": "基隆肢體障礙者的服務與互助",
+"w": "http://www.new-life.artcom.tw/",
+"d": "https://510.org.tw/donations/MiwYf2",
+"reg": "",
+"per": "",
+"seq": "",
+"st": "已立案",
+"src": [
+"http://www.new-life.artcom.tw/"
+],
+"v": "2026-12-20",
+"fin": "https://510.org.tw/credit-investment?agencyName=%E7%A4%BE%E5%9C%98%E6%B3%95%E4%BA%BA%E5%9F%BA%E9%9A%86%E5%B8%82%E8%82%A2%E9%AB%94%E6%96%B0%E7%94%9F%E5%8D%94%E6%9C%83",
+"ar": "基隆市",
+"inv": "",
+"note": "官網未列立案字號，待以政府系統確認"
+},
+{
+"n": "財團法人桃園市私立脊髓損傷潛能發展中心",
+"t": "財團法人",
+"c1": [
+"身心障礙",
+"醫療與疾病"
+],
+"c2": [
+"肢體障礙"
+],
+"a": "桃園市楊梅區高榮里快速路五段701號",
+"city": "桃園市",
+"town": "楊梅區",
+"ll": [
+121.1292,
+24.9183
+],
+"i": "脊髓損傷者的生活重建訓練，協助回歸家庭與社會",
+"w": "https://www.scsrc.org.tw/",
+"d": "https://scsrc.uweb.org.tw/contents/project",
+"reg": "",
+"per": "",
+"seq": "",
+"st": "已立案",
+"src": [
+"https://www.scsrc.org.tw/",
+"https://scsrc.uweb.org.tw/contents/text?id=25"
+],
+"v": "2026-12-20",
+"fin": "",
+"ar": "全國",
+"inv": "518007",
+"note": "官網未列立案字號，待以政府系統確認"
+},
+{
+"n": "社團法人新竹縣愛鄰社區關懷協會",
+"t": "社團法人",
+"c1": [
+"弱勢家庭與貧困",
+"長者",
+"兒童與青少年"
+],
+"c2": [
+"社區關懷"
+],
+"a": "新竹縣竹北市嘉勤南路86號",
+"city": "新竹縣",
+"town": "竹北市",
+"ll": [
+120.9941,
+24.8385
+],
+"i": "新竹縣弱勢家庭、兒少與樂齡長者的社區關懷",
+"w": "https://www.hc-ilink.org.tw/",
+"d": "https://web.intersoft.com.tw/donation/OnlineHC-ILink/ActivityDonate.aspx?&ActID=1",
+"reg": "府社行字第102026號",
+"per": "衛部救字第1141364862號",
+"seq": "",
+"st": "已立案",
+"src": [
+"https://www.hc-ilink.org.tw/"
+],
+"v": "2026-12-20",
+"fin": "https://www.hc-ilink.org.tw/Download.aspx?tid=145",
+"ar": "新竹縣",
+"inv": "20520",
+"note": ""
+},
+{
+"n": "台灣石虎保育協會",
+"t": "社團法人",
+"c1": [
+"動物",
+"環境與生態"
+],
+"c2": [
+"野生動物保育"
+],
+"a": "苗栗縣苗栗市新庄街21巷18弄1號",
+"city": "苗栗縣",
+"town": "苗栗市",
+"ll": [
+120.8112,
+24.5639
+],
+"i": "以苗栗為基地的石虎保育、調查與教育推廣",
+"w": "https://www.twlcat.org/",
+"d": "https://leopardcat.neticrm.tw/civicrm/contribute/transact?reset=1&id=3",
+"reg": "台內團字第1070011093號",
+"per": "衛部救字第1141364249號",
+"seq": "4449",
+"st": "已立案",
+"src": [
+"https://www.twlcat.org/",
+"https://data.gov.tw/dataset/13603"
+],
+"v": "2026-12-20",
+"fin": "https://www.twlcat.org/%e6%8d%90%e6%ac%be%e5%be%b5%e4%bf%a1/",
+"ar": "全國",
+"inv": "94215",
+"note": ""
+},
+{
+"n": "財團法人彰化縣私立基督教喜樂保育院",
+"t": "財團法人",
+"c1": [
+"身心障礙"
+],
+"c2": [
+"智能與發展障礙"
+],
+"a": "彰化縣二林鎮中西里二城路7號",
+"city": "彰化縣",
+"town": "二林鎮",
+"ll": [
+120.4042,
+23.9163
+],
+"i": "瑪喜樂女士創辦，照顧重度智障與多重障礙者",
+"w": "https://www.joyce929.org.tw/",
+"d": "https://www.joyce929.org.tw/online/OnePageDonate.aspx",
+"reg": "",
+"per": "",
+"seq": "",
+"st": "已立案",
+"src": [
+"https://www.joyce929.org.tw/",
+"https://www.joyce929.org.tw/OnePage.aspx?tid=125"
+],
+"v": "2026-12-20",
+"fin": "https://www.joyce929.org.tw/List.aspx?tid=147",
+"ar": "彰化縣",
+"inv": "5276",
+"note": "官網未列立案字號，待以政府系統確認"
+},
+{
+"n": "社團法人南投縣康復之友協會",
+"t": "社團法人",
+"c1": [
+"身心障礙",
+"醫療與疾病"
+],
+"c2": [
+"精神障礙"
+],
+"a": "南投縣埔里鎮中山路一段180號4樓",
+"city": "南投縣",
+"town": "埔里鎮",
+"ll": [
+120.9626,
+23.979
+],
+"i": "為精神康復者、身障者與長照使用者提供服務",
+"w": "https://jnanry.org/",
+"d": "https://jnanry.org/donate/",
+"reg": "府社政字0940095981",
+"per": "",
+"seq": "",
+"st": "已立案",
+"src": [
+"https://jnanry.org/"
+],
+"v": "2026-12-20",
+"fin": "",
+"ar": "南投縣",
+"inv": "2422925",
+"note": ""
+},
+{
+"n": "財團法人天主教若瑟社會福利基金會",
+"t": "財團法人",
+"c1": [
+"兒童與青少年",
+"長者"
+],
+"c2": [
+"早期療育",
+"長照與日照"
+],
+"a": "雲林縣虎尾鎮和平路108號",
+"city": "雲林縣",
+"town": "虎尾鎮",
+"ll": [
+120.4293,
+23.7167
+],
+"i": "雲林發展遲緩兒童早療與社區長者照顧",
+"w": "https://www.jsswf.twmail.org/index.html",
+"d": "https://jsswf.ugiving.org.tw/contents/project",
+"reg": "",
+"per": "",
+"seq": "",
+"st": "已立案",
+"src": [
+"https://www.jsswf.twmail.org/index.html"
+],
+"v": "2026-12-20",
+"fin": "https://www.jsswf.twmail.org/product_1439683.html",
+"ar": "雲林縣",
+"inv": "",
+"note": "官網未列立案字號，待以政府系統確認"
+},
+{
+"n": "財團法人嘉義市私立保康社會福利慈善事業基金會",
+"t": "財團法人",
+"c1": [
+"弱勢家庭與貧困",
+"長者"
+],
+"c2": [
+"長照與日照"
+],
+"a": "嘉義市東區保順路121號",
+"city": "嘉義市",
+"town": "東區",
+"ll": [
+120.471,
+23.4815
+],
+"i": "嘉義在地的家庭服務、長照與日照",
+"w": "https://www.pkf.org.tw/",
+"d": "https://www.pkf.org.tw/contents/project",
+"reg": "",
+"per": "衛部救字第1151361223號",
+"seq": "",
+"st": "已立案",
+"src": [
+"https://www.pkf.org.tw/"
+],
+"v": "2026-12-20",
+"fin": "https://www.pkf.org.tw/financial/reports",
+"ar": "嘉義市",
+"inv": "1017",
+"note": "官網未列立案字號，待以政府系統確認"
+},
+{
+"n": "財團法人嘉義縣私立嘉惠教養院",
+"t": "財團法人",
+"c1": [
+"身心障礙"
+],
+"c2": [
+"住宿照顧"
+],
+"a": "嘉義縣水上鄉三界村10鄰三界埔218-9號",
+"city": "嘉義縣",
+"town": "水上鄉",
+"ll": [
+120.4147,
+23.4292
+],
+"i": "照顧中重度身心障礙者，多來自低收入家庭",
+"w": "https://www.chiahui.artcom.tw/ap/index.aspx",
+"d": "https://chiahui365.oen.tw/",
+"reg": "",
+"per": "",
+"seq": "",
+"st": "已立案",
+"src": [
+"https://www.chiahui.artcom.tw/ap/index.aspx",
+"https://www.igiving.org.tw/npo/general?n_id=141"
+],
+"v": "2026-12-20",
+"fin": "https://www.chiahui.artcom.tw/ap/sitemap2.aspx?bid=56",
+"ar": "嘉義縣",
+"inv": "2390069",
+"note": "官網未列立案字號，待以政府系統確認"
+},
+{
+"n": "財團法人台南市私立天主教瑞復益智中心",
+"t": "財團法人",
+"c1": [
+"身心障礙"
+],
+"c2": [
+"智能與發展障礙"
+],
+"a": "台南市安平區漁光路134號",
+"city": "台南市",
+"town": "安平區",
+"ll": [
+120.1642,
+22.9898
+],
+"i": "為心智障礙者提供教育、照顧與服務",
+"w": "https://www.straphael.org.tw/",
+"d": "https://www.straphael.org.tw/donate/donate-intro",
+"reg": "南市社福字第12684號",
+"per": "",
+"seq": "",
+"st": "已立案",
+"src": [
+"https://www.straphael.org.tw/"
+],
+"v": "2026-12-20",
+"fin": "https://www.straphael.org.tw/donate/accountability",
+"ar": "台南市",
+"inv": "52088",
+"note": ""
+},
+{
+"n": "財團法人屏東縣私立迦南身心障礙養護院",
+"t": "財團法人",
+"c1": [
+"身心障礙"
+],
+"c2": [
+"住宿照顧"
+],
+"a": "屏東縣內埔鄉中林村中林路68號",
+"city": "屏東縣",
+"town": "內埔鄉",
+"ll": [
+120.5888,
+22.6513
+],
+"i": "24 小時照顧重度身心障礙者的養護院",
+"w": "https://www.hellocanaan.com/home.jsp?lang=tw",
+"d": "https://www.hellocanaan.com/web/support/donate.jsp",
+"reg": "",
+"per": "",
+"seq": "",
+"st": "已立案",
+"src": [
+"https://www.hellocanaan.com/home.jsp?lang=tw"
+],
+"v": "2026-12-20",
+"fin": "https://www.hellocanaan.com/web/about/about.jsp?cp_id=CP1702955646025",
+"ar": "屏東縣",
+"inv": "7707097",
+"note": "官網未列立案字號，待以政府系統確認"
+},
+{
+"n": "財團法人蘭智社會福利基金會",
+"t": "財團法人",
+"c1": [
+"身心障礙"
+],
+"c2": [],
+"a": "宜蘭縣羅東鎮進德街199號",
+"city": "宜蘭縣",
+"town": "羅東鎮",
+"ll": [
+121.7702,
+24.6789
+],
+"i": "宜蘭在地的身心障礙者服務",
+"w": "https://lan-chui.org.tw/",
+"d": "https://p.ecpay.com.tw/AFED299",
+"reg": "",
+"per": "",
+"seq": "",
+"st": "已立案",
+"src": [
+"https://lan-chui.org.tw/"
+],
+"v": "2026-12-20",
+"fin": "https://lan-chui.org.tw/財務與責信/勸募徵信/",
+"ar": "宜蘭縣",
+"inv": "96588",
+"note": "官網未列立案字號，待以政府系統確認"
+},
+{
+"n": "社團法人臺灣野灣野生動物保育協會",
+"t": "社團法人",
+"c1": [
+"動物"
+],
+"c2": [
+"野生動物救傷"
+],
+"a": "台東縣池上鄉新興村新興126號",
+"city": "台東縣",
+"town": "池上鄉",
+"ll": [
+121.2185,
+23.0926
+],
+"i": "台東池上的野生動物醫院，從事救傷、教育與研究",
+"w": "https://www.wildonetaiwan.org/",
+"d": "https://www.wildonetaiwan.org/civicrm/contribute/transact?reset=1&id=3",
+"reg": "台內團字第1070017955號",
+"per": "衛部救字第1151360041號",
+"seq": "4768",
+"st": "已立案",
+"src": [
+"https://www.wildonetaiwan.org/",
+"https://data.gov.tw/dataset/13603"
+],
+"v": "2026-12-20",
+"fin": "",
+"ar": "全國",
+"inv": "7495",
+"note": ""
+},
+{
+"n": "財團法人台東縣私立牧心智能發展中心",
+"t": "財團法人",
+"c1": [
+"身心障礙"
+],
+"c2": [
+"智能與發展障礙"
+],
+"a": "台東縣台東市民航路21號",
+"city": "台東縣",
+"town": "台東市",
+"ll": [
+121.1105,
+22.7517
+],
+"i": "台東心智障礙者的日間與夜間照顧服務",
+"w": "https://www.mindfarm.org.tw/",
+"d": "https://web.intersoft.com.tw/donation/OnlineMindFarm/Index.aspx",
+"reg": "(86)府社福字第113127號",
+"per": "",
+"seq": "",
+"st": "已立案",
+"src": [
+"https://www.mindfarm.org.tw/"
+],
+"v": "2026-12-20",
+"fin": "https://www.mindfarm.org.tw/OnePage.aspx?tid=142",
+"ar": "台東縣",
+"inv": "5257999",
+"note": ""
+},
+{
+"n": "社團法人澎湖縣照顧服務協會",
+"t": "社團法人",
+"c1": [
+"長者"
+],
+"c2": [
+"長照與日照"
+],
+"a": "澎湖縣馬公市介壽路7-1號",
+"city": "澎湖縣",
+"town": "馬公市",
+"ll": [
+119.5858,
+23.5455
+],
+"i": "推動澎湖照顧服務品質、增進民眾福利",
+"w": "https://www.phcs.artcom.tw/",
+"d": "https://www.phcs.artcom.tw/ap/sitemap2.aspx?bid=1096",
+"reg": "",
+"per": "",
+"seq": "",
+"st": "已立案",
+"src": [
+"https://www.phcs.artcom.tw/",
+"https://caresb.etaiwan.com.tw/archives/1391"
+],
+"v": "2026-12-20",
+"fin": "https://www.phcs.artcom.tw/ap/cust_view.aspx?bid=1099",
+"ar": "澎湖縣",
+"inv": "9274927",
+"note": "官網未列立案字號，待以政府系統確認"
+},
+{
+"n": "財團法人晨光社會福利基金會",
+"t": "財團法人",
+"c1": [
+"身心障礙"
+],
+"c2": [
+"住宿照顧"
+],
+"a": "金門縣金沙鎮環島北路3段485之6號",
+"city": "金門縣",
+"town": "金沙鎮",
+"ll": [
+118.4204,
+24.488
+],
+"i": "深耕金門二十餘年，提供住宿照顧、庇護就業與日間照顧",
+"w": "https://sunrise.oen.tw/",
+"d": "https://sunrise.oen.tw/",
+"reg": "",
+"per": "",
+"seq": "",
+"st": "已立案",
+"src": [
+"https://sunrise.oen.tw/"
+],
+"v": "2026-12-20",
+"fin": "https://sunrise.oen.tw/donor-list",
+"ar": "金門縣",
+"inv": "900627",
+"note": "官網未列立案字號，待以政府系統確認"
+},
+{
+"n": "社團法人連江縣身心障礙協會",
+"t": "社團法人",
+"c1": [
+"身心障礙"
+],
+"c2": [],
+"a": "連江縣南竿鄉介壽村330-2號",
+"city": "連江縣",
+"town": "南竿鄉",
+"ll": [
+119.9349,
+26.1556
+],
+"i": "馬祖身心障礙者的服務與關懷",
+"w": "https://www.matsuphysical.artcom.tw/ap/index.aspx",
+"d": "https://www.matsuphysical.artcom.tw/ap/cust_view.aspx?bid=62",
+"reg": "",
+"per": "",
+"seq": "",
+"st": "已立案",
+"src": [
+"https://www.matsuphysical.artcom.tw/ap/index.aspx"
+],
+"v": "2026-12-20",
+"fin": "https://www.matsuphysical.artcom.tw/ap/cust_view.aspx?bid=39",
+"ar": "連江縣",
+"inv": "23023",
+"note": "官網未列立案字號，待以政府系統確認"
+},
+{
+"n": "財團法人博幼社會福利基金會",
+"t": "財團法人",
+"c1": [
+"教育與文化",
+"兒童與青少年"
+],
+"c2": [
+"偏鄉教育",
+"課後輔導"
+],
+"a": "南投縣埔里鎮安四街131號",
+"city": "南投縣",
+"town": "埔里鎮",
+"ll": [
+120.9626,
+23.979
+],
+"i": "陪伴偏鄉弱勢兒童課後學習",
+"w": "https://www.boyo.org.tw/",
+"d": "https://www.boyo.org.tw/boyoV2/donate",
+"reg": "內授中社字第0970700417號",
+"per": "衛部救字第1141364062號",
+"seq": "",
+"st": "已立案",
+"src": [
+"https://www.boyo.org.tw/"
+],
+"v": "2026-12-20",
+"fin": "https://www.boyo.org.tw/boyoV2/credit_checks",
+"ar": "全國",
+"inv": "131",
+"note": ""
+},
+{
+"n": "財團法人陽光社會福利基金會",
+"t": "財團法人",
+"c1": [
+"醫療與疾病",
+"身心障礙"
+],
+"c2": [
+"燒燙傷與顏損"
+],
+"a": "台北市中山區南京東路三段91號3樓",
+"city": "台北市",
+"town": "中山區",
+"ll": [
+121.5383,
+25.0698
+],
+"i": "協助燒燙傷與顏面損傷者生理與心理重建",
+"w": "https://www.sunshine.org.tw/",
+"d": "https://sunshine.eoffering.org.tw/contents/project",
+"reg": "",
+"per": "",
+"seq": "",
+"st": "已立案",
+"src": [
+"https://www.sunshine.org.tw/",
+"https://sunshine.eoffering.org.tw/"
+],
+"v": "2026-12-20",
+"fin": "https://www.sunshine.org.tw/donate/financial",
+"ar": "全國",
+"inv": "13579",
+"note": "官網未列立案字號，待以政府系統確認"
+},
+{
+"n": "台灣路竹醫療和平會",
+"t": "社團法人",
+"c1": [
+"醫療與疾病",
+"災害與人道救援"
+],
+"c2": [
+"偏鄉醫療",
+"國際人道援助"
+],
+"a": "新北市新店區中正路325號",
+"city": "新北市",
+"town": "新店區",
+"ll": [
+121.5316,
+24.9305
+],
+"i": "把健康送上山，醫療無國界的義診團體",
+"w": "http://www.taiwanroot.org/",
+"d": "https://taiwanroot.neticrm.tw/civicrm/contribute/transact?reset=1&id=2",
+"reg": "台內社字第8969644號",
+"per": "",
+"seq": "19518",
+"st": "已立案",
+"src": [
+"http://www.taiwanroot.org/",
+"https://data.gov.tw/dataset/13603",
+"http://www.taiwanroot.org/about.php?id=194"
+],
+"v": "2026-12-20",
+"fin": "",
+"ar": "全國",
+"inv": "",
+"note": ""
+},
+{
+"n": "財團法人彭婉如文教基金會",
+"t": "財團法人",
+"c1": [
+"婦女與性別",
+"長者",
+"兒童與青少年"
+],
+"c2": [
+"婦女培力",
+"社區照顧"
+],
+"a": "台北市中山區民生東路一段70號8樓",
+"city": "台北市",
+"town": "中山區",
+"ll": [
+121.5383,
+25.0698
+],
+"i": "推動社區照顧互助服務，讓婦女安心就業",
+"w": "https://www.pwr.org.tw/",
+"d": "https://www.pwr.org.tw/donate",
+"reg": "",
+"per": "",
+"seq": "",
+"st": "已立案",
+"src": [
+"https://www.pwr.org.tw/"
+],
+"v": "2026-12-20",
+"fin": "https://www.pwr.org.tw/donate",
+"ar": "全國",
+"inv": "",
+"note": "官網未列立案字號，待以政府系統確認"
+},
+{
+"n": "社團法人中華民國快樂學習協會",
+"t": "社團法人",
+"c1": [
+"教育與文化",
+"兒童與青少年"
+],
+"c2": [
+"課後輔導"
+],
+"a": "台北市中正區仁愛路二段34號2樓之1",
+"city": "台北市",
+"town": "中正區",
+"ll": [
+121.5198,
+25.0325
+],
+"i": "為經濟弱勢國中小學生提供免費課後輔導",
+"w": "https://afterschool368.org/",
+"d": "https://afterschool368.eoffering.org.tw/contents/project_ct?page=1&p_id=1",
+"reg": "",
+"per": "",
+"seq": "20828",
+"st": "已立案",
+"src": [
+"https://afterschool368.org/",
+"https://data.gov.tw/dataset/13603"
+],
+"v": "2026-12-20",
+"fin": "https://afterschool368.org/yearreport.php",
+"ar": "全國",
+"inv": "521171",
+"note": ""
+},
+{
+"n": "財團法人屏東縣私立基督教伯大尼之家",
+"t": "財團法人",
+"c1": [
+"身心障礙"
+],
+"c2": [
+"智能與發展障礙"
+],
+"a": "屏東縣屏東市仁義里仁義16號之6",
+"city": "屏東縣",
+"town": "屏東市",
+"ll": [
+120.48,
+22.6648
+],
+"i": "教養中重度智能障礙與多重障礙者",
+"w": "https://www.bethany-pt.org/",
+"d": "https://www.bethany-pt.org/donate.php",
+"reg": "屏府社障字第11274267300號",
+"per": "",
+"seq": "",
+"st": "已立案",
+"src": [
+"https://www.bethany-pt.org/"
+],
+"v": "2026-12-20",
+"fin": "",
+"ar": "屏東縣",
+"inv": "90061",
+"note": ""
+},
+{
+"n": "財團法人屏東基督教勝利之家",
+"t": "財團法人",
+"c1": [
+"身心障礙",
+"兒童與青少年"
+],
+"c2": [
+"早期療育",
+"肢體障礙"
+],
+"a": "屏東縣屏東市大連路19號",
+"city": "屏東縣",
+"town": "屏東市",
+"ll": [
+120.48,
+22.6648
+],
+"i": "屏東身心障礙者的早療與成人服務",
+"w": "https://www.vhome.org.tw/",
+"d": "https://vhome.neticrm.tw/civicrm/contribute/transact?reset=1&id=23",
+"reg": "",
+"per": "衛部救字第1141363868號",
+"seq": "",
+"st": "已立案",
+"src": [
+"https://www.vhome.org.tw/",
+"https://www.vhome.org.tw/?page_id=719"
+],
+"v": "2026-12-20",
+"fin": "https://drive.google.com/drive/folders/1ED_XqQJDas8XEwVmU8RMOi1itwtQi68k",
+"ar": "屏東縣",
+"inv": "7366294",
+"note": "官網未列立案字號，待以政府系統確認"
+},
+{
+"n": "財團法人高雄市關愛社會福利慈善事業基金會",
+"t": "財團法人",
+"c1": [
+"身心障礙",
+"長者",
+"弱勢家庭與貧困"
+],
+"c2": [],
+"a": "高雄市鼓山區河川街76巷6弄8號",
+"city": "高雄市",
+"town": "鼓山區",
+"ll": [
+120.2741,
+22.6481
+],
+"i": "照顧高雄身心障礙者、老人與弱勢族群",
+"w": "https://kcf.org.tw/",
+"d": "https://kcf.org.tw/ndetail.php?cid=17",
+"reg": "高市社人團字第10632754100號",
+"per": "衛部救字第1141363181號",
+"seq": "",
+"st": "已立案",
+"src": [
+"https://kcf.org.tw/"
+],
+"v": "2026-12-20",
+"fin": "https://kcf.org.tw/ndetail.php?cid=25",
+"ar": "高雄市",
+"inv": "7268",
+"note": ""
+},
+{
+"n": "財團法人天主教善牧社會福利基金會",
+"t": "財團法人",
+"c1": [
+"婦女與性別",
+"兒童與青少年"
+],
+"c2": [
+"家暴與性侵防治",
+"兒少保護"
+],
+"a": "台北市萬華區柳州街7號2樓",
+"city": "台北市",
+"town": "萬華區",
+"ll": [
+121.4973,
+25.0294
+],
+"i": "家暴保護、兒少保護、家庭支持與防制人口販運",
+"w": "https://www.goodshepherd.org.tw/",
+"d": "https://www.goodshepherd.org.tw/contents/project",
+"reg": "",
+"per": "",
+"seq": "",
+"st": "已立案",
+"src": [
+"https://www.goodshepherd.org.tw/",
+"https://www.goodshepherd.org.tw/contents/text?id=25"
+],
+"v": "2026-12-20",
+"fin": "https://www.goodshepherd.org.tw/official/reports",
+"ar": "全國",
+"inv": "8835",
+"note": "官網未列立案字號，待以政府系統確認"
+},
+{
+"n": "社團法人舊鞋救命國際基督關懷協會",
+"t": "社團法人",
+"c1": [
+"災害與人道救援",
+"兒童與青少年"
+],
+"c2": [
+"國際人道援助"
+],
+"a": "桃園市中壢區中豐北路67號8樓",
+"city": "桃園市",
+"town": "中壢區",
+"ll": [
+121.2147,
+24.98
+],
+"i": "從舊鞋開始，為東非偏鄉發展社區計畫",
+"w": "https://www.step30.org/",
+"d": "https://www.step30.org/donate",
+"reg": "台內團字第1040063141號",
+"per": "衛部救字第1141364207號",
+"seq": "18689",
+"st": "已立案",
+"src": [
+"https://www.step30.org/",
+"https://data.gov.tw/dataset/13603"
+],
+"v": "2026-12-20",
+"fin": "https://www.step30.org/zh-hant/about/credit/8",
+"ar": "全國",
+"inv": "3030",
+"note": ""
+},
+{
+"n": "財團法人黑潮海洋文教基金會",
+"t": "財團法人",
+"c1": [
+"環境與生態",
+"動物"
+],
+"c2": [
+"海洋與淨灘",
+"鯨豚保育"
+],
+"a": "花蓮縣花蓮市中美路170號",
+"city": "花蓮縣",
+"town": "花蓮市",
+"ll": [
+121.6087,
+23.9963
+],
+"i": "花蓮的鯨豚調查、海洋教育與海洋保育",
+"w": "https://www.kuroshio.org.tw/newsite/",
+"d": "https://kuroshio.neticrm.tw/civicrm/contribute/transact?reset=1&id=17",
+"reg": "八七府教社字第033027號",
+"per": "衛部救字第1141365148號",
+"seq": "",
+"st": "已立案",
+"src": [
+"https://www.kuroshio.org.tw/newsite/"
+],
+"v": "2026-12-20",
+"fin": "https://www.kuroshio.org.tw/newsite/article02.php?class_subitem_id=369",
+"ar": "花蓮縣",
+"inv": "59427",
+"note": ""
+},
+{
+"n": "財團法人海洋公民基金會",
+"t": "財團法人",
+"c1": [
+"環境與生態"
+],
+"c2": [
+"海洋與淨灘"
+],
+"a": "澎湖縣馬公市文光路158號",
+"city": "澎湖縣",
+"town": "馬公市",
+"ll": [
+119.5858,
+23.5455
+],
+"i": "以澎湖為基地，推動海洋保育與海洋教育",
+"w": "https://www.iocean.org.tw/",
+"d": "https://iocean.neticrm.tw/civicrm/contribute/transact?reset=1&id=1",
+"reg": "",
+"per": "",
+"seq": "",
+"st": "已立案",
+"src": [
+"https://www.iocean.org.tw/"
+],
+"v": "2026-12-20",
+"fin": "https://www.iocean.org.tw/about2/main.php?iid=6",
+"ar": "澎湖縣",
+"inv": "991",
+"note": "官網未列立案字號，待以政府系統確認"
+},
+{
+"n": "財團法人瑪利亞社會福利基金會",
+"t": "財團法人",
+"c1": [
+"身心障礙",
+"兒童與青少年"
+],
+"c2": [
+"智能與發展障礙",
+"早期療育"
+],
+"a": "台中市北屯區經貿東路365號3樓",
+"city": "台中市",
+"town": "北屯區",
+"ll": [
+120.7361,
+24.1841
+],
+"i": "服務 0 到 65 歲身心障礙者，包含早療與成人照顧",
+"w": "https://www.maria.org.tw/",
+"d": "https://pay.maria.org.tw/",
+"reg": "內授中社字第1000703050號",
+"per": "衛部救字第1141364986號",
+"seq": "",
+"st": "已立案",
+"src": [
+"https://www.maria.org.tw/",
+"https://tw.charity.yahoo.com/org_info.html?org_id=515"
+],
+"v": "2026-12-20",
+"fin": "https://www.maria.org.tw/index.php?incfn=find.php",
+"ar": "全國",
+"inv": "880",
+"note": "立案字號取自 Yahoo 公益平台"
+},
+{
+"n": "財團法人天主教華光社會福利基金會",
+"t": "財團法人",
+"c1": [
+"身心障礙"
+],
+"c2": [],
+"a": "新竹縣關西鎮正義路126號",
+"city": "新竹縣",
+"town": "關西鎮",
+"ll": [
+121.1866,
+24.7852
+],
+"i": "新竹的身心障礙者服務",
+"w": "https://www.huakuangfamily.org.tw/",
+"d": "https://huakuangfamily.neticrm.tw/civicrm/contribute/transact?reset=1&id=9",
+"reg": "",
+"per": "",
+"seq": "",
+"st": "已立案",
+"src": [
+"https://www.huakuangfamily.org.tw/"
+],
+"v": "2026-12-20",
+"fin": "https://www.huakuangfamily.org.tw/contents/text?id=30",
+"ar": "新竹縣",
+"inv": "1251",
+"note": "官網未列立案字號，待以政府系統確認"
+},
+{
+"n": "社團法人台灣泡泡龍病友協會",
+"t": "社團法人",
+"c1": [
+"醫療與疾病"
+],
+"c2": [
+"罕見疾病"
+],
+"a": "台南市東區裕農路375號7樓之1",
+"city": "台南市",
+"town": "東區",
+"ll": [
+120.2282,
+22.9819
+],
+"i": "照顧先天性表皮鬆懈性水泡症（泡泡龍）患者與家屬",
+"w": "https://www.eb.org.tw/",
+"d": "https://eb.neticrm.tw/civicrm/contribute/transact?reset=1&id=3",
+"reg": "台內社字第0980141966號",
+"per": "衛部救字第1141360991號",
+"seq": "20146",
+"st": "已立案",
+"src": [
+"https://www.eb.org.tw/",
+"https://data.gov.tw/dataset/13603"
+],
+"v": "2026-12-20",
+"fin": "https://www.eb.org.tw/捐款徵信",
+"ar": "全國",
+"inv": "92880",
+"note": "地址取自官網；內政部名冊會址為高雄市大社區"
+},
+{
+"n": "財團法人苗栗縣私立幼安教養院",
+"t": "財團法人",
+"c1": [
+"身心障礙"
+],
+"c2": [
+"智能與發展障礙",
+"早期療育"
+],
+"a": "苗栗縣苗栗市新英里17鄰新英105號",
+"city": "苗栗縣",
+"town": "苗栗市",
+"ll": [
+120.8112,
+24.5639
+],
+"i": "苗栗身心障礙者的早療、長期照護與社區照顧",
+"w": "https://www.yuan.org.tw/",
+"d": "https://www.yuan.org.tw/donate",
+"reg": "府社障字第1070166192",
+"per": "衛部救字第1141364622號",
+"seq": "",
+"st": "已立案",
+"src": [
+"https://www.yuan.org.tw/"
+],
+"v": "2026-12-20",
+"fin": "https://www.yuan.org.tw/page/45",
+"ar": "苗栗縣",
+"inv": "2595",
+"note": ""
+},
+{
+"n": "財團法人私立天主教中華聖母社會福利慈善事業基金會",
+"t": "財團法人",
+"c1": [
+"長者",
+"兒童與青少年",
+"身心障礙"
+],
+"c2": [
+"失智照護"
+],
+"a": "嘉義市東區民權路60號2樓",
+"city": "嘉義市",
+"town": "東區",
+"ll": [
+120.471,
+23.4815
+],
+"i": "嘉義的失智長輩、兒少、身障者與原住民服務",
+"w": "https://www.solc.org.tw/",
+"d": "https://www.solc.org.tw/contents/project",
+"reg": "",
+"per": "衛部救字第1141364598號",
+"seq": "",
+"st": "已立案",
+"src": [
+"https://www.solc.org.tw/"
+],
+"v": "2026-12-20",
+"fin": "https://www.solc.org.tw/contents/accountability",
+"ar": "嘉義市",
+"inv": "365",
+"note": "官網未列立案字號，待以政府系統確認"
+},
+{
+"n": "金門縣野生動物救援暨保育協會",
+"t": "社團法人",
+"c1": [
+"動物"
+],
+"c2": [
+"野生動物救傷"
+],
+"a": "金門縣金湖鎮南雄30號",
+"city": "金門縣",
+"town": "金湖鎮",
+"ll": [
+118.4169,
+24.4433
+],
+"i": "台灣離島唯一的野生動物救傷站",
+"w": "https://www.kwrca.org.tw/",
+"d": "https://kwrca.neticrm.tw/civicrm/contribute/transact?reset=1&id=5",
+"reg": "府社行字第1100026011號",
+"per": "衛部救字第1141364767號",
+"seq": "",
+"st": "已立案",
+"src": [
+"https://www.kwrca.org.tw/"
+],
+"v": "2026-12-20",
+"fin": "https://www.kwrca.org.tw/donate",
+"ar": "金門縣",
+"inv": "17905",
+"note": ""
+},
+{
+"n": "社團法人台灣全民食物銀行協會",
+"t": "社團法人",
+"c1": [
+"弱勢家庭與貧困"
+],
+"c2": [
+"食物銀行與物資"
+],
+"a": "台中市南區柳川東路一段88號",
+"city": "台中市",
+"town": "南區",
+"ll": [
+120.6645,
+24.1212
+],
+"i": "資源不浪費，台灣無飢餓：食物與物資轉介",
+"w": "https://www.foodbank-taiwan.org.tw/",
+"d": "https://www.foodbank-taiwan.org.tw/donation",
+"reg": "",
+"per": "衛部救字第1151362172號",
+"seq": "1789",
+"st": "已立案",
+"src": [
+"https://www.foodbank-taiwan.org.tw/",
+"https://data.gov.tw/dataset/13603",
+"https://www.foodbank-taiwan.org.tw/social-welfare-doner"
+],
+"v": "2026-12-20",
+"fin": "",
+"ar": "全國",
+"inv": "4545",
+"note": ""
+},
+{
+"n": "財團法人人禾環境倫理發展基金會",
+"t": "財團法人",
+"c1": [
+"環境與生態",
+"教育與文化"
+],
+"c2": [
+"環境教育"
+],
+"a": "宜蘭縣員山鄉三鬮路215號",
+"city": "宜蘭縣",
+"town": "員山鄉",
+"ll": [
+121.6612,
+24.7421
+],
+"i": "推動環境教育、環境學習中心與永續議題參與",
+"w": "https://eeft.org.tw/",
+"d": "https://eeft.org.tw/support/",
+"reg": "環署綜字第0960026413號",
+"per": "",
+"seq": "",
+"st": "已立案",
+"src": [
+"https://eeft.org.tw/"
+],
+"v": "2026-12-20",
+"fin": "https://eeft.org.tw/publicinfo/annualreport-2/",
+"ar": "全國",
+"inv": "1256",
+"note": "官網提供轉帳捐款，無線上刷卡"
+},
+{
+"n": "社團法人高雄市野鳥學會",
+"t": "社團法人",
+"c1": [
+"動物",
+"環境與生態"
+],
+"c2": [
+"鳥類保育"
+],
+"a": "高雄市前金區中華四路282號6樓",
+"city": "高雄市",
+"town": "前金區",
+"ll": [
+120.2945,
+22.6271
+],
+"i": "野鳥觀察、研究與保育，如美濃水雉保育",
+"w": "https://www.kwbs.org.tw/",
+"d": "https://kwbs.neticrm.tw/civicrm/contribute/transact?reset=1&id=2",
+"reg": "",
+"per": "衛部救字第1151360519號",
+"seq": "",
+"st": "已立案",
+"src": [
+"https://www.kwbs.org.tw/"
+],
+"v": "2026-12-20",
+"fin": "",
+"ar": "高雄市",
+"inv": "2361086",
+"note": "官網未列立案字號，待以政府系統確認"
+},
+{
+"n": "財團法人雲林縣私立信義育幼院",
+"t": "財團法人",
+"c1": [
+"兒童與青少年"
+],
+"c2": [
+"兒少安置與寄養"
+],
+"a": "雲林縣斗南鎮將軍里將軍188號",
+"city": "雲林縣",
+"town": "斗南鎮",
+"ll": [
+120.4826,
+23.6707
+],
+"i": "收容照顧需要安置的孩子，陪伴他們長大",
+"w": "https://www.xinyi.org.tw/",
+"d": "https://www.xinyi.org.tw/load_page/get_donation_method_page",
+"reg": "府社幼一字第1122607075號",
+"per": "",
+"seq": "",
+"st": "已立案",
+"src": [
+"https://www.xinyi.org.tw/"
+],
+"v": "2026-12-20",
+"fin": "https://www.xinyi.org.tw/load_page/get_credit_checking_page",
+"ar": "雲林縣",
+"inv": "5955836",
+"note": "官網提供轉帳與授權書捐款，無線上刷卡"
+},
+{
+"n": "財團法人心路社會福利基金會",
+"t": "財團法人",
+"c1": [
+"身心障礙",
+"兒童與青少年"
+],
+"c2": [
+"智能與發展障礙",
+"早期療育"
+],
+"a": "台北市中山區中山北路三段32號2樓",
+"city": "台北市",
+"town": "中山區",
+"ll": [
+121.5383,
+25.0698
+],
+"i": "陪智能障礙者走一生：早療、照顧、就業與社區支持",
+"w": "https://www.syinlu.org.tw/",
+"d": "https://www.syinlu.org.tw/donation/donate/fill_data",
+"reg": "",
+"per": "",
+"seq": "",
+"st": "已立案",
+"src": [
+"https://www.syinlu.org.tw/"
+],
+"v": "2026-12-20",
+"fin": "https://www.syinlu.org.tw/society/financial_report",
+"ar": "全國",
+"inv": "876",
+"note": "官網未列立案字號，待以政府系統確認"
+},
+{
+"n": "財團法人華山社會福利慈善事業基金會",
+"t": "財團法人",
+"c1": [
+"長者",
+"弱勢家庭與貧困"
+],
+"c2": [
+"獨居長者送餐與關懷"
+],
+"a": "台北市士林區中正路420號7樓",
+"city": "台北市",
+"town": "士林區",
+"ll": [
+121.5509,
+25.1256
+],
+"i": "照顧失能、失依、失智的孤老長輩與清寒老人",
+"w": "https://www.elder.org.tw/",
+"d": "https://www.elder.org.tw/contents/donation",
+"reg": "",
+"per": "",
+"seq": "",
+"st": "已立案",
+"src": [
+"https://www.elder.org.tw/"
+],
+"v": "2026-12-20",
+"fin": "https://www.elder.org.tw/contents/text?id=83",
+"ar": "全國",
+"inv": "111",
+"note": "官網未列立案字號，待以政府系統確認"
+},
+{
+"n": "財團法人台灣癌症基金會",
+"t": "財團法人",
+"c1": [
+"醫療與疾病"
+],
+"c2": [
+"癌症"
+],
+"a": "台北市松山區南京東路五段16號5樓之2",
+"city": "台北市",
+"town": "松山區",
+"ll": [
+121.5577,
+25.0598
+],
+"i": "癌友與家屬的諮詢、關懷與癌症防治推廣",
+"w": "https://www.canceraway.org.tw/",
+"d": "https://www.canceraway.org.tw/donateform.php",
+"reg": "衛署醫字第86033641號",
+"per": "衛部救字第1141364436號",
+"seq": "",
+"st": "已立案",
+"src": [
+"https://www.canceraway.org.tw/"
+],
+"v": "2026-12-20",
+"fin": "https://www.canceraway.org.tw/doclist.php?keyid=125",
+"ar": "全國",
+"inv": "1799",
+"note": ""
+},
+{
+"n": "財團法人台北市婦女救援社會福利事業基金會",
+"t": "財團法人",
+"c1": [
+"婦女與性別",
+"兒童與青少年"
+],
+"c2": [
+"家暴與性侵防治"
+],
+"a": "台北市大同區寧夏路18號3樓",
+"city": "台北市",
+"town": "大同區",
+"ll": [
+121.5132,
+25.064
+],
+"i": "服務婚暴婦女、目睹兒少與數位性別暴力受害者",
+"w": "https://www.twrf.org.tw/",
+"d": "",
+"reg": "",
+"per": "",
+"seq": "",
+"st": "已立案",
+"src": [
+"https://www.twrf.org.tw/"
+],
+"v": "2026-12-20",
+"fin": "",
+"ar": "全國",
+"inv": "8595",
+"note": "官網有線上捐款按鈕，但連結未能讀取；官網捐款頁待補；官網未列立案字號，待以政府系統確認"
+},
+{
+"n": "社團法人台灣動物緊急救援推廣協會",
+"t": "社團法人",
+"c1": [
+"動物"
+],
+"c2": [
+"動物保護與救援"
+],
+"a": "台中市東區自強南街六巷11-3號",
+"city": "台中市",
+"town": "東區",
+"ll": [
+120.6971,
+24.1373
+],
+"i": "台灣動物緊急救援小組，20 年來救援逾五千隻傷病貓狗",
+"w": "https://www.savedogs.org/",
+"d": "https://donation.savedogs.org/",
+"reg": "台內社字第0960037625號",
+"per": "衛部救字第1141364411號",
+"seq": "1131",
+"st": "已立案",
+"src": [
+"https://www.savedogs.org/",
+"https://data.gov.tw/dataset/13603"
+],
+"v": "2026-12-20",
+"fin": "https://www.savedogs.org/index.php/FinancialReport",
+"ar": "全國",
+"inv": "0958",
+"note": ""
+},
+{
+"n": "社團法人台灣綠色公民行動聯盟協會",
+"t": "社團法人",
+"c1": [
+"環境與生態"
+],
+"c2": [
+"氣候與能源"
+],
+"a": "台北市中正區羅斯福路二段70號8樓之3",
+"city": "台北市",
+"town": "中正區",
+"ll": [
+121.5198,
+25.0325
+],
+"i": "環境運動與能源政策倡議",
+"w": "https://gcaa.org.tw/",
+"d": "https://gcaa.neticrm.tw/civicrm/contribute/transact?reset=1&id=52",
+"reg": "",
+"per": "",
+"seq": "539",
+"st": "已立案",
+"src": [
+"https://gcaa.org.tw/",
+"https://data.gov.tw/dataset/13603"
+],
+"v": "2026-12-20",
+"fin": "https://gcaa.org.tw/about/annualreport/",
+"ar": "全國",
+"inv": "17685",
+"note": ""
+},
+{
+"n": "社團法人台灣導盲犬協會",
+"t": "社團法人",
+"c1": [
+"身心障礙",
+"動物"
+],
+"c2": [
+"視障"
+],
+"a": "台北市北投區致遠三路160號1樓",
+"city": "台北市",
+"town": "北投區",
+"ll": [
+121.5178,
+25.1482
+],
+"i": "培訓導盲犬並免費提供給需要的視障者",
+"w": "https://www.guidedog.org.tw/",
+"d": "https://web.intersoft.com.tw/donation/OnlineGuideDog/Default.aspx?IsGeneralDonate=Y",
+"reg": "",
+"per": "",
+"seq": "650",
+"st": "已立案",
+"src": [
+"https://www.guidedog.org.tw/",
+"https://data.gov.tw/dataset/13603"
+],
+"v": "2026-12-20",
+"fin": "",
+"ar": "全國",
+"inv": "5299",
+"note": ""
+},
+{
+"n": "財團法人中華民國唐氏症基金會",
+"t": "財團法人",
+"c1": [
+"身心障礙"
+],
+"c2": [
+"智能與發展障礙"
+],
+"a": "新北市三重區重新路五段609巷14號2樓之5",
+"city": "新北市",
+"town": "三重區",
+"ll": [
+121.4872,
+25.0631
+],
+"i": "唐氏症者、身心障礙者與家庭的支持服務",
+"w": "https://www.rocdown-syndrome.org.tw/",
+"d": "https://down-syndrome.neticrm.tw/civicrm/contribute/transact?reset=1&id=2",
+"reg": "",
+"per": "衛部救字第1141364323號",
+"seq": "",
+"st": "已立案",
+"src": [
+"https://www.rocdown-syndrome.org.tw/"
+],
+"v": "2026-12-20",
+"fin": "https://rocdown-syndrome.org.tw/download/2/1",
+"ar": "全國",
+"inv": "321",
+"note": "官網未列立案字號，待以政府系統確認"
+},
+{
+"n": "財團法人肝病防治學術基金會",
+"t": "財團法人",
+"c1": [
+"醫療與疾病"
+],
+"c2": [
+"肝病防治"
+],
+"a": "台北市中正區公園路30-1號6樓",
+"city": "台北市",
+"town": "中正區",
+"ll": [
+121.5198,
+25.0325
+],
+"i": "以消滅肝病為目標，推動肝病篩檢與衛教",
+"w": "https://www.liver.org.tw/",
+"d": "https://donation.sinopac.com/OnlineSinoPac/project_donate.aspx?orgID=O003&id=2",
+"reg": "",
+"per": "",
+"seq": "",
+"st": "已立案",
+"src": [
+"https://www.liver.org.tw/"
+],
+"v": "2026-12-20",
+"fin": "",
+"ar": "全國",
+"inv": "583",
+"note": "地址官網寫「台北市公園路30-1號」，區名為推定；官網未列立案字號，待以政府系統確認"
+},
+{
+"n": "財團法人誠致教育基金會",
+"t": "財團法人",
+"c1": [
+"教育與文化",
+"兒童與青少年"
+],
+"c2": [
+"偏鄉教育"
+],
+"a": "台北市中正區寶慶路25號2樓",
+"city": "台北市",
+"town": "中正區",
+"ll": [
+121.5198,
+25.0325
+],
+"i": "關懷弱勢，建立鄉村學校優質公平教育典範（KIST 公辦民營學校）",
+"w": "https://www.chengzhiedu.org/",
+"d": "https://donate.chengzhiedu.org/",
+"reg": "北教社字第0991174933號",
+"per": "新北府社團字第1142529677號",
+"seq": "",
+"st": "已立案",
+"src": [
+"https://www.chengzhiedu.org/"
+],
+"v": "2026-12-20",
+"fin": "https://www.chengzhiedu.org/about/reports/annual-report/",
+"ar": "全國",
+"inv": "6161",
+"note": ""
+},
+{
+"n": "財團法人臺灣偏鄉兒童教育基金會",
+"t": "財團法人",
+"c1": [
+"教育與文化",
+"兒童與青少年"
+],
+"c2": [
+"偏鄉教育",
+"弱勢兒少助學"
+],
+"a": "嘉義市西區興業西路191號14樓",
+"city": "嘉義市",
+"town": "西區",
+"ll": [
+120.4249,
+23.4796
+],
+"i": "為偏鄉學校與學生提供獎助學金與辦學經費",
+"w": "https://trcef.org.tw/",
+"d": "https://fund.trcef.org.tw/civicrm/contribute/transact?reset=1&id=1",
+"reg": "",
+"per": "",
+"seq": "",
+"st": "已立案",
+"src": [
+"https://trcef.org.tw/"
+],
+"v": "2026-12-20",
+"fin": "",
+"ar": "全國",
+"inv": "365365",
+"note": "官網未列立案字號，待以政府系統確認"
+},
+{
+"n": "社團法人台灣懷生相信動物協會",
+"t": "社團法人",
+"c1": [
+"動物"
+],
+"c2": [
+"TNR 絕育",
+"流浪犬貓中途與認養"
+],
+"a": "台北市信義區基隆路二段77號5樓",
+"city": "台北市",
+"town": "信義區",
+"ll": [
+121.5716,
+25.0307
+],
+"i": "推動浪犬絕育，讓浪狗變少",
+"w": "https://www.faithforanimals.org.tw/",
+"d": "https://www.faithforanimals.org.tw/donate",
+"reg": "台內團字第1050010161號",
+"per": "衛部救字第1141364392號",
+"seq": "2662",
+"st": "已立案",
+"src": [
+"https://www.faithforanimals.org.tw/",
+"https://data.gov.tw/dataset/13603"
+],
+"v": "2026-12-20",
+"fin": "https://www.faithforanimals.org.tw/list-of-donation",
+"ar": "全國",
+"inv": "3405",
+"note": "地址取自官網；內政部名冊會址為台北市大安區"
+},
+{
+"n": "中華民國搜救總隊",
+"t": "社團法人",
+"c1": [
+"災害與人道救援"
+],
+"c2": [
+"國內災害救援",
+"國際人道援助"
+],
+"a": "桃園市八德區和成路41號",
+"city": "桃園市",
+"town": "八德區",
+"ll": [
+121.2913,
+24.9497
+],
+"i": "國內外災害搜救與人道援助的民間搜救隊",
+"w": "https://www.rescue.org.tw/",
+"d": "https://www.rescue.org.tw/internal%20reports/Internal_%20q&a-cash.html",
+"reg": "",
+"per": "",
+"seq": "",
+"st": "已立案",
+"src": [
+"https://www.rescue.org.tw/"
+],
+"v": "2026-12-20",
+"fin": "https://www.rescue.org.tw/internal%20reports/Internal_cash.html",
+"ar": "全國",
+"inv": "",
+"note": "官網只提供劃撥、匯款等捐款方式；未列法人全名與立案字號；官網未列立案字號，待以政府系統確認"
+},
+{
+"n": "社團法人台灣海洋環境教育推廣協會",
+"t": "社團法人",
+"c1": [
+"環境與生態"
+],
+"c2": [
+"海洋與淨灘"
+],
+"a": "台北市北投區致遠一路二段111巷5號1樓",
+"city": "台北市",
+"town": "北投區",
+"ll": [
+121.5178,
+25.1482
+],
+"i": "關懷海洋，創造人與海洋更友善的關係",
+"w": "https://tamee.eoffering.org.tw/",
+"d": "https://tamee.eoffering.org.tw/contents/project",
+"reg": "",
+"per": "",
+"seq": "1300",
+"st": "已立案",
+"src": [
+"https://tamee.eoffering.org.tw/",
+"https://data.gov.tw/dataset/13603"
+],
+"v": "2026-12-20",
+"fin": "",
+"ar": "全國",
+"inv": "",
+"note": "地址取自官網；內政部名冊會址為新北市樹林區"
+},
+{
+"n": "社團法人台灣環境保護聯盟",
+"t": "社團法人",
+"c1": [
+"環境與生態"
+],
+"c2": [
+"森林與棲地保育",
+"氣候與能源"
+],
+"a": "台北市中正區汀州路三段107號2樓",
+"city": "台北市",
+"town": "中正區",
+"ll": [
+121.5198,
+25.0325
+],
+"i": "長期投入反核、反污染、保護山林與海岸",
+"w": "https://tepu.org.tw/",
+"d": "https://core.newebpay.com/EPG/tepu/qNxnE4",
+"reg": "",
+"per": "",
+"seq": "22318",
+"st": "已立案",
+"src": [
+"https://tepu.org.tw/",
+"https://data.gov.tw/dataset/13603"
+],
+"v": "2026-12-20",
+"fin": "https://tepu.org.tw/?page_id=6658",
+"ar": "全國",
+"inv": "456789",
+"note": ""
+},
+{
+"n": "社團法人台灣關愛之家協會",
+"t": "社團法人",
+"c1": [
+"醫療與疾病",
+"兒童與青少年"
+],
+"c2": [
+"愛滋關懷"
+],
+"a": "台北市文山區興隆路三段247號1樓",
+"city": "台北市",
+"town": "文山區",
+"ll": [
+121.574,
+24.9887
+],
+"i": "愛滋感染者中途之家，照顧愛滋寶寶與媽媽",
+"w": "https://www.hhat.org/",
+"d": "https://www.hhat.org/proj",
+"reg": "",
+"per": "",
+"seq": "19567",
+"st": "已立案",
+"src": [
+"https://www.hhat.org/",
+"https://data.gov.tw/dataset/13603"
+],
+"v": "2026-12-20",
+"fin": "",
+"ar": "全國",
+"inv": "25985",
+"note": "地址取自官網；內政部名冊會址為興隆路3段255巷"
+},
+{
+"n": "社團法人台灣芒草心慈善協會",
+"t": "社團法人",
+"c1": [
+"弱勢家庭與貧困"
+],
+"c2": [
+"街友"
+],
+"a": "台北市萬華區艋舺大道120巷38弄12號1樓",
+"city": "台北市",
+"town": "萬華區",
+"ll": [
+121.4973,
+25.0294
+],
+"i": "陪伴無家者自立，讓每個人都能被接住",
+"w": "https://www.homelesstaiwan.org/",
+"d": "https://homelesstaiwan.neticrm.tw/civicrm/contribute/transact?reset=1&id=5",
+"reg": "",
+"per": "衛部救字第1141364829號",
+"seq": "1885",
+"st": "已立案",
+"src": [
+"https://www.homelesstaiwan.org/",
+"https://data.gov.tw/dataset/13603"
+],
+"v": "2026-12-20",
+"fin": "",
+"ar": "全國",
+"inv": "9487",
+"note": "地址取自官網；內政部名冊會址為雅江街"
+}
+]
