@@ -8,4 +8,4 @@
 
 新增團體時請一律加在清單最後面，因為分享連結 `#org-N` 用的是順序編號。
 
-聯絡信箱：twislandgood@gmail.com
+聯絡信箱：contact@twislandgood.org

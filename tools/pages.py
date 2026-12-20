@@ -62,7 +62,7 @@ def head(title, desc, path, extra=''):
 """
 
 FOOT = """<footer>資料由島嶼善行整理，皆附官方來源；捐款前仍建議到團體官網確認最新資訊。<br>
-<a href="../">回到地圖</a> · <a href="./">全部團體列表</a> · 申請收錄或更新資料：<a href="mailto:twislandgood@gmail.com">twislandgood@gmail.com</a></footer></div></body></html>
+<a href="../">回到地圖</a> · <a href="./">全部團體列表</a> · 申請收錄或更新資料：<a href="mailto:contact@twislandgood.org">contact@twislandgood.org</a></footer></div></body></html>
 """
 
 for k, o in enumerate(D):
