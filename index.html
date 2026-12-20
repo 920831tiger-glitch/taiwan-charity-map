@@ -3,7 +3,7 @@
 <head>
 <link rel="artifact-thumbnail" href="thumb.png">
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-SqlQc/3lnA3qjG90hzQn/TzslP14BICv2TswxwlPghk='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-UzibGm0OMxGWmBTD9WhMbVzzC72/a/I0zzBx9Ito6rk='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="依服務對象找台灣公益團體：查證資料、捐款連結、發票愛心碼、物資需求，一張地圖看完。">
@@ -38,6 +38,8 @@ button{font:inherit;color:inherit}
  background:var(--noise),radial-gradient(circle at 18% 78%,light-dark(rgba(188,94,43,.10),rgba(196,159,46,.07)) 0 22%,transparent 22.2%),radial-gradient(circle at 88% 12%,light-dark(rgba(142,156,87,.12),rgba(142,156,87,.07)) 0 16%,transparent 16.2%),radial-gradient(ellipse at 40% 45%,var(--sea2),var(--sea) 75%)}
 #map:active{cursor:grabbing}
 .cty{fill:var(--land);stroke:var(--edge);stroke-width:1.4;stroke-linejoin:round;vector-effect:non-scaling-stroke;filter:drop-shadow(0 4px 10px light-dark(rgba(74,55,40,.18),rgba(0,0,0,.45)))}
+@media(max-width:720px),(pointer:coarse){.panel,.tab,.zoom button{backdrop-filter:none!important;-webkit-backdrop-filter:none!important}.cty{filter:none}}
+.moving .dot,.moving .clu circle{filter:none!important}.moving #tlab{display:none}
 .twn{fill:none;stroke:light-dark(#d9c3a5,#6b4e3a);stroke-width:.8;stroke-dasharray:3 3;vector-effect:non-scaling-stroke;pointer-events:none}
 .tlab{fill:light-dark(#a8896a,#8f6c55);text-anchor:middle;pointer-events:none;paint-order:stroke;stroke:var(--land);font-weight:500}
 .clab{font-weight:700;fill:light-dark(#c4a882,#a47764);text-anchor:middle;pointer-events:none;paint-order:stroke;stroke:var(--land)}
@@ -328,7 +330,7 @@ async function loadTowns(){twLoading=true;try{const t=await fetch('towns.json').
   d3.select('#twn').selectAll('path').data(TW).join('path').attr('class','twn').attr('d',PATH);
   d3.select('#tlab').selectAll('text').data(TW).join('text').attr('class','tlab').attr('transform',f=>`translate(${PATH.centroid(f)})`).attr('dy','.35em').text(f=>f.properties.n);
   place()}catch(e){twLoading=false}}
-function place(){
+function place(fast){
   if(!pg)return;
   pg.attr('transform',o=>{o.xy=[o.base[0]+o.off[0]*7/K,o.base[1]+o.off[1]*7/K];return `translate(${o.xy})`})
     .classed('dim',o=>!match(o));
@@ -337,6 +339,7 @@ function place(){
   const big=TW&&TA*K*K>2600;
   d3.selectAll('.clab').style('font-size',`${13/K}px`).style('stroke-width',`${3/K}px`).style('display',big||K>10?'none':null);
   d3.select('#twn').style('display',TW&&TA*K*K>900?null:'none');
+  if(fast){const cs=d3.select('#clu').selectAll('g');cs.select('circle').attr('r',g=>(13+Math.min(9,g.length*.4))/K);cs.select('text').style('font-size',`${13/K}px`);return}
   d3.selectAll('.tlab').style('font-size',`${11/K}px`).style('stroke-width',`${3/K}px`).style('display',f=>big&&f.a*K*K>1800?null:'none');
   cluster();
 }
@@ -406,7 +409,7 @@ function towns(){const t=$('town');if(!S.city){t.hidden=true;S.town='';return}
   if(!T.includes(S.town))S.town='';
   const key=S.city+'|'+T.join();if(t.dataset.key!==key){t.dataset.key=key;t.innerHTML='<option value="">全部區域</option>'+T.map(x=>`<option value="${esc(x)}">${esc(x)}（${L.filter(o=>o.town===x).length}）</option>`).join('')}
   t.hidden=false;t.value=S.town}
-function zoomTo(c,t){if(!PATH)return;const norm=x=>x.replace(/臺/g,'台');
+function zoomArea(c,t){if(!PATH)return;const norm=x=>x.replace(/臺/g,'台');
   let f=t&&TW?TW.find(f=>norm(f.properties.c)===c&&f.properties.n===t):null;
   if(!f&&c)f=d3.select('#cty').selectAll('path').data().find(f=>norm(f.properties.COUNTYNAME)===c);
   if(f){const bb=PATH.bounds(f);fitBox(bb[0],bb[1],60)}}
@@ -443,7 +446,7 @@ async function boot(){
   pg.append('title').text(o=>short(o.n));
   const pick=o=>{S.sel=o.k;S.view='list';render();fly(o)};
   pg.on('click',(e,o)=>pick(o)).on('keydown',(e,o)=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();pick(o)}});
-  zoom=d3.zoom().scaleExtent([.2,90]).on('zoom',e=>{K=e.transform.k;d3.select('#zg').attr('transform',e.transform);place()});
+  zoom=d3.zoom().scaleExtent([.2,90]).on('start',()=>svg.classed('moving',true)).on('end',()=>{svg.classed('moving',false);place()}).on('zoom',e=>{K=e.transform.k;d3.select('#zg').attr('transform',e.transform);place(1)});
   svg.call(zoom).on('dblclick.zoom',null);
   setTimeout(loadTowns,1200);
   $('zin').onclick=()=>svg.transition().duration(250).call(zoom.scaleBy,1.6);
@@ -526,8 +529,8 @@ $('body').addEventListener('click',e=>{
   if(e.target.closest('[data-back]')){S.sel=-1;S.view='list';render();return}
   const it=e.target.closest('.item');if(it){const o=D[+it.dataset.k];S.sel=o.k;render();fly(o)}});
 $('q').addEventListener('input',e=>{S.q=e.target.value.trim();S.sel=-1;S.view='list';place();list()});
-$('city').addEventListener('change',e=>{S.city=e.target.value;S.town='';S.sel=-1;S.view='list';render();zoomTo(S.city,'')});
-$('town').addEventListener('change',e=>{S.town=e.target.value;S.sel=-1;S.view='list';render();zoomTo(S.city,S.town)});
+$('city').addEventListener('change',e=>{S.city=e.target.value;S.town='';S.sel=-1;S.view='list';render();zoomArea(S.city,'')});
+$('town').addEventListener('change',e=>{S.town=e.target.value;S.sel=-1;S.view='list';render();zoomArea(S.city,S.town)});
 $('fPer').addEventListener('click',()=>{S.per=!S.per;S.sel=-1;S.view='list';render()});
 $('fFin').addEventListener('click',()=>{S.fin=!S.fin;S.sel=-1;S.view='list';render()});
 $('sort').addEventListener('change',e=>{S.sort=e.target.value;S.sel=-1;S.view='list';if(S.sort==='near'&&!S.me){locate();return}render()});
