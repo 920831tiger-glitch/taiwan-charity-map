@@ -3,7 +3,7 @@
 <head>
 <link rel="artifact-thumbnail" href="thumb.png">
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-9HnZa3TabI25Yn/uU4sdRHJHnUq5ddtx8uxAdr2aT90='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-gOTFkijLB0BDuHrwMe8iNOuD4Y4pEx41hmR5u1pPGSg='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="依服務對象找台灣公益團體：查證資料、捐款連結、發票愛心碼、物資需求，一張地圖看完。">
@@ -191,6 +191,7 @@ dt{color:var(--soft)}dd{margin:0;overflow-wrap:anywhere}
 .inv button{min-height:36px;padding:2px 14px;border-radius:999px;border:1px solid #c49f2e;background:none;color:light-dark(#8a6a12,#e9c46a);font-weight:700;cursor:pointer;font-size:13.5px}
 .fm.iv{background:#c49f2e}
 .fm.gd{background:#6b8e4e}
+.spot{margin:12px 0;padding:14px 16px;border-radius:16px;background:var(--chip);border:1.5px solid var(--hot)}.spot h3{margin:2px 0;font-family:'Noto Serif TC',serif;font-size:18px}.spot .sm{margin:0 0 6px;font-size:13px;color:var(--soft)}.spot p{font-size:14px;line-height:1.65;margin:4px 0}.spot .hand{color:var(--hot);margin:0}.spotb{display:block;width:auto;margin-top:6px;padding:8px 0;color:var(--hot);font-weight:700}
 .think{margin:4px 0 12px;padding:12px 14px;border-radius:14px;background:var(--chip);border:1px solid var(--line)}.think b{font-family:'Noto Serif TC',serif;color:var(--hot)}.think ol{margin:6px 0 0;padding-left:1.3em;display:grid;gap:6px;font-size:14px;line-height:1.6}.think li span{font-weight:700;margin-right:4px}.rot{margin:0 6px 8px;font-size:12.5px;color:var(--soft)}.fm.km{background:var(--hot)}
 .gdb{margin:4px 0 10px;padding:10px 14px;border-radius:14px;border:1.5px dashed #6b8e4e;background:light-dark(#f1f5ea,rgba(107,142,78,.1))}.gdb b{display:block;margin-bottom:4px}.gdb p{margin:0 0 6px;line-height:1.6}.gdb a{font-weight:600}
 .shbox[hidden]{display:none}
@@ -273,7 +274,7 @@ dt{color:var(--soft)}dd{margin:0;overflow-wrap:anywhere}
 <p class="mail">聯絡信箱：<a href="mailto:contact@twislandgood.org?subject=%E7%94%B3%E8%AB%8B%E6%94%B6%E9%8C%84%E6%88%96%E6%9B%B4%E6%96%B0%E8%B3%87%E6%96%99">contact@twislandgood.org</a><br><small>來信請附團體全名、立案或勸募字號、官網與捐款頁連結，以及證明文件。</small></p>
 <h2>資料怎麼查證</h2>
 <ul><li>協會比對內政部〈<a href="https://data.gov.tw/dataset/13603">全國性人民團體名冊</a>〉。</li>
-<li>基金會以官網公布的立案字號、公益勸募許可文號為準，標示「確認中」的仍在查證。</li>
+<li>基金會以官網公布的立案字號、公益勸募許可文號為準；官網沒寫的，以財政部〈受捐贈機關或團體捐贈碼清單〉上的統一編號佐證。標示「確認中」的仍在查證。</li>
 <li>捐款連結只取自官網，每筆資料標示最後查證日期。</li>
 <li>發票愛心碼比對財政部〈<a href="https://data.gov.tw/dataset/31868">受捐贈機關或團體捐贈碼清單</a>〉。</li></ul>
 <h2>捐款前請注意</h2>
@@ -347,6 +348,8 @@ function zoomTo(g){const xs=g.map(o=>o.base[0]),ys=g.map(o=>o.base[1]);fitBox([d
 function fitBox(a,b,cap){const A=area(),w=Math.max(b[0]-a[0],1),h=Math.max(b[1]-a[1],1);
   const k=Math.min(cap||90,Math.max(K*1.5,Math.min(A.w/w,A.h/h)*.7,1));
   go(d3.zoomIdentity.translate(A.x+A.w/2-(a[0]+b[0])/2*k,A.y+A.h/2-(a[1]+b[1])/2*k).scale(k))}
+let SP=null;
+const spot=()=>{if(!SP||!D[SP.k])return'';const o=D[SP.k];return `<div class="spot"><p class="hand">本週介紹</p><h3>${esc(o.n)}</h3><p class="sm">${esc(o.c1[0])}・${esc(o.city+o.town)}</p><p>${esc(SP.t)}</p><button class="item spotb" type="button" data-k="${SP.k}">認識這個團體 →</button></div>`};
 const today=()=>{const d=new Date();return d.getFullYear()*10000+(d.getMonth()+1)*100+d.getDate()};
 const hsh=(k,seed)=>{let h=(k+1)*2654435761^seed;h=Math.imul(h^(h>>>16),2246822507);h=Math.imul(h^(h>>>13),3266489909);return (h^(h>>>16))>>>0};
 const rotate=L=>{const sd=today();return [...L].sort((a,b)=>hsh(a.k,sd)-hsh(b.k,sd))};
@@ -359,9 +362,9 @@ function list(){
   const L=D.filter(match);
   $('sum').textContent=`顯示 ${L.length} 個團體`;
   const fresh=!S.c1&&!S.q&&!S.city&&!S.per&&!S.fin&&!S.inv&&!S.gd;
-  const gov=D.filter(o=>o.reg||o.seq||o.per).length;
+  const gov=D.filter(o=>o.reg||o.seq||o.per||o.tid).length;
   const hello=fresh?`<div class="hello"><div class="hi">${ILL}<div><p class="hand">第一次來嗎？</p><h2>依你在乎的對象，找到值得支持的公益團體</h2></div></div>
-   <div class="nums"><div><b>${D.length}</b>個公益團體</div><div><b>${CATS.length}</b>種服務對象</div><div><b>${gov}</b>個有政府字號可查</div></div>
+   ${spot()}<div class="nums"><div><b>${D.length}</b>個公益團體</div><div><b>${CATS.length}</b>種服務對象</div><div><b>${gov}</b>個有政府資料可查</div></div>
    <ol><li>點上方分類，或直接搜尋關鍵字</li><li>點地圖徽章或下方清單看介紹</li><li>先認識他們在做什麼、錢怎麼用，再從官網捐款</li></ol><button class="lucky" type="button" data-lucky><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" style="fill:currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>不知道捐給誰？幫我挑一個</button><button class="lucky alt" type="button" data-wiz>回答 3 個問題，幫我推薦</button><button class="lucky alt" type="button" data-learn>第一次捐款？看捐款小教室</button></div>`:'';
   const item=o=>`<button class="item" type="button" data-k="${o.k}"><span class="badge" style="background:${COL[o.c1[0]]}">${esc(o.c1[0][0])}</span><strong>${esc(short(o.n))}</strong><span>${esc((o.c2.join('・')||o.c1.join('・'))+'・'+o.city+o.town)}${o.fin?'<em class="fm">財務公開</em>':''}${o.inv?'<em class="fm iv">可捐發票</em>':''}${o.gd?'<em class="fm gd">可捐物資</em>':''}</span></button>`;
   let out='';
@@ -375,8 +378,8 @@ function list(){
   $('body').innerHTML=hello+(L.length?out:'<div class="empty">沒有符合的團體，試試清除篩選。</div>');
 }
 function detail(o){
-  const st=o.st==='已立案'&&!(o.reg||o.seq||o.per)?'<span class="tg">立案字號確認中</span>':o.st==='已立案'?'<span class="tg ok">已立案</span>':o.st==='未立案'?'<span class="tg no">未立案</span>':`<span class="tg">${esc(o.st)}</span>`;
-  const rows=[['組織類型',esc(o.t)],['立案字號',esc(o.reg)||'官網未列，確認中'],['勸募許可',esc(o.per)],['內政部名冊',o.seq?`序號 ${esc(o.seq)}`:''],
+  const st=o.st==='已立案'&&!(o.reg||o.seq||o.per||o.tid)?'<span class="tg">立案字號確認中</span>':o.st==='已立案'?'<span class="tg ok">已立案</span>':o.st==='未立案'?'<span class="tg no">未立案</span>':`<span class="tg">${esc(o.st)}</span>`;
+  const rows=[['組織類型',esc(o.t)],['立案字號',esc(o.reg)||(o.tid?'官網未列；已列於財政部受捐贈團體清單':'官網未列，確認中')],['統一編號',o.tid?esc(o.tid)+'（財政部受捐贈團體清單）':''],['勸募許可',esc(o.per)],['內政部名冊',o.seq?`序號 ${esc(o.seq)}`:''],
     ['資料來源',o.src.map(s=>`<a href="${url(s)}">${esc(s.replace(/^https?:\/\//,'').replace(/\/$/,''))}</a>`).join('<br>')],['發票愛心碼',o.inv?esc(o.inv)+'（財政部受捐贈團體清單）':''],['物資捐贈',o.gd?`<a href="${url(o.gd.u)}">${esc(o.gd.u.replace(/^https?:\/\//,'').slice(0,60))}</a>`:''],['財務公開',o.fin?`<a href="${url(o.fin)}">${esc(o.fin.replace(/^https?:\/\//,'').slice(0,60))}</a>`:''],['最後查證',esc(o.v)],['備註',esc(o.note)]].filter(r=>r[1]);
   $('body').innerHTML=`<div class="det"><button class="back" type="button" data-back>← 回到清單</button>
   <h2>${esc(o.n)}</h2><div class="tags">${st}${o.ar&&o.ar!=="全國"?`<span class="tg">在地・${esc(o.ar)}</span>`:"全國"===o.ar?'<span class="tg">全國服務</span>':''}${o.fin?'<span class="tg fin">財務公開</span>':''}${o.c1.map(c=>`<span class="tg" style="border-color:${COL[c]}">${esc(c)}</span>`).join('')}${o.c2.map(c=>`<span class="tg">${esc(c)}</span>`).join('')}</div>
@@ -404,6 +407,7 @@ function home(){const a=area(),k=Math.min(a.w/W0,a.h/H0)*.94;
 
 async function boot(){
   const [topo,data]=await Promise.all([fetch('counties.json').then(r=>r.json()),fetch('data.json').then(r=>r.json())]);
+  try{const sp=await fetch('spotlight.json').then(r=>r.json());const td=new Date().toISOString().slice(0,10);SP=sp.filter(x=>x.from<=td).pop()||null}catch(e){SP=null}
   D=data.filter(o=>o.ll).map((o,k)=>({...o,k}));
   $('total').textContent=D.length;
   const all=topojson.feature(topo,topo.objects.counties);
