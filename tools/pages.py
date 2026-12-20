@@ -56,18 +56,18 @@ def head(title, desc, path, extra=''):
 <meta name="twitter:card" content="summary_large_image">
 <style>{CSS}</style>{extra}
 </head><body><div class="wrap">
-<div class="top"><a class="brand" href="../">台灣公益團體地圖</a><a href="./">全部團體列表</a></div>
+<div class="top"><a class="brand" href="../">島嶼善行</a><a href="./">全部團體列表</a></div>
 """
 
-FOOT = """<footer>資料由台灣公益團體地圖整理，皆附官方來源；捐款前仍建議到團體官網確認最新資訊。<br>
-<a href="../">回到地圖</a> · <a href="./">全部團體列表</a></footer></div></body></html>
+FOOT = """<footer>資料由島嶼善行整理，皆附官方來源；捐款前仍建議到團體官網確認最新資訊。<br>
+<a href="../">回到地圖</a> · <a href="./">全部團體列表</a> · 申請收錄或更新資料：<a href="mailto:twislandgood@gmail.com">twislandgood@gmail.com</a></footer></div></body></html>
 """
 
 for k, o in enumerate(D):
     name = short(o['n'])
     cats = '、'.join(o['c2'] or o['c1'])
     where = o['city'] + o['town']
-    title = f"{name}｜捐款方式與資料查證｜台灣公益團體地圖"
+    title = f"{name}｜捐款方式與資料查證｜島嶼善行"
     desc = f"{o['n']}（{where}）：{o['i']}。服務對象：{'、'.join(o['c1'])}。附捐款連結" + ('、發票愛心碼' if o.get('inv') else '') + ('、物資需求' if o.get('gd') else '') + '與官方資料來源。'
     ld = {"@context": "https://schema.org", "@type": "NGO", "name": o['n'], "url": o['w'],
           "description": o['i'], "address": {"@type": "PostalAddress", "streetAddress": o['a'], "addressRegion": o['city'], "addressCountry": "TW"}}
@@ -103,7 +103,7 @@ body = ''
 for c, items in groups.items():
     li = ''.join(f'<li><a href="{k}.html">{e(short(o["n"]))}</a>　<span class="note">{e(o["city"] + o["town"])}・{e(o["i"])}</span></li>' for k, o in items)
     body += f'<h2 id="{e(c)}">{e(c)}（{len(items)}）</h2><ul class="list">{li}</ul>'
-idx = head('全部公益團體列表｜台灣公益團體地圖', f'台灣 {len(D)} 個公益團體，依服務對象分類，附捐款連結、發票愛心碼、物資需求與官方資料來源。', 'org/') + \
+idx = head('全部公益團體列表｜島嶼善行', f'台灣 {len(D)} 個公益團體，依服務對象分類，附捐款連結、發票愛心碼、物資需求與官方資料來源。', 'org/') + \
       f'<main><h1>全部公益團體列表</h1><p class="lead">共 {len(D)} 個團體，依服務對象分類。每一筆都附官方資料來源。</p>{body}</main>' + FOOT
 open('org/index.html', 'w', encoding='utf-8').write(idx)
 
