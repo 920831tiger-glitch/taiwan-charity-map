@@ -3,7 +3,7 @@
 <head>
 <link rel="artifact-thumbnail" href="thumb.png">
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-UzibGm0OMxGWmBTD9WhMbVzzC72/a/I0zzBx9Ito6rk='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-2RpKpzWQoV+llbCV6Ci/liA522/6LhhAaMM7NrnfTqE='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://api.twislandgood.org; object-src 'none'; base-uri 'self'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="依服務對象找台灣公益團體：查證資料、捐款連結、發票愛心碼、物資需求，一張地圖看完。">
@@ -196,6 +196,7 @@ dt{color:var(--soft)}dd{margin:0;overflow-wrap:anywhere}
 .fm.iv{background:#c49f2e}
 .fm.gd{background:#6b8e4e}
 .spot{margin:12px 0;padding:14px 16px;border-radius:16px;background:var(--chip);border:1.5px solid var(--hot)}.spot h3{margin:2px 0;font-family:'Noto Serif TC',serif;font-size:18px}.spot .sm{margin:0 0 6px;font-size:13px;color:var(--soft)}.spot p{font-size:14px;line-height:1.65;margin:4px 0}.spot .hand{color:var(--hot);margin:0}.spotb{display:block;width:auto;margin-top:6px;padding:8px 0;color:var(--hot);font-weight:700}
+.fbf{margin:6px 0 16px;padding:14px;border-radius:14px;background:var(--chip);border:1px solid var(--line);display:grid;gap:10px}.fbf label{display:grid;gap:4px;font-size:14px;font-weight:700}.fbf input,.fbf select,.fbf textarea{font:inherit;font-weight:400;color:var(--ink);background:var(--glass);border:1px solid var(--line);border-radius:10px;padding:9px 11px}.fbf textarea{min-height:110px;resize:vertical}.fbf .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}.fbf small{font-weight:400;opacity:.8}#fbmsg{font-size:14px;font-weight:700;min-height:1.2em}.fbk{margin:0 0 12px;background:none;border:1px dashed var(--line);border-radius:999px;padding:8px 14px;color:var(--ink);cursor:pointer;font:inherit;font-size:14px}
 .think{margin:4px 0 12px;padding:12px 14px;border-radius:14px;background:var(--chip);border:1px solid var(--line)}.think b{font-family:'Noto Serif TC',serif;color:var(--hot)}.think ol{margin:6px 0 0;padding-left:1.3em;display:grid;gap:6px;font-size:14px;line-height:1.6}.think li span{font-weight:700;margin-right:4px}.rot{margin:0 6px 8px;font-size:12.5px;color:var(--soft)}.fm.km{background:var(--hot)}
 .gdb{margin:4px 0 10px;padding:10px 14px;border-radius:14px;border:1.5px dashed #6b8e4e;background:light-dark(#f1f5ea,rgba(107,142,78,.1))}.gdb b{display:block;margin-bottom:4px}.gdb p{margin:0 0 6px;line-height:1.6}.gdb a{font-weight:600}
 .shbox[hidden]{display:none}
@@ -278,6 +279,17 @@ dt{color:var(--soft)}dd{margin:0;overflow-wrap:anywhere}
 <p class="mail">聯絡信箱：<a href="mailto:contact@twislandgood.org?subject=%E7%94%B3%E8%AB%8B%E6%94%B6%E9%8C%84%E6%88%96%E6%9B%B4%E6%96%B0%E8%B3%87%E6%96%99">contact@twislandgood.org</a><br><small>來信請附團體全名、立案或勸募字號、官網與捐款頁連結，以及證明文件。</small></p>
 <p><a href="org/">全部團體列表（文字版）</a></p>
 <p class="mail">追蹤我們：<a href="https://www.threads.com/@twislandgood" target="_blank" rel="noopener">Threads @twislandgood</a><br><small>新收錄的團體、每週介紹和網站更新都會在這裡分享，歡迎留言給建議。</small></p>
+<h2 id="fbh">給我們意見</h2>
+<form class="fbf" id="fbf" novalidate>
+<label>想說什麼？<select id="fbk"><option>網站建議</option><option>資料有誤</option><option>推薦新團體</option><option>其他</option></select></label>
+<label>相關團體 <small>（選填）</small><input id="fbo" maxlength="80" placeholder="例如：台灣動物平權促進會"></label>
+<label>內容<textarea id="fbm" maxlength="3000" required placeholder="請盡量寫下原因或資料來源，我們會查證後更新。"></textarea></label>
+<label>你的 Email <small>（選填，想收到回覆再填）</small><input id="fbe" type="email" maxlength="200" autocomplete="email"></label>
+<div class="hp" aria-hidden="true"><label>網站<input id="fbw" tabindex="-1" autocomplete="off"></label></div>
+<button class="lucky" type="submit" style="margin-top:0">送出意見</button>
+<div id="fbmsg" role="status"></div>
+<small>意見會直接寄到 contact@twislandgood.org，只用來改善網站，不會公開或轉給他人。</small>
+</form>
 <h2>資料怎麼查證</h2>
 <ul><li>協會比對內政部〈<a href="https://data.gov.tw/dataset/13603">全國性人民團體名冊</a>〉。</li>
 <li>基金會以官網公布的立案字號、公益勸募許可文號為準；官網沒寫的，以財政部〈受捐贈機關或團體捐贈碼清單〉上的統一編號佐證。標示「確認中」的仍在查證。</li>
@@ -402,6 +414,7 @@ function detail(o){
   <div class="cta2">${o.fin?`<a class="finl" href="${url(o.fin)}">查看財報／徵信</a>`:'<span class="nofin">官網上找不到財報或徵信頁</span>'}<button class="share" type="button" data-share="${o.k}">分享這個團體</button></div>
   ${o.inv?`<div class="inv"><span>發票愛心碼</span><b>${esc(o.inv)}</b><button type="button" data-inv="${esc(o.inv)}">複製</button><small id="invmsg">結帳時說「要捐發票」並報這組號碼，就能把發票捐給這個團體。</small></div>`:''}${o.gd?`<div class="gdb"><b>可以捐物資</b><p>${esc(o.gd.s)}</p><a href="${url(o.gd.u)}" target="_blank" rel="noopener">看官方物資需求 ↗</a><br><small>需求會變動，寄出前請先看官網最新公告或聯繫團體。</small></div>`:''}<div class="shbox" id="shbox" hidden><input id="shurl" readonly aria-label="分享連結"><span id="shmsg"></span></div>
   <div class="think"><b>捐款前想一想</b><ol><li><span>他們在做什麼？</span>先讀一下官網的服務內容，看看是不是你認同的做法。</li><li><span>錢用在哪裡？</span>${o.fin?`可以看看他們公開的<a href="${url(o.fin)}">財報與徵信</a>。`:'官網上找不到財報，可以寫信或打電話詢問。'}</li><li><span>能不能去看看？</span>離你近的團體，可以參觀、當志工或直接詢問。捐款後你也是他們的支持者，你的關心能讓照顧變得更好。</li></ol></div>
+  <button class="fbk" type="button" data-fb="${o.k}">資料有誤或想補充？告訴我們</button>
   <dl>${rows.map(r=>`<dt>${r[0]}</dt><dd>${r[1]}</dd>`).join('')}</dl></div>`;
   $('body').scrollTop=0;
 }
@@ -525,11 +538,22 @@ $('body').addEventListener('click',e=>{
   if(sh){const link=BASE+'#org-'+sh.dataset.share;$('shbox').hidden=false;$('shurl').value=link;
     navigator.clipboard?.writeText(link).then(()=>{$('shmsg').textContent='已複製連結，可以直接貼到社群或 LINE'},()=>{$('shurl').select();$('shmsg').textContent='請長按或複製上面的連結'})??($('shurl').select(),$('shmsg').textContent='請複製上面的連結');return}
   const iv=e.target.closest('[data-inv]');if(iv){const m=$('invmsg');navigator.clipboard?.writeText(iv.dataset.inv).then(()=>{m.textContent='已複製愛心碼 '+iv.dataset.inv},()=>{m.textContent='請記下愛心碼 '+iv.dataset.inv})??(m.textContent='請記下愛心碼 '+iv.dataset.inv);return}
+  const fb=e.target.closest('[data-fb]');if(fb){const o=D[+fb.dataset.fb];S.view='about';S.sel=-1;place();body();$('fbk').value='資料有誤';$('fbo').value=o.n;$('fbh').scrollIntoView();$('fbm').focus({preventScroll:true});return}
   if(e.target.closest('[data-wiz]')){openWiz();return}
   if(e.target.closest('[data-learn]')){S.view='learn';S.sel=-1;place();body();$('body').scrollTop=0;return}
   if(e.target.closest('[data-lucky]')){const L=D.filter(match);const o=L[Math.floor(Math.random()*L.length)];if(o){S.sel=o.k;render();fly(o)}return}
   if(e.target.closest('[data-back]')){S.sel=-1;S.view='list';render();return}
   const it=e.target.closest('.item');if(it){const o=D[+it.dataset.k];S.sel=o.k;render();fly(o)}});
+const FB='https://api.twislandgood.org/feedback';
+$('body').addEventListener('submit',async e=>{if(e.target.id!=='fbf')return;e.preventDefault();
+  const m=$('fbmsg'),b=e.target.querySelector('button[type=submit]'),msg=$('fbm').value.trim(),em=$('fbe').value.trim();
+  if(msg.length<2){m.textContent='請先寫下內容';$('fbm').focus();return}
+  if(em&&!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em)){m.textContent='Email 格式好像不對，可以留空';$('fbe').focus();return}
+  b.disabled=true;m.textContent='送出中…';
+  try{const r=await fetch(FB,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({kind:$('fbk').value,org:$('fbo').value.trim(),msg,email:em,website:$('fbw').value,page:location.href.slice(0,300)})});
+    if(!r.ok)throw 0;e.target.reset();m.textContent='謝謝你！意見已經送出，我們會盡快查看。'}
+  catch(_){m.innerHTML='送出失敗，請改寄信到 <a href="mailto:contact@twislandgood.org">contact@twislandgood.org</a>。'}
+  finally{b.disabled=false}});
 $('q').addEventListener('input',e=>{S.q=e.target.value.trim();S.sel=-1;S.view='list';place();list()});
 $('city').addEventListener('change',e=>{S.city=e.target.value;S.town='';S.sel=-1;S.view='list';render();zoomArea(S.city,'')});
 $('town').addEventListener('change',e=>{S.town=e.target.value;S.sel=-1;S.view='list';render();zoomArea(S.city,S.town)});
