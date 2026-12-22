@@ -4,7 +4,7 @@
 <link rel="artifact-thumbnail" href="thumb.png">
 <meta charset="utf-8">
 <link rel="icon" href="favicon.ico" sizes="any"><link rel="icon" href="fav.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="apple-touch-icon.png">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-2RpKpzWQoV+llbCV6Ci/liA522/6LhhAaMM7NrnfTqE='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://api.twislandgood.org; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://static.cloudflareinsights.com 'sha256-2RpKpzWQoV+llbCV6Ci/liA522/6LhhAaMM7NrnfTqE='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://api.twislandgood.org https://cloudflareinsights.com; object-src 'none'; base-uri 'self'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="依服務對象找台灣公益團體：查證資料、捐款連結、發票愛心碼、物資需求，一張地圖看完。">
@@ -574,5 +574,6 @@ addEventListener('claude:export',e=>e.detail.setRows('#body',D.filter(match).map
 if(window.d3&&window.topojson)boot().catch(()=>{$('load').textContent='地圖載入失敗，請重新整理'});else $('load').textContent='地圖元件載入失敗，請重新整理';
 }
 </script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "6d94d6ad04ec4279b04513b9605f6251"}'></script>
 </body>
 </html>
