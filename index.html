@@ -217,6 +217,8 @@ dt{color:var(--soft)}dd{margin:0;overflow-wrap:anywhere}
 .learn p,.learn li{font-size:14.5px}
 .learn ul{padding-left:1.2em;margin:4px 0}
 .learn .tip{padding:10px 14px;border-radius:12px;background:light-dark(#fdf6e3,rgba(196,159,46,.08));border:1.5px dashed #c49f2e;font-size:14px;margin:10px 0}
+.ibtn.tl{display:inline-flex;align-items:center;color:inherit;text-decoration:none;white-space:nowrap}.row .ibtn{white-space:nowrap}@media(max-width:720px){.tl span{display:none}.row .ibtn{padding:0 11px}.row{gap:6px}.row #q{min-width:0}}
+@media(min-width:721px) and (max-width:1150px){.row{flex-wrap:wrap}.row #q{flex:1 0 100%}.row button,.row .tl{flex:1;justify-content:center}}
 .ibtn.lrn{font-weight:700}
 </style>
 </head>
@@ -234,7 +236,7 @@ dt{color:var(--soft)}dd{margin:0;overflow-wrap:anywhere}
 <aside class="panel" id="panel" aria-label="團體清單">
 <button class="grab" id="grab" type="button" aria-label="調整面板高度"></button>
 <div class="head">
-<div class="row"><input type="search" id="q" placeholder="搜尋：狗、街友、癌症…" aria-label="搜尋團體"><button class="reco" id="recoBtn" type="button">幫我推薦</button><button class="ibtn" id="aboutBtn" type="button">關於</button></div>
+<div class="row"><input type="search" id="q" placeholder="搜尋：狗、街友、癌症…" aria-label="搜尋團體"><button class="reco" id="recoBtn" type="button">幫我推薦</button><a class="ibtn tl" href="guide/" aria-label="主題整理：捐發票、二手物資、食物">主題<span>整理</span></a><button class="ibtn" id="aboutBtn" type="button">關於</button></div>
 <div class="subs" id="subs" role="group" aria-label="細項"></div>
 <div class="flt"><select id="city" aria-label="縣市"><option value="">全部縣市</option></select><select id="town" aria-label="鄉鎮區" hidden><option value="">全部區域</option></select><button type="button" class="tog" id="fPer" aria-pressed="false">有勸募許可</button><button type="button" class="tog" id="fFin" aria-pressed="false">財務公開</button><button type="button" class="tog" id="fInv" aria-pressed="false">可捐發票</button><button type="button" class="tog" id="fGd" aria-pressed="false">可捐物資</button></div>
 <div class="meta"><span id="sum"></span><select class="sort" id="sort" aria-label="排序"><option value="">每日輪換</option><option value="near">離我最近</option><option value="city">依縣市分組</option><option value="cat">依服務對象分組</option><option value="new">最近新增</option></select><button type="button" id="reset">清除篩選</button></div>
