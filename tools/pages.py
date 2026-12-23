@@ -1,8 +1,10 @@
 """Build one static page per organisation (org/N.html), an index (org/index.html),
-and sitemap.xml from data.json, so search engines can find each group.
+topic pages (guide/*.html, see guides.py) and sitemap.xml from data.json, so search engines can find each group.
 Run from the repository root:  python3 tools/pages.py
 N is the row index in data.json, the same number used by the map's #org-N links."""
-import json, html, os, datetime
+import json, html, os, sys, datetime
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import guides
 
 BASE = 'https://twislandgood.org/'
 D = json.load(open('data.json', encoding='utf-8'))
@@ -82,8 +84,8 @@ for k, o in enumerate(D):
             ('最後查證', e(o['v'])), ('備註', e(o['note']))]
     dl = ''.join(f'<dt>{a}</dt><dd>{b}</dd>' for a, b in rows if b)
     tags = ''.join(f'<li>{e(c)}</li>' for c in o['c1'] + o['c2'])
-    inv = f'<div class="box inv"><strong>發票愛心碼 {e(o["inv"])}</strong><br>結帳時說「要捐發票」並報這組號碼，就能把發票捐給這個團體（財政部受捐贈機關或團體清單）。</div>' if o.get('inv') else ''
-    gd = f'<div class="box"><strong>可以捐物資</strong><br>{e(o["gd"]["s"])}<br><a href="{e(o["gd"]["u"])}" rel="noopener">看官方物資需求</a><br><span class="note">需求會變動，寄出前請先看官網最新公告或聯繫團體。</span></div>' if o.get('gd') else ''
+    inv = f'<div class="box inv"><strong>發票愛心碼 {e(o["inv"])}</strong><br>結帳時說「要捐發票」並報這組號碼，就能把發票捐給這個團體（財政部受捐贈機關或團體清單）。<br><a href="../guide/{"animal-invoice-codes" if "動物" in o["c1"] else "invoice-codes"}.html">看更多團體的愛心碼</a></div>' if o.get('inv') else ''
+    gd = f'<div class="box"><strong>可以捐物資</strong><br>{e(o["gd"]["s"])}<br><a href="{e(o["gd"]["u"])}" rel="noopener">看官方物資需求</a><br><span class="note">需求會變動，寄出前請先看官網最新公告或聯繫團體。</span><br><a href="../guide/{"animal-supplies" if "動物" in o["c1"] else "donate-goods"}.html">看更多收物資的團體</a></div>' if o.get('gd') else ''
     src = ''.join(f'<li><a href="{e(s)}" rel="noopener">{e(s)}</a></li>' for s in o['src'])
     page = head(title, desc, f'org/{k}.html', extra) + f"""<main>
 <h1>{e(o['n'])}</h1>
@@ -107,10 +109,10 @@ for c, items in groups.items():
     li = ''.join(f'<li><a href="{k}.html">{e(short(o["n"]))}</a>　<span class="note">{e(o["city"] + o["town"])}・{e(o["i"])}</span></li>' for k, o in items)
     body += f'<h2 id="{e(c)}">{e(c)}（{len(items)}）</h2><ul class="list">{li}</ul>'
 idx = head('全部公益團體列表｜島嶼善行', f'台灣 {len(D)} 個公益團體，依服務對象分類，附捐款連結、發票愛心碼、物資需求與官方資料來源。', 'org/') + \
-      f'<main><h1>全部公益團體列表</h1><p class="lead">共 {len(D)} 個團體，依服務對象分類。每一筆都附官方資料來源。</p>{body}</main>' + FOOT
+      f'<main><h1>全部公益團體列表</h1><p class="lead">共 {len(D)} 個團體，依服務對象分類。每一筆都附官方資料來源。也可以看<a href="../guide/">主題整理</a>：捐發票、捐物資、捐食物。</p>{body}</main>' + FOOT
 open('org/index.html', 'w', encoding='utf-8').write(idx)
 
-urls = [BASE, BASE + 'org/'] + [f'{BASE}org/{k}.html' for k in range(len(D))]
+urls = [BASE, BASE + 'org/'] + [BASE + p for p in guides.build(D, head, FOOT, short, BASE)] + [f'{BASE}org/{k}.html' for k in range(len(D))]
 open('sitemap.xml', 'w', encoding='utf-8').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
     ''.join(f'<url><loc>{u}</loc><lastmod>{TODAY}</lastmod></url>\n' for u in urls) + '</urlset>\n')
 print(len(D), 'pages')
