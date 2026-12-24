@@ -78,6 +78,7 @@ for k, o in enumerate(D):
           "description": o['i'], "address": {"@type": "PostalAddress", "streetAddress": o['a'], "addressRegion": o['city'], "addressCountry": "TW"}}
     extra = '\n<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False).replace('</', '<\\/') + '</script>'
     rows = [('組織類型', e(o['t'])), ('立案狀態', e(o['st'])), ('服務地區', '全國' if o['ar'] == '全國' else '在地・' + e(o['ar'])),
+            ('服務據點', '、'.join(e(c) for c in o['sv']['c']) + f'（<a href="{e(o["sv"]["u"])}" rel="noopener">官網據點列表</a>）' if o.get('sv') else ''),
             ('地址', e(o['a'])), ('官網', f'<a href="{e(o["w"])}" rel="noopener">{e(o["w"])}</a>'),
             ('立案字號', e(o['reg']) or ('官網未列；已列於財政部受捐贈團體清單' if o.get('tid') else '')), ('統一編號', e(o.get('tid')) + ('（財政部受捐贈團體清單）' if o.get('tid') else '')), ('勸募許可', e(o['per'])),
             ('財務公開', f'<a href="{e(o["fin"])}" rel="noopener">{e(o["fin"])}</a>' if o.get('fin') else ''),

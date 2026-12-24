@@ -4,7 +4,7 @@
 <link rel="artifact-thumbnail" href="thumb.png">
 <meta charset="utf-8">
 <link rel="icon" href="favicon.ico" sizes="any"><link rel="icon" href="fav.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="apple-touch-icon.png">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://static.cloudflareinsights.com 'sha256-4/pHGCh6z7lnIZ1Su1dh7ZLCIVDEAp5/lxsQfFWejIk='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://api.twislandgood.org https://cloudflareinsights.com; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://static.cloudflareinsights.com 'sha256-WGnJgPWDLhIXyv0uO4BVt6p0YQw6wKjXjQNj4YqVZ+c='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://api.twislandgood.org https://cloudflareinsights.com; object-src 'none'; base-uri 'self'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="依服務對象找台灣公益團體：查證資料、捐款連結、發票愛心碼、物資需求，一張地圖看完。">
@@ -281,7 +281,7 @@ dt{color:var(--soft)}dd{margin:0;overflow-wrap:anywhere}
 <p>還沒收錄的公益團體，歡迎來信並附上立案證書或相關證明；已收錄的團體資料有變動，也請來信通知。</p>
 <p><a href="org/">全部團體列表（文字版）</a>・<a href="guide/">主題整理</a></p>
 <p class="mail">聯絡信箱：<a href="mailto:contact@twislandgood.org?subject=%E7%94%B3%E8%AB%8B%E6%94%B6%E9%8C%84%E6%88%96%E6%9B%B4%E6%96%B0%E8%B3%87%E6%96%99">contact@twislandgood.org</a><br><small>來信請附團體全名、立案或勸募字號、官網與捐款頁連結，以及證明文件。</small></p>
-<p><a href="org/">全部團體列表（文字版）</a></p>
+<p><a href="org/">全部團體列表（文字版）</a>・<a href="guide/">主題整理</a></p>
 <p class="mail">追蹤我們：<a href="https://www.threads.com/@twislandgood" target="_blank" rel="noopener">Threads @twislandgood</a><br><small>新收錄的團體、每週介紹和網站更新都會在這裡分享，歡迎留言給建議。</small></p>
 <h2 id="fbh">給我們意見</h2>
 <form class="fbf" id="fbf" novalidate>
@@ -331,7 +331,8 @@ const BASE='https://claude.ai/artifact/Ln5Yk7aP1nfS1t6eBQDVxt';
 const setHash=k=>{try{if(k>=0)history.replaceState(null,'','#org-'+k);else history.replaceState(null,'',location.pathname+location.search)}catch(e){}};
 const fromHash=()=>{const m=/^#org-(\d+)$/.exec(location.hash);return m&&D[+m[1]]?+m[1]:-1};
 const short=n=>n.replace(/^(財團法人|社團法人)/,'');
-const match=o=>(!S.city||o.city===S.city)&&(!S.town||o.town===S.town)&&(!S.per||!!o.per)&&(!S.fin||!!o.fin)&&(!S.inv||!!o.inv)&&(!S.gd||!!o.gd)&&(!S.c1||o.c1.includes(S.c1))&&(!S.c2||o.c2.includes(S.c2))&&(!S.q||S.q.split(/\s+/).every(w=>[o.n,o.i,o.a,...o.c1,...o.c2].join(' ').includes(w)));
+const inCity=(o,c)=>o.city===c||!!(o.sv&&o.sv.c.includes(c));
+const match=o=>(!S.city||inCity(o,S.city))&&(!S.town||o.town===S.town)&&(!S.per||!!o.per)&&(!S.fin||!!o.fin)&&(!S.inv||!!o.inv)&&(!S.gd||!!o.gd)&&(!S.c1||o.c1.includes(S.c1))&&(!S.c2||o.c2.includes(S.c2))&&(!S.q||S.q.split(/\s+/).every(w=>[o.n,o.i,o.a,...o.c1,...o.c2].join(' ').includes(w)));
 const mob=()=>innerWidth<=720;
 const reduce=()=>matchMedia('(prefers-reduced-motion: reduce)').matches;
 
@@ -396,7 +397,7 @@ function list(){
   const hello=fresh?`<div class="hello"><div class="hi">${ILL}<div><p class="hand">第一次來嗎？</p><h2>依你在乎的對象，找到值得支持的公益團體</h2></div></div>
    ${spot()}<div class="nums"><div><b>${D.length}</b>個公益團體</div><div><b>${CATS.length}</b>種服務對象</div><div><b>${gov}</b>個有政府資料可查</div></div>
    <ol><li>點上方分類，或直接搜尋關鍵字</li><li>點地圖徽章或下方清單看介紹</li><li>先認識他們在做什麼、錢怎麼用，再從官網捐款</li></ol><button class="lucky" type="button" data-lucky><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" style="fill:currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>不知道捐給誰？幫我挑一個</button><button class="lucky alt" type="button" data-wiz>回答 3 個問題，幫我推薦</button><button class="lucky alt" type="button" data-learn>第一次捐款？看捐款小教室</button><p class="topics">想捐東西？看主題整理：<br><a href="guide/invoice-codes.html">發票愛心碼</a>・<a href="guide/secondhand.html">二手物資</a>・<a href="guide/food.html">食物</a>・<a href="guide/animal-supplies.html">飼料</a></p></div>`:'';
-  const item=o=>`<button class="item" type="button" data-k="${o.k}"><span class="badge" style="background:${COL[o.c1[0]]}">${esc(o.c1[0][0])}</span><strong>${esc(short(o.n))}</strong><span>${esc((o.c2.join('・')||o.c1.join('・'))+'・'+o.city+o.town)}${o.fin?'<em class="fm">財務公開</em>':''}${o.inv?'<em class="fm iv">可捐發票</em>':''}${o.gd?'<em class="fm gd">可捐物資</em>':''}</span></button>`;
+  const item=o=>`<button class="item" type="button" data-k="${o.k}"><span class="badge" style="background:${COL[o.c1[0]]}">${esc(o.c1[0][0])}</span><strong>${esc(short(o.n))}</strong><span>${esc((o.c2.join('・')||o.c1.join('・'))+'・'+(S.city&&o.city!==S.city?S.city+'有服務據點':o.city+o.town))}${o.fin?'<em class="fm">財務公開</em>':''}${o.inv?'<em class="fm iv">可捐發票</em>':''}${o.gd?'<em class="fm gd">可捐物資</em>':''}</span></button>`;
   let out='';
   if(S.sort==='near'&&S.me){const ds=o=>dist(S.me,o.ll);out=[...L].sort((a,b)=>ds(a)-ds(b)).map(o=>item(o).replace('</span></button>',`<em class="fm km">約 ${ds(o)<10?ds(o).toFixed(1):Math.round(ds(o))} 公里</em></span></button>`)).join('')}
   else if(S.sort==='new')out=[...L].sort((a,b)=>b.k-a.k).map(item).join('');
@@ -409,7 +410,7 @@ function list(){
 }
 function detail(o){
   const st=o.st==='已立案'&&!(o.reg||o.seq||o.per||o.tid)?'<span class="tg">立案字號確認中</span>':o.st==='已立案'?'<span class="tg ok">已立案</span>':o.st==='未立案'?'<span class="tg no">未立案</span>':`<span class="tg">${esc(o.st)}</span>`;
-  const rows=[['組織類型',esc(o.t)],['立案字號',esc(o.reg)||(o.tid?'官網未列；已列於財政部受捐贈團體清單':'官網未列，確認中')],['統一編號',o.tid?esc(o.tid)+'（財政部受捐贈團體清單）':''],['勸募許可',esc(o.per)],['內政部名冊',o.seq?`序號 ${esc(o.seq)}`:''],
+  const rows=[['組織類型',esc(o.t)],['立案字號',esc(o.reg)||(o.tid?'官網未列；已列於財政部受捐贈團體清單':'官網未列，確認中')],['統一編號',o.tid?esc(o.tid)+'（財政部受捐贈團體清單）':''],['服務據點',o.sv?`${esc(o.sv.c.join('、'))}（<a href="${url(o.sv.u)}">官網據點列表</a>）`:''],['勸募許可',esc(o.per)],['內政部名冊',o.seq?`序號 ${esc(o.seq)}`:''],
     ['資料來源',o.src.map(s=>`<a href="${url(s)}">${esc(s.replace(/^https?:\/\//,'').replace(/\/$/,''))}</a>`).join('<br>')],['發票愛心碼',o.inv?esc(o.inv)+'（財政部受捐贈團體清單）':''],['物資捐贈',o.gd?`<a href="${url(o.gd.u)}">${esc(o.gd.u.replace(/^https?:\/\//,'').slice(0,60))}</a>`:''],['財務公開',o.fin?`<a href="${url(o.fin)}">${esc(o.fin.replace(/^https?:\/\//,'').slice(0,60))}</a>`:''],['最後查證',esc(o.v)],['備註',esc(o.note)]].filter(r=>r[1]);
   $('body').innerHTML=`<div class="det"><button class="back" type="button" data-back>← 回到清單</button>
   <h2>${esc(o.n)}</h2><div class="tags">${st}${o.ar&&o.ar!=="全國"?`<span class="tg">在地・${esc(o.ar)}</span>`:"全國"===o.ar?'<span class="tg">全國服務</span>':''}${o.fin?'<span class="tg fin">財務公開</span>':''}${o.c1.map(c=>`<span class="tg" style="border-color:${COL[c]}">${esc(c)}</span>`).join('')}${o.c2.map(c=>`<span class="tg">${esc(c)}</span>`).join('')}</div>
@@ -473,7 +474,7 @@ async function boot(){
   $('zhome').onclick=home;
   $('load').remove();
   const cities=[...new Set(D.map(o=>o.city))].sort((a,b)=>D.filter(o=>o.city===b).length-D.filter(o=>o.city===a).length);
-  $('city').insertAdjacentHTML('beforeend',cities.map(c=>`<option value="${esc(c)}">${esc(c)}（${D.filter(o=>o.city===c).length}）</option>`).join(''));
+  $('city').insertAdjacentHTML('beforeend',cities.map(c=>`<option value="${esc(c)}">${esc(c)}（${D.filter(o=>inCity(o,c)).length}）</option>`).join(''));
   if(!cities.includes(S.city))S.city='';
   const h0=fromHash();if(h0>=0)S.sel=h0;
   render();
@@ -494,7 +495,7 @@ function closeWiz(){$('wiz').hidden=true;markWiz();if(wizFrom&&wizFrom.focus)try
 function score(o){
   let s=0,why=[];
   if(W.cats.length){const m=o.c1.filter(c=>W.cats.includes(c));if(!m.length)return null;s+=3*m.length;why.push(...m)}
-  if(W.city){if(o.city===W.city){s+=4;why.push(o.ar===W.city?'在地・'+W.city:'會址在'+W.city)}else if(o.ar==='全國'){s+=1;why.push('全國服務')}}
+  if(W.city){if(o.city===W.city){s+=4;why.push(o.ar===W.city?'在地・'+W.city:'會址在'+W.city)}else if(inCity(o,W.city)){s+=3;why.push(W.city+'有服務據點')}else if(o.ar==='全國'){s+=1;why.push('全國服務')}}
   for(const p of W.pref){const ok=p==='per'?!!o.per:p==='fin'?!!o.fin:p==='inv'?!!o.inv:p==='gd'?!!o.gd:!!(o.reg||o.seq);if(ok){s+=3;why.push(p==='per'?'有勸募許可':p==='fin'?'財務公開':p==='inv'?'愛心碼 '+o.inv:p==='gd'?'收物資':'有立案字號')}}
   s+=(o.fin?.5:0)+((o.reg||o.seq||o.per)?.5:0);return {o,s:s+((o.k*7919)%97)/1000,why};
 }
