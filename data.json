@@ -730,22 +730,25 @@
 121.5383,
 25.0698
 ],
-"i": "失智者與家屬支持服務、瑞智學堂",
+"i": "失智者與家屬支持服務、照護及據點服務、年輕型失智症服務（如 Young Coffee 及工作站）",
 "w": "https://www.tada2002.org.tw/",
 "d": "https://tada2002.neticrm.tw/civicrm/contribute/transact?reset=1&id=2",
-"reg": "",
+"reg": "台內社字第0910067178號",
 "per": "",
 "seq": "21416",
 "st": "已立案",
 "src": [
 "https://www.tada2002.org.tw/",
-"https://data.gov.tw/dataset/13603"
+"https://data.gov.tw/dataset/13603",
+"https://tada2002.neticrm.tw/civicrm/mailing/view?reset=1&id=290",
+"https://tw.charity.yahoo.com/org_info.html?org_id=957",
+"https://www.facebook.com/YOD2017"
 ],
-"v": "2026-12-20",
+"v": "2026-12-30",
 "fin": "https://www.tada2002.org.tw/Donate/Index/9",
 "ar": "全國",
 "inv": "5380",
-"note": "",
+"note": "協會服務中心：台北市中山區中山北路二段116巷9號1樓（年輕型失智症等服務）。立案字號由協會提供，與 Yahoo 公益平台所列相同",
 "gd": null,
 "sv": null,
 "tid": "14915568"
@@ -1494,14 +1497,14 @@
 "c2": [
 "流浪犬貓中途與認養"
 ],
-"a": "新竹市東區明湖路1008巷25弄6號",
-"city": "新竹市",
-"town": "東區",
+"a": "台北市士林區中山北路五段829巷30號1樓",
+"city": "台北市",
+"town": "士林區",
 "ll": [
-120.9926,
-24.7904
+121.5509,
+25.1256
 ],
-"i": "照顧老、病、殘犬，招募陪伴家庭長期照護",
+"i": "老病殘流浪犬的中途與認養，招募陪伴家庭長期照護",
 "w": "https://www.tailwagging.org.tw/",
 "d": "https://tailwagging.neticrm.tw/civicrm/contribute/transact?reset=1&id=24",
 "reg": "台內團字第1110059103號",
@@ -1510,13 +1513,14 @@
 "st": "已立案",
 "src": [
 "https://www.tailwagging.org.tw/",
-"https://data.gov.tw/dataset/13603"
+"https://data.gov.tw/dataset/13603",
+"https://www.tailwagging.org.tw/捐款支持"
 ],
-"v": "2026-12-20",
+"v": "2026-12-30",
 "fin": "https://www.tailwagging.org.tw/捐款徵信",
 "ar": "全國",
 "inv": "1118",
-"note": "地址取自內政部名冊",
+"note": "勸募許可期間到 2026-12-31",
 "gd": {
 "u": "https://www.tailwagging.org.tw/捐贈物資",
 "s": "目前最缺罐罐、公狗尿布、飼料（小顆粒、熟齡或高齡犬）等，請先與協會聯繫。"
@@ -3512,8 +3516,7 @@
 "動物"
 ],
 "c2": [
-"TNR 絕育",
-"流浪犬貓中途與認養"
+"TNR 絕育"
 ],
 "a": "台北市信義區基隆路二段77號5樓",
 "city": "台北市",
@@ -3522,7 +3525,7 @@
 121.5716,
 25.0307
 ],
-"i": "推動浪犬絕育，讓浪狗變少",
+"i": "服務對象是狗，以高強度絕育計畫減少流浪狗",
 "w": "https://www.faithforanimals.org.tw/",
 "d": "https://www.faithforanimals.org.tw/donate",
 "reg": "台內團字第1050010161號",
@@ -3533,11 +3536,11 @@
 "https://www.faithforanimals.org.tw/",
 "https://data.gov.tw/dataset/13603"
 ],
-"v": "2026-12-20",
+"v": "2026-12-30",
 "fin": "https://www.faithforanimals.org.tw/list-of-donation",
 "ar": "全國",
 "inv": "3405",
-"note": "地址取自官網；內政部名冊會址為台北市大安區",
+"note": "勸募許可期間到 2026-12-31；地址取自官網；內政部名冊會址為台北市大安區",
 "gd": null,
 "sv": null,
 "tid": "50256104"
