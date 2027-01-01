@@ -4,7 +4,7 @@
 <link rel="artifact-thumbnail" href="thumb.png">
 <meta charset="utf-8">
 <link rel="icon" href="favicon.ico" sizes="any"><link rel="icon" href="fav.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="apple-touch-icon.png">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://static.cloudflareinsights.com 'sha256-WGnJgPWDLhIXyv0uO4BVt6p0YQw6wKjXjQNj4YqVZ+c='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://api.twislandgood.org https://cloudflareinsights.com; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://static.cloudflareinsights.com 'sha256-1y5Wr0K41MoIhkrJ61olJlD1iPFR8TYWPPAPOc/LzMM='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://api.twislandgood.org https://cloudflareinsights.com; object-src 'none'; base-uri 'self'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="依服務對象找台灣公益團體：查證資料、捐款連結、發票愛心碼、物資需求，一張地圖看完。">
@@ -23,10 +23,10 @@
 :root{color-scheme:light dark;
 --sea:light-dark(#e8d8c4,#24170d);--sea2:light-dark(#efe3d1,#2f1f13);
 --land:light-dark(#fbf6ec,#3b2617);--edge:light-dark(#a0522d,#c49f2e);
---ink:light-dark(#3b2617,#f5ede0);--soft:light-dark(#7f776d,#c4a882);
+--ink:light-dark(#3b2617,#f5ede0);--soft:light-dark(#675d52,#c4a882);
 --glass:light-dark(rgba(251,246,236,.96),rgba(47,31,19,.94));--line:light-dark(#e3d3bc,rgba(196,159,46,.25));
 --plaque:light-dark(#3b2617,#f5ede0);--plaqueInk:light-dark(#f5ede0,#3b2617);--plaqueRim:light-dark(#bc5e2b,#bc5e2b);
---chip:light-dark(#fffaf2,rgba(245,237,224,.06));--hot:#bc5e2b;--hm:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12%2021.35l-1.45-1.32C5.4%2015.36%202%2012.28%202%208.5%202%205.42%204.42%203%207.5%203c1.74%200%203.41.81%204.5%202.09C13.09%203.81%2014.76%203%2016.5%203%2019.58%203%2022%205.42%2022%208.5c0%203.78-3.4%206.86-8.55%2011.54L12%2021.35z'/%3E%3C/svg%3E");--glow:none;
+--chip:light-dark(#fffaf2,rgba(245,237,224,.06));--hot:#b05524;--hott:light-dark(#a34d1f,#e8935f);--hm:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12%2021.35l-1.45-1.32C5.4%2015.36%202%2012.28%202%208.5%202%205.42%204.42%203%207.5%203c1.74%200%203.41.81%204.5%202.09C13.09%203.81%2014.76%203%2016.5%203%2019.58%203%2022%205.42%2022%208.5c0%203.78-3.4%206.86-8.55%2011.54L12%2021.35z'/%3E%3C/svg%3E");--glow:none;
 --noise:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .29 0 0 0 0 .21 0 0 0 0 .16 0 0 0 .09 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
@@ -42,8 +42,8 @@ button{font:inherit;color:inherit}
 @media(max-width:720px),(pointer:coarse){.panel,.tab,.zoom button{backdrop-filter:none!important;-webkit-backdrop-filter:none!important}.cty{filter:none}}
 .moving .dot,.moving .clu circle{filter:none!important}.moving #tlab{display:none}
 .twn{fill:none;stroke:light-dark(#d9c3a5,#6b4e3a);stroke-width:.8;stroke-dasharray:3 3;vector-effect:non-scaling-stroke;pointer-events:none}
-.tlab{fill:light-dark(#a8896a,#8f6c55);text-anchor:middle;pointer-events:none;paint-order:stroke;stroke:var(--land);font-weight:500}
-.clab{font-weight:700;fill:light-dark(#c4a882,#a47764);text-anchor:middle;pointer-events:none;paint-order:stroke;stroke:var(--land)}
+.tlab{fill:light-dark(#80623f,#b8957a);text-anchor:middle;pointer-events:none;paint-order:stroke;stroke:var(--land);font-weight:500}
+.clab{font-weight:700;fill:light-dark(#80623f,#c4a080);text-anchor:middle;pointer-events:none;paint-order:stroke;stroke:var(--land)}
 .pin{cursor:pointer}
 .pin .dot{stroke:light-dark(#fffaf0,#f4e6d2);stroke-width:2.5;vector-effect:non-scaling-stroke}
 .pin.dim{opacity:.15}
@@ -63,9 +63,9 @@ button{font:inherit;color:inherit}
  background:var(--glass);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);cursor:pointer;font-size:15px;font-weight:500;box-shadow:0 4px 14px rgba(0,0,0,.14)}
 .tab i{width:14px;height:14px;border-radius:0;-webkit-mask:var(--hm) center/contain no-repeat;mask:var(--hm) center/contain no-repeat;background:var(--c);color:var(--c)}
 .tab b{font-weight:700;color:var(--soft);font-size:13px}
-.tab[aria-pressed=true]{background:var(--c);color:#fff;border-color:transparent}
-.tab[aria-pressed=true] b{color:#fff}
-.tab[aria-pressed=true] i{background:#fff}
+.tab[aria-pressed=true]{background:var(--c);color:var(--cx,#fff);border-color:transparent}
+.tab[aria-pressed=true] b{color:inherit}
+.tab[aria-pressed=true] i{background:currentColor}
 .tab:hover{box-shadow:0 6px 16px rgba(188,94,43,.22)}
 
 .panel{position:fixed;z-index:4;right:16px;top:80px;bottom:16px;width:max(min(420px,38vw),30vw);display:flex;flex-direction:column;
@@ -77,7 +77,7 @@ input[type=search]{flex:1;font:inherit;font-size:16px;min-height:44px;padding:8p
 .ibtn{min-height:44px;min-width:44px;padding:0 14px;border-radius:12px;border:1px solid var(--line);background:var(--chip);cursor:pointer;font-size:14px;font-weight:700}
 .subs{display:flex;gap:6px;overflow-x:auto;scrollbar-width:thin;padding-bottom:2px}
 .sub{flex:none;min-height:36px;padding:4px 12px;border-radius:999px;border:1px solid var(--line);background:var(--chip);cursor:pointer;font-size:14px}
-.sub[aria-pressed=true]{background:var(--c);border-color:var(--c);color:#fff}
+.sub[aria-pressed=true]{background:var(--c);border-color:var(--c);color:var(--cx,#fff)}
 .flt{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
 .flt select{font:inherit;font-size:15px;min-height:38px;padding:4px 10px;border-radius:999px;border:1px solid var(--line);background:var(--chip);color:var(--ink)}
 .flt select option{background:#fbf6ec;color:#3b2617}
@@ -85,12 +85,11 @@ input[type=search]{flex:1;font:inherit;font-size:16px;min-height:44px;padding:8p
 .tog{min-height:38px;padding:4px 12px;border-radius:999px;border:1px solid var(--line);background:var(--chip);cursor:pointer;font-size:14px}
 .tog[aria-pressed=true]{background:var(--ink);color:var(--land);border-color:var(--ink)}
 .meta{display:flex;justify-content:space-between;align-items:center;font-size:13px;color:var(--soft)}
-.meta button{border:0;background:none;color:var(--hot);text-decoration:underline;cursor:pointer;min-height:36px;font-size:13px}
 .body{flex:1;overflow:auto;padding:8px 10px 16px;overscroll-behavior:contain}
 .item{display:grid;grid-template-columns:auto minmax(0,1fr);gap:2px 12px;width:100%;text-align:start;padding:10px 12px;border:0;border-radius:14px;background:none;cursor:pointer;align-items:center}
 .item:hover{background:var(--chip)}
-.badge{grid-row:span 2;width:42px;height:42px;border-radius:0;-webkit-mask:var(--hm) center/contain no-repeat;mask:var(--hm) center/contain no-repeat;padding-bottom:4px;font-size:14px!important;background:var(--c);display:grid;place-items:center;color:#fff;font-weight:900;font-size:16px;
- box-shadow:inset 0 0 0 3px #fff,0 2px 6px rgba(0,0,0,.2);color:#fff}
+.badge{grid-row:span 2;width:42px;height:42px;border-radius:0;-webkit-mask:var(--hm) center/contain no-repeat;mask:var(--hm) center/contain no-repeat;padding-bottom:4px;font-size:14px!important;background:var(--c);display:grid;place-items:center;color:var(--cx,#fff);font-weight:900;font-size:16px;
+ box-shadow:inset 0 0 0 3px #fff,0 2px 6px rgba(0,0,0,.2)}
 .item strong{font-size:16px;line-height:1.35}
 .item span:not(.badge){font-size:13px;color:var(--soft)}
 .hello{margin:6px 4px 12px;padding:16px;border-radius:16px;background:light-dark(#f5ede0,rgba(245,237,224,.05));border:1px solid var(--line)}
@@ -99,14 +98,14 @@ input[type=search]{flex:1;font:inherit;font-size:16px;min-height:44px;padding:8p
 @media(prefers-reduced-motion:no-preference){.ill .coin{animation:drop 2.4s ease-in-out infinite}@keyframes drop{0%,15%{transform:translateY(-6px);opacity:0}35%{opacity:1}70%{transform:translateY(14px);opacity:1}85%,100%{transform:translateY(22px);opacity:0}}}
 .lucky{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;min-height:48px;margin-top:14px;border:0;border-radius:999px;background:var(--hot);color:#fff8ee;font-weight:700;cursor:pointer;font-size:15.5px}
 .lucky:hover{box-shadow:0 6px 18px rgba(188,94,43,.35)}
-.hand{font-family:"LXGW WenKai TC",cursive;color:var(--hot);font-size:17px;margin:0}
+.hand{font-family:"LXGW WenKai TC",cursive;color:var(--hott);font-size:17px;margin:0}
 .hello h2{font-family:"Noto Serif TC",serif;font-size:20px;line-height:1.35;margin:4px 0 12px}
 .nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-bottom:12px}
 .nums div{background:var(--chip);border-radius:12px;padding:8px 10px;font-size:12.5px;color:var(--soft);line-height:1.3}
 .nums b{display:block;font-family:"Noto Serif TC",serif;font-size:26px;color:var(--ink)}
 .hello ol{margin:0;padding-left:1.3em;font-size:14px}
 .hello li{margin:2px 0}
-.hello li::marker{color:var(--hot);font-weight:700}
+.hello li::marker{color:var(--hott);font-weight:700}
 .empty{padding:28px 12px;text-align:center;color:var(--soft)}
 .det{padding:6px 8px 20px}
 .back{border:0;background:none;cursor:pointer;min-height:40px;color:var(--soft);font-size:14px;padding:0 4px}
@@ -117,15 +116,15 @@ input[type=search]{flex:1;font:inherit;font-size:16px;min-height:44px;padding:8p
 .tg.ok{background:#daa520;color:#3b2617;border-color:transparent}
 .tg.no{background:#1d2433;color:#fff}
 .det p{margin:6px 0}
-.tg.fin{background:#8e9c57;color:#fff;border-color:transparent}
-.fm{display:inline-block;white-space:nowrap;font-style:normal;font-size:12px;margin-left:6px;padding:0 7px;border-radius:999px;background:#8e9c57;color:#fff}
+.tg.fin{background:#5f6b33;color:#fff;border-color:transparent}
+.fm{display:inline-block;white-space:nowrap;font-style:normal;font-size:12px;margin-left:6px;padding:0 7px;border-radius:999px;background:#5f6b33;color:#fff}
 .cta2{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:-4px 0 6px}
 .finl{display:inline-flex;align-items:center;min-height:44px;padding:6px 16px;border-radius:999px;background:light-dark(#eef0e2,rgba(142,156,87,.2));color:light-dark(#4f5a2c,#d5dcb4);font-weight:700;text-decoration:none;font-size:14.5px}
 .nofin{font-size:13px;color:var(--soft)}
-.share{min-height:44px;padding:6px 16px;border-radius:999px;border:1px dashed var(--hot);background:none;color:var(--hot);font-weight:700;cursor:pointer;font-size:14.5px}
+.share{min-height:44px;padding:6px 16px;border-radius:999px;border:1px dashed var(--hot);background:none;color:var(--hott);font-weight:700;cursor:pointer;font-size:14.5px}
 .shbox{display:grid;gap:4px;margin:4px 0 8px}
 .shbox input{font:inherit;font-size:14px;padding:8px 10px;border-radius:10px;border:1px solid var(--line);background:var(--chip);color:var(--ink);width:100%}
-.shbox span{font-size:13px;color:var(--hot);font-weight:700}
+.shbox span{font-size:13px;color:var(--hott);font-weight:700}
 .addr{font-size:14px;color:var(--soft)}
 .cta{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0}
 .cta a{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:8px 20px;border-radius:14px;font-weight:700;text-decoration:none}
@@ -166,8 +165,8 @@ dt{color:var(--soft)}dd{margin:0;overflow-wrap:anywhere}
 .wopts{display:flex;flex-wrap:wrap;gap:10px}
 .wopt{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:8px 16px;border-radius:999px;border:1.5px solid var(--line);background:var(--chip);cursor:pointer;font-size:15.5px;font-weight:500}
 .wopt i{width:16px;height:16px;-webkit-mask:var(--hm) center/contain no-repeat;mask:var(--hm) center/contain no-repeat;background:var(--c,var(--hot))}
-.wopt[aria-pressed=true]{background:var(--c,var(--hot));border-color:transparent;color:#fff}
-.wopt[aria-pressed=true] i{background:#fff}
+.wopt[aria-pressed=true]{background:var(--c,var(--hot));border-color:transparent;color:var(--cx,#fff)}
+.wopt[aria-pressed=true] i{background:currentColor}
 .wopt:hover{box-shadow:0 4px 12px rgba(188,94,43,.2)}
 .wsel{font:inherit;font-size:16px;min-height:48px;padding:6px 14px;border-radius:999px;border:1.5px solid var(--line);background:var(--chip);color:var(--ink)}
 .wsel option{background:#fbf6ec;color:#3b2617}
@@ -188,18 +187,18 @@ dt{color:var(--soft)}dd{margin:0;overflow-wrap:anywhere}
 .wact button{background:none;border:1.5px solid #a0522d;color:light-dark(#a0522d,#e8c9a0)}
 .wnone{padding:16px;border-radius:14px;background:var(--chip);color:var(--soft)}
 .reco{min-height:44px;padding:0 12px;border-radius:12px;border:0;background:var(--hot);color:#fff8ee;cursor:pointer;font-size:14px;font-weight:700;white-space:nowrap}
-.lucky.alt{background:none;border:1.5px solid var(--hot);color:var(--hot);margin-top:8px}
+.lucky.alt{background:none;border:1.5px solid var(--hot);color:var(--hott);margin-top:8px}
 @media(max-width:720px){.wiz{padding:10px;place-items:end center}.wcard{padding:18px 16px 16px;border-radius:20px;max-height:calc(100dvh - 20px)}.wopt{min-height:44px;padding:6px 13px;font-size:15px}}
 .inv{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:4px 0 10px;padding:10px 14px;border-radius:14px;border:1.5px dashed #c49f2e;background:light-dark(#fdf6e3,rgba(196,159,46,.08))}
 .inv b{font-family:"Noto Serif TC",serif;font-size:22px;letter-spacing:.08em;color:var(--ink)}
 .inv small{font-size:13px;color:var(--soft);flex-basis:100%}
 .inv button{min-height:36px;padding:2px 14px;border-radius:999px;border:1px solid #c49f2e;background:none;color:light-dark(#8a6a12,#e9c46a);font-weight:700;cursor:pointer;font-size:13.5px}
-.fm.iv{background:#c49f2e}
-.fm.gd{background:#6b8e4e}
-.topics{margin:14px 0 0;font-size:14px;line-height:2;color:var(--soft)}.topics a{color:var(--hot);font-weight:700;padding:4px 0}
-.spot{margin:12px 0;padding:14px 16px;border-radius:16px;background:var(--chip);border:1.5px solid var(--hot)}.spot h3{margin:2px 0;font-family:'Noto Serif TC',serif;font-size:18px}.spot .sm{margin:0 0 6px;font-size:13px;color:var(--soft)}.spot p{font-size:14px;line-height:1.65;margin:4px 0}.spot .hand{color:var(--hot);margin:0}.spotb{display:block;width:auto;margin-top:6px;padding:8px 0;color:var(--hot);font-weight:700}
+.fm.iv{background:#7d6412}
+.fm.gd{background:#4c6a34}
+.topics{margin:14px 0 0;font-size:14px;line-height:2;color:var(--soft)}.topics a{color:var(--hott);font-weight:700;padding:4px 0}
+.spot{margin:12px 0;padding:14px 16px;border-radius:16px;background:var(--chip);border:1.5px solid var(--hot)}.spot h3{margin:2px 0;font-family:'Noto Serif TC',serif;font-size:18px}.spot .sm{margin:0 0 6px;font-size:13px;color:var(--soft)}.spot p{font-size:14px;line-height:1.65;margin:4px 0}.spot .hand{color:var(--hott);margin:0}.spotb{display:block;width:auto;margin-top:6px;padding:8px 0;color:var(--hott);font-weight:700}
 .fbf{margin:6px 0 16px;padding:14px;border-radius:14px;background:var(--chip);border:1px solid var(--line);display:grid;gap:10px}.fbf label{display:grid;gap:4px;font-size:14px;font-weight:700}.fbf input,.fbf select,.fbf textarea{font:inherit;font-weight:400;color:var(--ink);background:var(--glass);border:1px solid var(--line);border-radius:10px;padding:9px 11px}.fbf textarea{min-height:110px;resize:vertical}.fbf .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}.fbf small{font-weight:400;opacity:.8}#fbmsg{font-size:14px;font-weight:700;min-height:1.2em}.fbk{margin:0 0 12px;background:none;border:1px dashed var(--line);border-radius:999px;padding:8px 14px;color:var(--ink);cursor:pointer;font:inherit;font-size:14px}
-.think{margin:4px 0 12px;padding:12px 14px;border-radius:14px;background:var(--chip);border:1px solid var(--line)}.think b{font-family:'Noto Serif TC',serif;color:var(--hot)}.think ol{margin:6px 0 0;padding-left:1.3em;display:grid;gap:6px;font-size:14px;line-height:1.6}.think li span{font-weight:700;margin-right:4px}.rot{margin:0 6px 8px;font-size:12.5px;color:var(--soft)}.fm.km{background:var(--hot)}
+.think{margin:4px 0 12px;padding:12px 14px;border-radius:14px;background:var(--chip);border:1px solid var(--line)}.think b{font-family:'Noto Serif TC',serif;color:var(--hott)}.think ol{margin:6px 0 0;padding-left:1.3em;display:grid;gap:6px;font-size:14px;line-height:1.6}.think li span{font-weight:700;margin-right:4px}.rot{margin:0 6px 8px;font-size:12.5px;color:var(--soft)}.fm.km{background:var(--hot)}
 .gdb{margin:4px 0 10px;padding:10px 14px;border-radius:14px;border:1.5px dashed #6b8e4e;background:light-dark(#f1f5ea,rgba(107,142,78,.1))}.gdb b{display:block;margin-bottom:4px}.gdb p{margin:0 0 6px;line-height:1.6}.gdb a{font-weight:600}
 .shbox[hidden]{display:none}
 .clu{cursor:pointer}
@@ -218,30 +217,51 @@ dt{color:var(--soft)}dd{margin:0;overflow-wrap:anywhere}
 .learn ul{padding-left:1.2em;margin:4px 0}
 .learn .tip{padding:10px 14px;border-radius:12px;background:light-dark(#fdf6e3,rgba(196,159,46,.08));border:1.5px dashed #c49f2e;font-size:14px;margin:10px 0}
 .ibtn.tl{display:inline-flex;align-items:center;color:inherit;text-decoration:none;white-space:nowrap}.row .ibtn{white-space:nowrap}@media(max-width:720px){.tl span{display:none}.row .ibtn{padding:0 11px}.row{gap:6px}.row #q{min-width:0}}
-@media(min-width:721px) and (max-width:1150px){.row{flex-wrap:wrap}.row #q{flex:1 0 100%}.row button,.row .tl{flex:1;justify-content:center}}
+@media(min-width:721px) and (max-width:1400px){.row{flex-wrap:wrap}.row #q{flex:1 0 100%}.row button,.row .tl{flex:1;justify-content:center}}
 .ibtn.lrn{font-weight:700}
+.skip{position:fixed;left:-9999px;top:0;z-index:30}.skip:focus{left:12px;top:12px;background:var(--plaque);color:var(--plaqueInk);padding:12px 18px;border-radius:12px}
+:focus-visible{outline-color:light-dark(#3b2617,#e9c46a)}.det h2:focus,.body:focus{outline:none}
+.pin:focus-visible .ring,.clu:focus-visible circle{stroke:light-dark(#3b2617,#e9c46a);stroke-width:5}.pin:focus,.clu:focus{outline:none}
+.chips{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin-top:12px}.chips button,.only button{min-height:40px;padding:4px 14px;border-radius:999px;border:1px solid var(--line);background:var(--chip);cursor:pointer;font-size:14px}
+.only{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:4px;padding:10px 12px;border-radius:14px;background:light-dark(#f1e4d0,rgba(245,237,224,.08));font-size:14px;font-weight:700}
+.item .hit{display:block;color:var(--hott)}mark{background:light-dark(#f6dca0,#6b4e1a);color:inherit;border-radius:3px}
+.opn{margin:12px 0;padding:14px 16px 10px;border-radius:16px;border:1.5px solid light-dark(#a0522d,#c49f2e);background:light-dark(#fffaf2,rgba(245,237,224,.05))}.opn h3{margin:0;font-family:"Noto Serif TC",serif;font-size:17px}.opn .sm{margin:2px 0 8px;font-size:13px;color:var(--soft)}
+.opn ul{list-style:none;margin:0;padding:0}.opn li{padding:9px 0;border-top:1px solid var(--line);font-size:14px;line-height:1.6;overflow-wrap:anywhere}.opn li b{margin-right:8px}.opn li em{font-style:normal;font-size:12.5px;color:var(--soft)}.opn li em.y{color:light-dark(#4c5a24,#c3cf95)}.opn li span{display:block}
+.full{display:flex;align-items:center;justify-content:center;min-height:46px;margin:14px 0 4px;border-radius:999px;border:1.5px solid light-dark(#a0522d,#c49f2e);color:light-dark(#8a3f17,#e8c9a0);font-weight:700;text-decoration:none}
+dd small{display:block;font-size:12.5px;color:var(--soft)}
+.wq2{font-size:15.5px;margin:18px 0 8px;font-weight:700}.wsubs summary{cursor:pointer;min-height:44px;display:list-item;padding:8px 0;margin:10px 0 4px}.wq2 small{font-weight:400;color:var(--soft);font-size:13.5px;margin-left:6px}.wsubs .wopt{min-height:44px;font-size:14.5px;padding:4px 14px}
+.why .no{background:none;border:1px dashed var(--line);color:var(--soft)}
+.wopt:disabled{opacity:.5;cursor:not-allowed}
+@media(pointer:coarse){.sub,.tog,.flt select,.sort,.back,.fbk,.inv button,.chips button,.only button,.wskip{min-height:44px}.flt select,.sort,.shbox input{font-size:16px}}
+[hidden]{display:none!important}.clr{border-color:var(--hott);color:var(--hott);font-weight:700}
+@media(max-width:720px) and (max-height:700px){:root{--sheet:58vh}}
+@media(max-width:720px){.head{display:flex;flex-wrap:wrap;align-items:center}.head .row,.head .meta{display:contents}#q{flex:1 1 9em}.subs,.flt{order:2;flex:1 0 100%}#sum{order:3;flex:1 0 auto;white-space:nowrap;font-size:13px;color:var(--soft)}#sum.long{white-space:normal;flex:1 0 100%}.sort{order:3;flex:0 1 8.6em}.row .tl,.row #aboutBtn{order:4}
+.flt{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin:0 -16px;padding:0 16px;flex-basis:calc(100% + 32px)}.flt>*{flex:none}.head{padding-top:4px;gap:8px}}
+@media(max-height:480px) and (min-width:721px){.panel{top:8px;bottom:8px;width:46vw}.tabs{top:auto;bottom:8px;left:76px;right:calc(46vw + 28px)}.plaque{left:8px;top:8px;padding:6px 12px}.plaque p,.note{display:none}.plaque h1{font-size:22px}.plaque h1::after{display:none}.zoom{left:8px;bottom:8px}.head{padding:8px 12px;gap:6px}.flt{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}.flt>*{flex:none}}
+@media(forced-colors:active){.badge,.tab i,.wopt i,.learn h3 i{forced-color-adjust:none}[aria-pressed=true]{outline:3px solid Highlight}}
 </style>
 </head>
 <body>
 <noscript><p style="padding:20px">這個地圖需要開啟 JavaScript。也可以看<a href="org/">全部團體列表（文字版）</a>或<a href="guide/">主題整理：捐發票、捐物資、捐食物</a>。</p></noscript>
-<svg id="map" role="img" aria-label="台灣公益團體互動地圖"><g id="zg"><g id="cty"></g><g id="twn"></g><g id="tlab"></g><g id="clab"></g><g id="pins"></g><g id="clu"></g></g></svg>
+<a class="skip" href="#q" id="skip">跳到搜尋和團體清單</a>
+<div><svg id="map" role="group" aria-label="台灣公益團體互動地圖。清單裡有一樣的團體"><g id="zg"><g id="cty"></g><g id="twn"></g><g id="tlab"></g><g id="clab"></g><g id="pins"></g><g id="clu"></g></g></svg></div>
 <div id="load">地圖載入中…</div>
 
-<div class="plaque"><h1><svg class="pi" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>島嶼善行</h1><p>台灣・<span id="total">36</span> 個公益團體・遍及 22 縣市</p></div>
-<nav class="tabs" id="tabs" aria-label="服務對象"></nav>
+<header class="plaque"><h1><svg class="pi" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>島嶼善行</h1><p>台灣・<span id="total">36</span> 個公益團體・遍及 22 縣市</p></header>
+<nav class="tabs" id="tabs" aria-label="依服務對象篩選"></nav>
 
 <div class="zoom"><button type="button" id="zin" aria-label="放大">＋</button><button type="button" id="zout" aria-label="縮小">－</button><button type="button" class="t" id="zhome">全台</button></div>
 <p class="note">徽章標在會址所在的鄉鎮區，不是精確門牌位置。</p>
 
 <aside class="panel" id="panel" aria-label="團體清單">
-<button class="grab" id="grab" type="button" aria-label="調整面板高度"></button>
+<button class="grab" id="grab" type="button" aria-label="調整清單高度"></button>
 <div class="head">
-<div class="row"><input type="search" id="q" placeholder="搜尋：狗、街友、癌症…" aria-label="搜尋團體"><button class="reco" id="recoBtn" type="button">幫我推薦</button><a class="ibtn tl" href="guide/" aria-label="主題整理：捐發票、二手物資、食物">主題<span>整理</span></a><button class="ibtn" id="aboutBtn" type="button">關於</button></div>
+<div class="row"><input type="search" id="q" placeholder="搜尋：狗、街友、癌症…" aria-label="搜尋團體名稱、服務對象、地點或愛心碼" autocomplete="off" enterkeyhint="search"><button class="reco" id="recoBtn" type="button">幫我推薦</button><a class="ibtn tl" href="guide/" aria-label="主題整理：捐發票、二手物資、食物">主題<span>整理</span></a><button class="ibtn" id="aboutBtn" type="button">關於</button></div>
 <div class="subs" id="subs" role="group" aria-label="細項"></div>
-<div class="flt"><select id="city" aria-label="縣市"><option value="">全部縣市</option></select><select id="town" aria-label="鄉鎮區" hidden><option value="">全部區域</option></select><button type="button" class="tog" id="fPer" aria-pressed="false">有勸募許可</button><button type="button" class="tog" id="fFin" aria-pressed="false">財務公開</button><button type="button" class="tog" id="fInv" aria-pressed="false">可捐發票</button><button type="button" class="tog" id="fGd" aria-pressed="false">可捐物資</button></div>
-<div class="meta"><span id="sum"></span><select class="sort" id="sort" aria-label="排序"><option value="">每日輪換</option><option value="near">離我最近</option><option value="city">依縣市分組</option><option value="cat">依服務對象分組</option><option value="new">最近新增</option></select><button type="button" id="reset">清除篩選</button></div>
+<div class="flt"><select id="city" aria-label="縣市"><option value="">全部縣市</option></select><select id="town" aria-label="鄉鎮區" hidden><option value="">全部區域</option></select><button type="button" class="tog clr" id="reset" hidden>清除篩選 ✕</button><button type="button" class="tog" id="fPer" aria-pressed="false">列有勸募文號</button><button type="button" class="tog" id="fFin" aria-pressed="false">財務公開</button><button type="button" class="tog" id="fInv" aria-pressed="false">可捐發票</button><button type="button" class="tog" id="fGd" aria-pressed="false">可捐物資</button></div>
+<div class="meta"><span id="sum" role="status"></span><select class="sort" id="sort" aria-label="排序"><option value="">每日輪換</option><option value="near">離我最近</option><option value="city">依縣市分組</option><option value="cat">依服務對象分組</option><option value="new">最近新增</option></select></div>
 </div>
-<div class="body" id="body"></div>
+<div class="body" id="body" tabindex="-1"></div>
 </aside>
 
 <div class="wiz" id="wiz" role="dialog" aria-modal="true" aria-labelledby="wq" hidden><div class="wcard" id="wcard"></div></div>
@@ -281,7 +301,6 @@ dt{color:var(--soft)}dd{margin:0;overflow-wrap:anywhere}
 <p>還沒收錄的公益團體，歡迎來信並附上立案證書或相關證明；已收錄的團體資料有變動，也請來信通知。</p>
 <p><a href="org/">全部團體列表（文字版）</a>・<a href="guide/">主題整理</a></p>
 <p class="mail">聯絡信箱：<a href="mailto:contact@twislandgood.org?subject=%E7%94%B3%E8%AB%8B%E6%94%B6%E9%8C%84%E6%88%96%E6%9B%B4%E6%96%B0%E8%B3%87%E6%96%99">contact@twislandgood.org</a><br><small>來信請附團體全名、立案或勸募字號、官網與捐款頁連結，以及證明文件。</small></p>
-<p><a href="org/">全部團體列表（文字版）</a>・<a href="guide/">主題整理</a></p>
 <p class="mail">追蹤我們：<a href="https://www.threads.com/@twislandgood" target="_blank" rel="noopener">Threads @twislandgood</a><br><small>新收錄的團體、每週介紹和網站更新都會在這裡分享，歡迎留言給建議。</small></p>
 <h2 id="fbh">給我們意見</h2>
 <form class="fbf" id="fbf" novalidate>
@@ -295,6 +314,7 @@ dt{color:var(--soft)}dd{margin:0;overflow-wrap:anywhere}
 <small>意見會直接寄到 contact@twislandgood.org，只用來改善網站，不會公開或轉給他人。</small>
 </form>
 <h2>資料怎麼查證</h2>
+<p><a href="guide/data.html">看每一項查到多少、還缺什麼</a></p>
 <ul><li>協會比對內政部〈<a href="https://data.gov.tw/dataset/13603">全國性人民團體名冊</a>〉。</li>
 <li>基金會以官網公布的立案字號、公益勸募許可文號為準；官網沒寫的，以財政部〈受捐贈機關或團體捐贈碼清單〉上的統一編號佐證。標示「確認中」的仍在查證。</li>
 <li>捐款連結只取自官網，每筆資料標示最後查證日期。</li>
@@ -310,10 +330,13 @@ dt{color:var(--soft)}dd{margin:0;overflow-wrap:anywhere}
 
 <script src="lib/d3.min.js"></script>
 <script src="lib/topojson-client.min.js"></script>
+<script src="lib/find.js"></script>
 <script>
 {
-const CATS=[["兒童與青少年","#e0873a"],["長者","#8c5a3c"],["身心障礙","#4f7aa0"],["醫療與疾病","#c4493a"],["弱勢家庭與貧困","#a8466a"],["婦女與性別","#85599a"],["動物","#c99a2e"],["環境與生態","#6a8c48"],["教育與文化","#3d837e"],["災害與人道救援","#6e6259"]];
+const CATS=[["兒童與青少年","#e0873a"],["長者","#8c5a3c"],["身心障礙","#4f7aa0"],["醫療與疾病","#c4493a"],["弱勢家庭與貧困","#a8466a"],["婦女與性別","#85599a"],["動物","#c99a2e"],["環境與生態","#5c7c3d"],["教育與文化","#38796f"],["災害與人道救援","#6e6259"]];
 const COL=Object.fromEntries(CATS);
+const DARK=new Set(['兒童與青少年','動物']);/* 這兩色太淺，上面的字用深色才看得清楚 */
+const cst=c=>`--c:${COL[c]};--cx:${DARK.has(c)?'#2a1a0e':'#fff'}`;
 const ILL=`<svg class="ill" viewBox="0 0 140 110" aria-hidden="true"><ellipse cx="70" cy="103" rx="48" ry="6" fill="#3b2617" opacity=".12"/>
 <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" transform="translate(14,14) scale(1.1)" fill="#8e9c57" opacity=".85"/><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" transform="translate(108,24) scale(.8)" fill="#c67b5c" opacity=".9"/>
 <rect x="30" y="48" width="80" height="54" rx="12" fill="#bc5e2b"/><rect x="30" y="48" width="80" height="15" rx="7.5" fill="#a0522d"/><rect x="50" y="53" width="40" height="5" rx="2.5" fill="#3b2617"/>
@@ -323,26 +346,38 @@ const ILL=`<svg class="ill" viewBox="0 0 140 110" aria-hidden="true"><ellipse cx
 const $=i=>document.getElementById(i);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const url=u=>/^https?:\/\//.test(u)?esc(u):'#';
-const S={c1:'',c2:'',q:'',sel:-1,view:'list',city:'',per:false,fin:false,inv:false,gd:false,sort:''};
+const S={c1:'',c2:'',q:'',sel:-1,view:'list',city:'',per:false,fin:false,inv:false,gd:false,sort:'',only:null};
 try{const s=JSON.parse(localStorage.getItem('cmap2')||'{}');S.c1=s.c1||'';S.c2=s.c2||'';S.city=s.city||'';S.town=s.town||'';S.per=!!s.per;S.fin=!!s.fin;S.inv=!!s.inv;S.gd=!!s.gd}catch(e){}
 let D=[],zoom,svg,pg,K=1,TW=null,TA=0,twLoading=false,PATH=null;
 const W0=1000,H0=1400;
-const BASE='https://claude.ai/artifact/Ln5Yk7aP1nfS1t6eBQDVxt';
-const setHash=k=>{try{if(k>=0)history.replaceState(null,'','#org-'+k);else history.replaceState(null,'',location.pathname+location.search)}catch(e){}};
-const fromHash=()=>{const m=/^#org-(\d+)$/.exec(location.hash);return m&&D[+m[1]]?+m[1]:-1};
+const SITE='https://twislandgood.org/';
+/* 網址跟著畫面走：打開團體會多一筆瀏覽紀錄，手機按「上一頁」就回到清單，不會離開網站 */
+let leaving=false;
+const hashNow=()=>S.view==='list'?(S.sel>=0?'#org-'+S.sel:''):'#'+S.view;
+function sync(){if(leaving)return;try{const h=hashNow(),now=location.hash;if(h===now)return;
+  if(h){if(now)history.replaceState(history.state,'',h);else history.pushState({in:1},'',h)}
+  else if(history.state&&history.state.in){leaving=true;history.back()}
+  else history.replaceState(null,'',location.pathname+location.search)}catch(e){leaving=false}}
+function fromHash(){const h=location.hash,m=/^#(org|fb)-(\d+)$/.exec(h);
+  if(m&&D[+m[2]])return m[1]==='org'?{sel:+m[2],view:'list'}:{sel:-1,view:'about',fb:+m[2]};
+  return h==='#about'||h==='#learn'?{sel:-1,view:h.slice(1)}:{sel:-1,view:'list'}}
 const short=n=>n.replace(/^(財團法人|社團法人)/,'');
-const inCity=(o,c)=>o.city===c||!!(o.sv&&o.sv.c.includes(c));
-const match=o=>(!S.city||inCity(o,S.city))&&(!S.town||o.town===S.town)&&(!S.per||!!o.per)&&(!S.fin||!!o.fin)&&(!S.inv||!!o.inv)&&(!S.gd||!!o.gd)&&(!S.c1||o.c1.includes(S.c1))&&(!S.c2||o.c2.includes(S.c2))&&(!S.q||S.q.split(/\s+/).every(w=>[o.n,o.i,o.a,...o.c1,...o.c2].join(' ').includes(w)));
+const inCity=Find.inCity;
+let HQ=null,HITS=new Map();
+const hit=o=>{if(HQ!==S.q){HQ=S.q;HITS=new Map(S.q?D.map(x=>[x.k,Find.search(x,S.q)]):[])}return S.q?HITS.get(o.k):{s:0,hit:[]}};
+const match=o=>(!S.only||S.only.has(o.k))&&(!S.city||inCity(o,S.city))&&(!S.town||o.town===S.town)&&(!S.per||!!o.per)&&(!S.fin||!!o.fin)&&(!S.inv||!!o.inv)&&(!S.gd||!!o.gd)&&(!S.c1||o.c1.includes(S.c1))&&(!S.c2||o.c2.includes(S.c2))&&!!hit(o);
+/* 重畫一排按鈕後，把鍵盤焦點放回原本那一顆 */
+const redraw=(el,html)=>{const a=document.activeElement,v=el.contains(a)?a.dataset.v:null;el.innerHTML=html;if(v!=null)[...el.children].find(b=>b.dataset.v===v)?.focus({preventScroll:true})};
 const mob=()=>innerWidth<=720;
 const reduce=()=>matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 function tabs(){
-  $('tabs').innerHTML=[["全部","var(--hot)"],...CATS].map(([c,col])=>{const v=c==='全部'?'':c;const n=D.filter(o=>!v||o.c1.includes(v)).length;
-    return `<button class="tab" type="button" style="--c:${col}" data-v="${esc(v)}" aria-pressed="${S.c1===v}">${v?'<i></i>':''}${esc(c)}<b>${n}</b></button>`}).join('');
+  redraw($('tabs'),[["全部","var(--hot)"],...CATS].map(([c,col])=>{const v=c==='全部'?'':c;const n=D.filter(o=>!v||o.c1.includes(v)).length;
+    return `<button class="tab" type="button" style="${v?cst(v):'--c:var(--hot)'}" data-v="${esc(v)}" aria-pressed="${S.c1===v}">${v?'<i></i>':''}${esc(c)}<b>${n}</b></button>`}).join(''));
 }
 function subs(){
   const s=S.c1?[...new Set(D.filter(o=>o.c1.includes(S.c1)).flatMap(o=>o.c2))]:[];
-  $('subs').innerHTML=s.map(c=>`<button class="sub" type="button" style="--c:${COL[S.c1]}" data-v="${esc(c)}" aria-pressed="${S.c2===c}">${esc(c)}</button>`).join('');
+  redraw($('subs'),s.map(c=>`<button class="sub" type="button" style="${cst(S.c1)}" data-v="${esc(c)}" aria-pressed="${S.c2===c}">${esc(c)}</button>`).join(''));
   $('subs').hidden=!s.length;
 }
 async function loadTowns(){twLoading=true;try{const t=await fetch('towns.json').then(r=>r.json());TW=topojson.feature(t,t.objects.towns).features;TW.forEach(f=>f.a=PATH.area(f));TA=d3.median(TW,f=>f.a);
@@ -368,7 +403,7 @@ function cluster(){
   for(const o of vis){if(used.has(o.k))continue;
     const g=vis.filter(p=>!used.has(p.k)&&Math.hypot(p.xy[0]-o.xy[0],p.xy[1]-o.xy[1])<R);
     if(g.length>=3){g.forEach(p=>used.add(p.k));groups.push(g)}}
-  pg.classed('hid',o=>used.has(o.k));
+  pg.classed('hid',o=>used.has(o.k)).attr('tabindex',o=>match(o)?0:-1).attr('aria-hidden',o=>match(o)?null:'true');
   const cs=d3.select('#clu').selectAll('g').data(groups,g=>g.map(o=>o.k).join()).join(en=>{const e=en.append('g').attr('class','clu').attr('role','button').attr('tabindex',0);e.append('circle');e.append('text');return e});
   cs.attr('transform',g=>`translate(${d3.mean(g,o=>o.xy[0])},${d3.mean(g,o=>o.xy[1])})`).attr('aria-label',g=>`${g.length} 個團體，點一下放大`);
   cs.select('circle').attr('r',g=>(13+Math.min(9,g.length*.4))/K);
@@ -382,22 +417,26 @@ function fitBox(a,b,cap){const A=area(),w=Math.max(b[0]-a[0],1),h=Math.max(b[1]-
 let SP=null;
 const spot=()=>{if(!SP||!D[SP.k])return'';const o=D[SP.k];return `<div class="spot"><p class="hand">本週介紹</p><h3>${esc(o.n)}</h3><p class="sm">${esc(o.c1[0])}・${esc(o.city+o.town)}</p><p>${esc(SP.t)}</p><button class="item spotb" type="button" data-k="${SP.k}">認識這個團體 →</button></div>`};
 const today=()=>{const d=new Date();return d.getFullYear()*10000+(d.getMonth()+1)*100+d.getDate()};
-const hsh=(k,seed)=>{let h=(k+1)*2654435761^seed;h=Math.imul(h^(h>>>16),2246822507);h=Math.imul(h^(h>>>13),3266489909);return (h^(h>>>16))>>>0};
+const hsh=Find.hsh;
 const rotate=L=>{const sd=today();return [...L].sort((a,b)=>hsh(a.k,sd)-hsh(b.k,sd))};
 const dist=(p,q)=>{if(!q)return 1e9;const r=Math.PI/180,dLat=(q[1]-p[1])*r,dLon=(q[0]-p[0])*r;const a=Math.sin(dLat/2)**2+Math.cos(p[1]*r)*Math.cos(q[1]*r)*Math.sin(dLon/2)**2;return 12742*Math.asin(Math.sqrt(a))};
 function locate(){const m=$('sum');if(!navigator.geolocation){m.textContent='這個瀏覽器不支援定位';S.sort='';render();return}
   m.textContent='正在取得你的位置…';
-  navigator.geolocation.getCurrentPosition(p=>{S.me=[p.coords.longitude,p.coords.latitude];S.sel=-1;S.view='list';render();$('sum').textContent+='（依距離排序，位置只在你的裝置上使用）'},
-   ()=>{S.sort='';render();$('sum').textContent='沒有取得位置權限，改回每日輪換。也可以用上方的縣市篩選。'},{timeout:10000,maximumAge:600000})}
+  navigator.geolocation.getCurrentPosition(p=>{S.me=[p.coords.longitude,p.coords.latitude];S.sel=-1;S.view='list';render();$('sum').className='long';$('sum').textContent+='（依距離排序，位置只在你的裝置上使用）'},
+   ()=>{S.sort='';render();$('sum').className='long';$('sum').textContent='沒有取得位置權限，改回每日輪換。也可以用上方的縣市篩選。'},{timeout:10000,maximumAge:600000})}
 function list(){
   const L=D.filter(match);
-  $('sum').textContent=`顯示 ${L.length} 個團體`;
-  const fresh=!S.c1&&!S.q&&!S.city&&!S.town&&!S.per&&!S.fin&&!S.inv&&!S.gd;
+  $('sum').textContent=`${L.length} 個團體`;
+  const fresh=!S.only&&!S.c1&&!S.q&&!S.city&&!S.town&&!S.per&&!S.fin&&!S.inv&&!S.gd;
   const gov=D.filter(o=>o.reg||o.seq||o.per||o.tid).length;
   const hello=fresh?`<div class="hello"><div class="hi">${ILL}<div><p class="hand">第一次來嗎？</p><h2>依你在乎的對象，找到值得支持的公益團體</h2></div></div>
    ${spot()}<div class="nums"><div><b>${D.length}</b>個公益團體</div><div><b>${CATS.length}</b>種服務對象</div><div><b>${gov}</b>個有政府資料可查</div></div>
    <ol><li>點上方分類，或直接搜尋關鍵字</li><li>點地圖徽章或下方清單看介紹</li><li>先認識他們在做什麼、錢怎麼用，再從官網捐款</li></ol><button class="lucky" type="button" data-lucky><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" style="fill:currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>不知道捐給誰？幫我挑一個</button><button class="lucky alt" type="button" data-wiz>回答 3 個問題，幫我推薦</button><button class="lucky alt" type="button" data-learn>第一次捐款？看捐款小教室</button><p class="topics">想捐東西？看主題整理：<br><a href="guide/invoice-codes.html">發票愛心碼</a>・<a href="guide/secondhand.html">二手物資</a>・<a href="guide/food.html">食物</a>・<a href="guide/animal-supplies.html">飼料</a></p></div>`:'';
-  const item=o=>`<button class="item" type="button" data-k="${o.k}"><span class="badge" style="background:${COL[o.c1[0]]}">${esc(o.c1[0][0])}</span><strong>${esc(short(o.n))}</strong><span>${esc((o.c2.join('・')||o.c1.join('・'))+'・'+(S.city&&o.city!==S.city?S.city+'有服務據點':o.city+o.town))}${o.fin?'<em class="fm">財務公開</em>':''}${o.inv?'<em class="fm iv">可捐發票</em>':''}${o.gd?'<em class="fm gd">可捐物資</em>':''}</span></button>`;
+  const why=o=>{const t=hit(o).hit.filter(h=>h[2]||['簡介','愛心碼','統一編號'].includes(h[0])).map(([l,w,near])=>l==='愛心碼'||l==='統一編號'?`${l} ${w}`:near?`${l}有相近的「${w}」`:`${l}提到「${w}」`);return t.length?`<em class="hit" style="font-style:normal">${esc([...new Set(t)].join('、'))}</em>`:''};
+  const title=o=>{const n=short(o.n),low=Find.norm(n);if(!S.q||low.length!==n.length)return esc(n);
+    const on=new Set();for(const w of Find.words(S.q))for(let i=low.indexOf(w);i>=0;i=low.indexOf(w,i+1))for(let j=0;j<w.length;j++)on.add(i+j);
+    return [...n].length===n.length?[...n].map((c,i)=>on.has(i)?`<mark>${esc(c)}</mark>`:esc(c)).join('').replace(/<\/mark><mark>/g,''):esc(n)};
+  const item=o=>`<button class="item" type="button" data-k="${o.k}"><span class="badge" aria-hidden="true" style="${cst(o.c1[0])}">${esc(o.c1[0][0])}</span><strong>${title(o)}</strong><span>${esc((o.c2.join('・')||o.c1.join('・'))+'・'+(S.city&&o.city!==S.city?S.city+'有服務據點':o.city+o.town))}${o.fin?'<em class="fm">財務公開</em>':''}${o.inv?'<em class="fm iv">可捐發票</em>':''}${o.gd?'<em class="fm gd">可捐物資</em>':''}${why(o)}</span></button>`;
   let out='';
   if(S.sort==='near'&&S.me){const ds=o=>dist(S.me,o.ll);out=[...L].sort((a,b)=>ds(a)-ds(b)).map(o=>item(o).replace('</span></button>',`<em class="fm km">約 ${ds(o)<10?ds(o).toFixed(1):Math.round(ds(o))} 公里</em></span></button>`)).join('')}
   else if(S.sort==='new')out=[...L].sort((a,b)=>b.k-a.k).map(item).join('');
@@ -405,20 +444,34 @@ function list(){
     const G=new Map();L.forEach(o=>key(o).forEach(g=>{if(!G.has(g))G.set(g,[]);G.get(g).push(o)}));
     const order=[...G.keys()].sort((a,b)=>S.sort==='cat'?CATS.findIndex(c=>c[0]===a)-CATS.findIndex(c=>c[0]===b):G.get(b).length-G.get(a).length);
     out=order.map(g=>`<div class="grp"><span>${esc(g)}</span><small>${G.get(g).length} 個</small></div>`+G.get(g).map(item).join('')).join('')}
+  else if(S.q){const r=rotate(L);out='<p class="rot">依關鍵字吻合程度排列，程度相同的每天輪換。</p>'+r.sort((a,b)=>hit(b).s-hit(a).s).map(item).join('')}
   else out=`<p class="rot">清單順序每天輪換，讓每個團體都有一樣的機會被看見，不論他們花多少錢做宣傳。</p>`+rotate(L).map(item).join('');
-  $('body').innerHTML=hello+(L.length?out:'<div class="empty">沒有符合的團體，試試清除篩選。</div>');
+  const only=S.only?`<div class="only"><span>只看推薦結果（${S.only.size} 個）</span><button type="button" data-only>看全部團體</button></div>`:'';
+  $('body').innerHTML=only+hello+(L.length?out:none());
 }
+/* 沒有結果時，算出拿掉哪一個條件就找得到，讓人一鍵放寬 */
+function none(){
+  const keep={...S},rel=[['town','不限區域'],['city','不限縣市'],['c2','不限細項'],['c1','不限服務對象'],['per','不看勸募文號'],['fin','不看財務公開'],['inv','不限可捐發票'],['gd','不限可捐物資'],['only','不限推薦結果']]
+    .filter(([f])=>S[f]).map(([f,l])=>{Object.assign(S,relaxed(f));const n=D.filter(match).length;Object.assign(S,keep);return {f,l,n}}).filter(x=>x.n);
+  return `<div class="empty">沒有符合的團體。${rel.length?'<br>放寬一個條件就找得到：':'<br>試試這些關鍵字：'}<div class="chips">${rel.map(x=>`<button type="button" data-relax="${x.f}">${esc(x.l)}（${x.n} 個）</button>`).join('')||['狗','街友','失智','偏鄉','食物','海洋'].map(w=>`<button type="button" data-q="${w}">${w}</button>`).join('')}<button type="button" data-clear>清除全部條件</button></div><p>找不到你認識的團體？<button class="fbk" type="button" data-fb="new">推薦我們收錄</button></p></div>`}
+const relaxed=f=>f==='city'?{city:'',town:''}:f==='c1'?{c1:'',c2:''}:{[f]:typeof S[f]==='boolean'?false:f==='only'?null:''};
 function detail(o){
   const st=o.st==='已立案'&&!(o.reg||o.seq||o.per||o.tid)?'<span class="tg">立案字號確認中</span>':o.st==='已立案'?'<span class="tg ok">已立案</span>':o.st==='未立案'?'<span class="tg no">未立案</span>':`<span class="tg">${esc(o.st)}</span>`;
-  const rows=[['組織類型',esc(o.t)],['立案字號',esc(o.reg)||(o.tid?'官網未列；已列於財政部受捐贈團體清單':'官網未列，確認中')],['統一編號',o.tid?esc(o.tid)+'（財政部受捐贈團體清單）':''],['服務據點',o.sv?`${esc(o.sv.c.join('、'))}（<a href="${url(o.sv.u)}">官網據點列表</a>）`:''],['勸募許可',esc(o.per)],['內政部名冊',o.seq?`序號 ${esc(o.seq)}`:''],
-    ['資料來源',o.src.map(s=>`<a href="${url(s)}">${esc(s.replace(/^https?:\/\//,'').replace(/\/$/,''))}</a>`).join('<br>')],['發票愛心碼',o.inv?esc(o.inv)+'（財政部受捐贈團體清單）':''],['物資捐贈',o.gd?`<a href="${url(o.gd.u)}">${esc(o.gd.u.replace(/^https?:\/\//,'').slice(0,60))}</a>`:''],['財務公開',o.fin?`<a href="${url(o.fin)}">${esc(o.fin.replace(/^https?:\/\//,'').slice(0,60))}</a>`:''],['最後查證',esc(o.v)],['備註',esc(o.note)]].filter(r=>r[1]);
+  const F=FACT&&FACT[o.k],lk=(u,t)=>`<a href="${url(u)}" rel="noopener">${esc(t)}</a>`;
+  const rows=F?F.rows.map(r=>[esc(r.l),(r.h?lk(r.h,r.v):esc(r.v))+`<small>來源：${r.u&&!r.h?lk(r.u,r.s):esc(r.s)}${r.d?'・'+esc(r.d)+' 查證':''}</small>`])
+    :[['立案字號',esc(o.reg)],['統一編號',esc(o.tid)],['勸募文號',esc(o.per)],['資料來源',o.src.map(s=>lk(s,s.replace(/^https?:\/\//,'').replace(/\/$/,''))).join('<br>')],['最後查證',esc(o.v)]].filter(r=>r[1]);
+  if(o.note)rows.push(['備註',esc(o.note)]);
+  const open=F?`<section class="opn" aria-labelledby="opnh"><h3 id="opnh">捐款前可以看的公開資料</h3><p class="sm">只整理查得到什麼，不是評分，也不代表團體好壞。${esc(F.open[3].v)}</p><ul>${F.open.slice(0,3).map(x=>`<li><b>${esc(x.t)}</b><em class="${x.ok?'y':''}">${x.ok?'查得到':'還沒找到'}</em><span>${esc(x.v)}${x.h?' '+lk(x.h,x.h.includes('sasw.mohw')?'到衛福部系統查':'看公開資料'):''}</span></li>`).join('')}</ul></section>`:'';
   $('body').innerHTML=`<div class="det"><button class="back" type="button" data-back>← 回到清單</button>
-  <h2>${esc(o.n)}</h2><div class="tags">${st}${o.ar&&o.ar!=="全國"?`<span class="tg">在地・${esc(o.ar)}</span>`:"全國"===o.ar?'<span class="tg">全國服務</span>':''}${o.fin?'<span class="tg fin">財務公開</span>':''}${o.c1.map(c=>`<span class="tg" style="border-color:${COL[c]}">${esc(c)}</span>`).join('')}${o.c2.map(c=>`<span class="tg">${esc(c)}</span>`).join('')}</div>
+  <h2 tabindex="-1">${esc(o.n)}</h2><div class="tags">${st}${o.ar&&o.ar!=="全國"?`<span class="tg">在地・${esc(o.ar)}</span>`:"全國"===o.ar?'<span class="tg">全國服務</span>':''}${o.fin?'<span class="tg fin">財務公開</span>':''}${o.c1.map(c=>`<span class="tg" style="border-color:${COL[c]}">${esc(c)}</span>`).join('')}${o.c2.map(c=>`<span class="tg">${esc(c)}</span>`).join('')}</div>
   <p>${esc(o.i)}</p><p class="addr">${esc(o.a)}</p>
   <div class="cta">${o.d?`<a class="give" href="${url(o.d)}"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" style="fill:currentColor;margin-right:8px"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>前往捐款</a>`:''}<a class="site" href="${url(o.w)}">官網</a></div>
-  <div class="cta2">${o.fin?`<a class="finl" href="${url(o.fin)}">查看財報／徵信</a>`:'<span class="nofin">官網上找不到財報或徵信頁</span>'}<button class="share" type="button" data-share="${o.k}">分享這個團體</button></div>
-  ${o.inv?`<div class="inv"><span>發票愛心碼</span><b>${esc(o.inv)}</b><button type="button" data-inv="${esc(o.inv)}">複製</button><small id="invmsg">結帳時說「要捐發票」並報這組號碼，就能把發票捐給這個團體。</small></div>`:''}${o.gd?`<div class="gdb"><b>可以捐物資</b><p>${esc(o.gd.s)}</p><a href="${url(o.gd.u)}" target="_blank" rel="noopener">看官方物資需求 ↗</a><br><small>需求會變動，寄出前請先看官網最新公告或聯繫團體。</small></div>`:''}<div class="shbox" id="shbox" hidden><input id="shurl" readonly aria-label="分享連結"><span id="shmsg"></span></div>
+  <div class="cta2">${o.fin?`<a class="finl" href="${url(o.fin)}">查看財報／徵信</a>`:''}<button class="share" type="button" data-share="${o.k}">分享這個團體</button></div>
+  <div class="shbox" id="shbox" hidden><input id="shurl" readonly aria-label="分享連結"><span id="shmsg" role="status"></span></div>
+  ${o.d?'':'<p class="addr">我們還沒找到線上捐款頁，請到官網查看捐款方式。</p>'}${open}
+  ${o.inv?`<div class="inv"><span>發票愛心碼</span><b>${esc(o.inv)}</b><button type="button" data-inv="${esc(o.inv)}">複製</button><small id="invmsg" role="status">結帳時說「要捐發票」並報這組號碼，就能把發票捐給這個團體。</small></div>`:''}${o.gd?`<div class="gdb"><b>可以捐物資</b><p>${esc(o.gd.s)}</p><a href="${url(o.gd.u)}" target="_blank" rel="noopener">看官方物資需求 ↗</a><br><small>需求會變動，寄出前請先看官網最新公告或聯繫團體。</small></div>`:''}
   <div class="think"><b>捐款前想一想</b><ol><li><span>他們在做什麼？</span>先讀一下官網的服務內容，看看是不是你認同的做法。</li><li><span>錢用在哪裡？</span>${o.fin?`可以看看他們公開的<a href="${url(o.fin)}">財報與徵信</a>。`:'官網上找不到財報，可以寫信或打電話詢問。'}</li><li><span>能不能去看看？</span>離你近的團體，可以參觀、當志工或直接詢問。捐款後你也是他們的支持者，你的關心能讓照顧變得更好。</li></ol></div>
+  <a class="full" href="org/${o.k}.html">看完整介紹頁和同類團體</a>
   <button class="fbk" type="button" data-fb="${o.k}">資料有誤或想補充？告訴我們</button>
   <dl>${rows.map(r=>`<dt>${r[0]}</dt><dd>${r[1]}</dd>`).join('')}</dl></div>`;
   $('body').scrollTop=0;
@@ -433,9 +486,22 @@ function zoomArea(c,t){if(!PATH)return;const norm=x=>x.replace(/臺/g,'台');
   let f=t&&TW?TW.find(f=>norm(f.properties.c)===c&&f.properties.n===t):null;
   if(!f&&c)f=d3.select('#cty').selectAll('path').data().find(f=>norm(f.properties.COUNTYNAME)===c);
   if(f){const bb=PATH.bounds(f);fitBox(bb[0],bb[1],60)}}
-function flt(){$('city').value=S.city;towns();$('fPer').setAttribute('aria-pressed',S.per);$('fFin').setAttribute('aria-pressed',S.fin);$('fInv').setAttribute('aria-pressed',S.inv);$('fGd').setAttribute('aria-pressed',S.gd);$('sort').value=S.sort}
-function render(){flt();setHash(S.view==='list'?S.sel:-1);try{localStorage.setItem('cmap2',JSON.stringify({c1:S.c1,c2:S.c2,city:S.city,town:S.town,per:S.per,fin:S.fin,inv:S.inv,gd:S.gd}))}catch(e){}
-  tabs();subs();place();body();$('sum').textContent=`顯示 ${D.filter(match).length} 個團體`}
+function flt(){$('city').value=S.city;towns();$('fPer').setAttribute('aria-pressed',S.per);$('fFin').setAttribute('aria-pressed',S.fin);$('fInv').setAttribute('aria-pressed',S.inv);$('fGd').setAttribute('aria-pressed',S.gd);$('reset').hidden=!(S.c1||S.c2||S.q||S.city||S.town||S.per||S.fin||S.inv||S.gd||S.only);$('sort').value=S.sort}
+/* 使用者自己打開或離開一個畫面時，焦點和捲動位置跟著走 */
+const title2=()=>{const h=$('body').querySelector('h2');if(h){h.tabIndex=-1;h.focus({preventScroll:true})}};
+function show(k){if(S.sel<0&&S.view==='list')S.y=$('body').scrollTop;S.sel=k;S.view='list';render();raise();fly(D[k]);title2()}
+function openView(v,fb){if(S.sel<0&&S.view==='list')S.y=$('body').scrollTop;S.view=v;S.sel=-1;render();raise();$('body').scrollTop=0;
+  if(fb==null){title2();return}
+  $('fbk').value=fb==='new'?'推薦新團體':'資料有誤';$('fbo').value=fb==='new'?'':D[fb].n;$('fbh').scrollIntoView();(fb==='new'?$('fbo'):$('fbm')).focus({preventScroll:true})}
+function toList(){const k=S.sel,y=S.y||0;S.sel=-1;S.view='list';render();$('body').scrollTop=y;const b=k>=0&&$('body').querySelector(`.item[data-k="${k}"]`);(b||$('body')).focus({preventScroll:true})}
+let FACT=null;
+async function loadFacts(){try{FACT=await fetch('facts.json').then(r=>r.ok?r.json():null)}catch(e){}
+  if(FACT){let n=0;D.forEach(o=>{const g=FACT[o.k]?.gd;if(g&&!o.gd){o.gd=g;n++}});if(n&&S.sel<0&&S.view==='list'){const y=$('body').scrollTop,a=document.activeElement?.dataset?.k;render();$('body').scrollTop=y;if(a)$('body').querySelector(`.item[data-k="${a}"]`)?.focus({preventScroll:true})}}
+  if(FACT&&S.sel>=0&&S.view==='list'){const f=$('body').contains(document.activeElement),y=$('body').scrollTop;detail(D[S.sel]);$('body').scrollTop=y;if(f)title2()}}
+let setSheet=()=>{};
+const raise=()=>{if(mob()&&$('panel').getBoundingClientRect().height<innerHeight*.4)setSheet(1)};
+function render(){flt();sync();try{localStorage.setItem('cmap2',JSON.stringify({c1:S.c1,c2:S.c2,city:S.city,town:S.town,per:S.per,fin:S.fin,inv:S.inv,gd:S.gd}))}catch(e){}
+  tabs();subs();place();body();$('sum').className='';$('sum').textContent=`${D.filter(match).length} 個團體`}
 
 function area(){const w=innerWidth,h=innerHeight;
   if(mob()){const sh=$('panel').getBoundingClientRect().height+56;return {x:0,y:70,w,h:Math.max(160,h-sh-70)}}
@@ -464,7 +530,7 @@ async function boot(){
   pg.append('circle').attr('class','ring');
   pg.append('path').attr('class','dot').attr('d','M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z').attr('fill',o=>COL[o.c1[0]]).style('color',o=>COL[o.c1[0]]).style('filter','var(--glow)');
   pg.append('title').text(o=>short(o.n));
-  const pick=o=>{S.sel=o.k;S.view='list';render();fly(o)};
+  const pick=o=>show(o.k);
   pg.on('click',(e,o)=>pick(o)).on('keydown',(e,o)=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();pick(o)}});
   zoom=d3.zoom().scaleExtent([.2,90]).on('start',()=>svg.classed('moving',true)).on('end',()=>{svg.classed('moving',false);place()}).on('zoom',e=>{K=e.transform.k;d3.select('#zg').attr('transform',e.transform);place(1)});
   svg.call(zoom).on('dblclick.zoom',null);
@@ -476,79 +542,92 @@ async function boot(){
   const cities=[...new Set(D.map(o=>o.city))].sort((a,b)=>D.filter(o=>o.city===b).length-D.filter(o=>o.city===a).length);
   $('city').insertAdjacentHTML('beforeend',cities.map(c=>`<option value="${esc(c)}">${esc(c)}（${D.filter(o=>inCity(o,c)).length}）</option>`).join(''));
   if(!cities.includes(S.city))S.city='';
-  const h0=fromHash();if(h0>=0)S.sel=h0;
-  render();
-  svg.call(zoom.transform,d3.zoomIdentity);if(h0>=0)setTimeout(()=>fly(D[h0]),50);else{home();if(!seenWiz())openWiz()}
-  addEventListener('hashchange',()=>{const h=fromHash();if(h>=0&&h!==S.sel){S.sel=h;S.view='list';render();fly(D[h])}});
+  const h0=fromHash(),deep=h0.sel>=0||h0.view!=='list';if(h0.fb==null)Object.assign(S,h0);
+  render();loadFacts();
+  svg.call(zoom.transform,d3.zoomIdentity);if(h0.sel>=0)setTimeout(()=>fly(D[h0.sel]),50);else{home();if(h0.fb!=null)openView('about',h0.fb);else if(!deep&&!seenWiz())openWiz()}
+  addEventListener('popstate',()=>{if(leaving){leaving=false;sync();return}const h=fromHash();
+    if(h.fb!=null)openView('about',h.fb);else if(h.sel>=0){if(h.sel!==S.sel||S.view!=='list')show(h.sel)}else if(h.view!=='list')openView(h.view);else if(S.sel>=0||S.view!=='list')toList()});
   let rt;addEventListener('resize',()=>{clearTimeout(rt);rt=setTimeout(()=>S.sel>=0?fly(D[S.sel]):home(),200)});
 }
 
 
-const W={step:0,cats:[],city:'',pref:[]};
-const PREFS=[['per','有公益勸募許可'],['fin','財務公開（有財報／徵信）'],['gov','有政府立案字號可查'],['inv','可以用發票捐贈'],['gd','可以捐物資']];
+const W={step:0,cats:[],subs:[],city:'',local:false,ways:[],cares:[],off:0};
+const WAYL=[['d','線上捐款'],['inv','捐發票'],['gd','捐物資']];
+const CAREL=[['fin','看得到財報或徵信'],['gov','有政府資料可對照'],['per','官網列有勸募文號']];
 const HEART=`<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>`;
 const seenWiz=()=>{try{return localStorage.getItem('cmapWiz')==='1'}catch(e){return false}};
 const markWiz=()=>{try{localStorage.setItem('cmapWiz','1')}catch(e){}};
 let wizFrom=null;
-function openWiz(){wizFrom=document.activeElement;W.step=0;$('wiz').hidden=false;wiz();}
-function closeWiz(){$('wiz').hidden=true;markWiz();if(wizFrom&&wizFrom.focus)try{wizFrom.focus()}catch(e){}}
-function score(o){
-  let s=0,why=[];
-  if(W.cats.length){const m=o.c1.filter(c=>W.cats.includes(c));if(!m.length)return null;s+=3*m.length;why.push(...m)}
-  if(W.city){if(o.city===W.city){s+=4;why.push(o.ar===W.city?'在地・'+W.city:'會址在'+W.city)}else if(inCity(o,W.city)){s+=3;why.push(W.city+'有服務據點')}else if(o.ar==='全國'){s+=1;why.push('全國服務')}}
-  for(const p of W.pref){const ok=p==='per'?!!o.per:p==='fin'?!!o.fin:p==='inv'?!!o.inv:p==='gd'?!!o.gd:!!(o.reg||o.seq);if(ok){s+=3;why.push(p==='per'?'有勸募許可':p==='fin'?'財務公開':p==='inv'?'愛心碼 '+o.inv:p==='gd'?'收物資':'有立案字號')}}
-  s+=(o.fin?.5:0)+((o.reg||o.seq||o.per)?.5:0);return {o,s:s+((o.k*7919)%97)/1000,why};
-}
-function results(){return D.map(score).filter(Boolean).sort((a,b)=>b.s-a.s)}
+const behind=on=>[...document.body.children].forEach(x=>{if(x!==$('wiz'))x.inert=on});
+function openWiz(){wizFrom=document.activeElement;W.step=0;$('wiz').hidden=false;behind(true);wiz()}
+function closeWiz(){$('wiz').hidden=true;behind(false);markWiz();if(wizFrom&&wizFrom.isConnected&&wizFrom!==document.body)wizFrom.focus();else $('body').focus({preventScroll:true})}
+const results=()=>Find.recommend(D,W,today());
+/* 細項按鈕：只列出已選對象底下、真的有團體的細項 */
+const home1=s=>{const L=D.filter(o=>o.c2.includes(s));return CATS.map(([c])=>[c,L.filter(o=>o.c1.includes(c)).length+(L.some(o=>o.c1[0]===c)?.5:0)]).sort((a,b)=>b[1]-a[1])[0][0]};
+function wsubs(){const was=$('wcard').querySelector('.wsubs details')?.open||W.subs.length>0;const L=W.cats.map(c=>[c,[...new Set(D.filter(o=>o.c1.includes(c)).flatMap(o=>o.c2))].filter(s=>home1(s)===c).map(s=>[s,D.filter(o=>o.c1.includes(c)&&o.c2.includes(s)).length]).sort((a,b)=>b[1]-a[1])]);
+  const seen=new Set(),all=L.flatMap(([c,ss])=>ss.filter(([s])=>!seen.has(s)&&seen.add(s)).map(([s])=>[c,s]));W.subs=W.subs.filter(s=>seen.has(s));
+  return all.length?`<details${was?' open':''}><summary class="wq2">想更具體一點？<small>${all.length} 種細項，可以跳過</small></summary><div class="wopts">${all.map(([c,s])=>`<button class="wopt" type="button" style="${cst(c)}" data-wsub="${esc(s)}" aria-pressed="${W.subs.includes(s)}">${esc(s)}</button>`).join('')}</div></details>`:''}
 function wiz(){
-  const dots=`<div class="wdots" aria-label="第 ${W.step+1} 步，共 4 步">${[0,1,2,3].map(i=>`<i class="${i<=W.step?'on':''}"></i>`).join('')}</div>`;
+  const dots=`<div class="wdots" role="img" aria-label="第 ${W.step+1} 步，共 4 步">${[0,1,2,3].map(i=>`<i class="${i<=W.step?'on':''}"></i>`).join('')}</div>`;
   const top=`<div class="wtop">${dots}<button class="wskip" type="button" data-wskip>${W.step===3?'關閉，看地圖':'跳過，直接看地圖'}</button></div>`;
   const nav=(next,label)=>`<div class="wnav">${W.step?'<button class="wbtn ghost" type="button" data-wprev>← 上一步</button>':'<span></span>'}<button class="wbtn" type="button" data-wnext>${label||'下一步 →'}</button></div>`;
   let h='';
   if(W.step===0){h=`<p class="hand">幫你找到想支持的團體</p><h2 id="wq">你最想幫助誰？</h2><p class="wsub">可以複選；不選就是都可以。</p>
-   <div class="wopts">${CATS.map(([c,col])=>`<button class="wopt" type="button" style="--c:${col}" data-wcat="${esc(c)}" aria-pressed="${W.cats.includes(c)}"><i></i>${esc(c)}</button>`).join('')}</div>`+nav()}
+   <div class="wopts">${CATS.map(([c,col])=>`<button class="wopt" type="button" style="${cst(c)}" data-wcat="${esc(c)}" aria-pressed="${W.cats.includes(c)}"><i></i>${esc(c)}</button>`).join('')}</div><div class="wsubs" id="wsubs">${wsubs()}</div>`+nav()}
   else if(W.step===1){const cities=[...new Set(D.map(o=>o.city))].sort((a,b)=>D.filter(o=>o.city===b).length-D.filter(o=>o.city===a).length);
-   h=`<h2 id="wq">想支持哪裡的團體？</h2><p class="wsub">選了縣市，會優先推薦會址在當地的團體；不限就是全台都看。</p>
+   h=`<h2 id="wq">想支持哪裡的團體？</h2><p class="wsub">選了縣市，會優先推薦會址或服務據點在當地的團體。</p>
    <div class="wopts"><button class="wopt" type="button" data-wcity="" aria-pressed="${!W.city}">不限地區</button>
-   <select class="wsel" id="wcity" aria-label="選擇縣市"><option value="">選擇縣市…</option>${cities.map(c=>`<option value="${esc(c)}"${W.city===c?' selected':''}>${esc(c)}</option>`).join('')}</select></div>`+nav()}
-  else if(W.step===2){h=`<h2 id="wq">捐款時，你比較在意？</h2><p class="wsub">可以複選；符合的團體會排在前面。</p>
-   <div class="wopts">${PREFS.map(([k,l])=>`<button class="wopt" type="button" data-wpref="${k}" aria-pressed="${W.pref.includes(k)}">${l}</button>`).join('')}</div>`+nav(0,'看推薦結果 ♥')}
-  else{const R=results(),top5=R.slice(0,5);
-   h=`<p class="hand">依照你的選擇</p><h2 id="wq">推薦你這 ${top5.length} 個團體</h2><p class="wsub">共有 ${R.length} 個符合的團體，以下是最符合的幾個。捐款前也可以看看詳細介紹與資料來源。</p>
-   <div class="wres">${top5.length?top5.map(({o,why})=>`<div class="wr"><span class="badge" style="background:${COL[o.c1[0]]}">${esc(o.c1[0][0])}</span><div><h3>${esc(short(o.n))}</h3><p>${esc(o.i)}</p><div class="why">${why.map(w=>`<span>${esc(w)}</span>`).join('')}</div></div>
-   <div class="wact">${o.d?`<a href="${url(o.d)}">♥ 前往捐款</a>`:''}<button type="button" data-wshow="${o.k}">看介紹與地圖位置</button></div></div>`).join(''):'<div class="wnone">沒有完全符合的團體，試試少選一些條件。</div>'}</div>
-   <div class="wnav"><button class="wbtn ghost" type="button" data-wre>↺ 重新選擇</button><button class="wbtn" type="button" data-wall>在地圖上看全部 ${R.length} 個 →</button></div>`}
+   <select class="wsel" id="wcity" aria-label="選擇縣市"><option value="">選擇縣市…</option>${cities.map(c=>`<option value="${esc(c)}"${W.city===c?' selected':''}>${esc(c)}</option>`).join('')}</select>
+   <button class="wopt" type="button" data-wlocal aria-pressed="${W.local}"${W.city?'':' disabled'}>只看當地的團體</button></div>`+nav()}
+  else if(W.step===2){const b=(k,l,a,on)=>`<button class="wopt" type="button" ${a}="${k}" aria-pressed="${on.includes(k)}">${l}</button>`;
+   h=`<h2 id="wq">你想怎麼幫忙？</h2><p class="wsub">可以複選；不選就是都可以。</p><div class="wopts">${WAYL.map(([k,l])=>b(k,l,'data-wway',W.ways)).join('')}</div>
+   <p class="wq2">選團體時，你會先看什麼？<small>符合的排前面，沒有的也會寫出來</small></p><div class="wopts">${CAREL.map(([k,l])=>b(k,l,'data-wcare',W.cares)).join('')}</div>`+nav(0,'看推薦結果 ♥')}
+  else{const R=results(),n=5;if(W.off>=R.length)W.off=0;const pg5=R.slice(W.off,W.off+n);
+   h=`<p class="hand">依照你的選擇</p><h2 id="wq">${R.length?`符合的團體有 ${R.length} 個`:'沒有完全符合的團體'}</h2><p class="wsub">${R.length?`先看${W.off?'第 '+(W.off+1)+' 到 '+(W.off+pg5.length)+' 個':'這 '+pg5.length+' 個'}。符合條件一樣多的團體，順序每天輪換，和知名度無關。`:'少選一個條件再試試看。'}</p>
+   <div class="wres">${pg5.map(({o,yes,no})=>`<div class="wr"><span class="badge" aria-hidden="true" style="${cst(o.c1[0])}">${esc(o.c1[0][0])}</span><div><h3>${esc(short(o.n))}</h3><p>${esc(o.i)}</p><div class="why">${yes.map(w=>`<span>${esc(w)}</span>`).join('')}${no.map(w=>`<span class="no">沒找到：${esc(w.replace(/^官網列?有|^有/,''))}</span>`).join('')}</div></div>
+   <div class="wact"><button type="button" data-wshow="${o.k}" aria-label="先認識${esc(short(o.n))}">先認識他們</button>${W.ways.includes('inv')&&o.inv?`<span class="tg" style="align-self:center">愛心碼 ${esc(o.inv)}</span>`:''}${o.d&&(!W.ways.length||W.ways.includes('d'))?`<a href="${url(o.d)}" aria-label="前往${esc(short(o.n))}的捐款頁">前往捐款</a>`:''}</div></div>`).join('')}</div>
+   <div class="wnav"><button class="wbtn ghost" type="button" data-wre>重新選擇</button>${R.length>n?'<button class="wbtn ghost" type="button" data-wmore>換一批</button>':''}${R.length?`<button class="wbtn" type="button" data-wall>在地圖上看這 ${R.length} 個</button>`:''}</div>`}
   $('wcard').innerHTML=top+h;$('wcard').scrollTop=0;
   const f=$('wcard').querySelector('h2');if(f){f.tabIndex=-1;f.focus({preventScroll:true})}
 }
 $('wiz').addEventListener('click',e=>{
   const t=e.target;
   if(t===$('wiz')||t.closest('[data-wskip]')){closeWiz();return}
-  const c=t.closest('[data-wcat]');if(c){const v=c.dataset.wcat;W.cats=W.cats.includes(v)?W.cats.filter(x=>x!==v):[...W.cats,v];c.setAttribute('aria-pressed',W.cats.includes(v));return}
-  const ci=t.closest('[data-wcity]');if(ci){W.city='';wiz();return}
-  const p=t.closest('[data-wpref]');if(p){const v=p.dataset.wpref;W.pref=W.pref.includes(v)?W.pref.filter(x=>x!==v):[...W.pref,v];p.setAttribute('aria-pressed',W.pref.includes(v));return}
-  if(t.closest('[data-wnext]')){W.step++;wiz();return}
+  const flip=(a,attr,key)=>{const b=t.closest(`[${attr}]`);if(!b)return false;const v=b.getAttribute(attr);W[key]=a.includes(v)?a.filter(x=>x!==v):[...a,v];b.setAttribute('aria-pressed',W[key].includes(v));W.off=0;return true};
+  if(flip(W.cats,'data-wcat','cats')){$('wsubs').innerHTML=wsubs();return}
+  if(flip(W.subs,'data-wsub','subs')||flip(W.ways,'data-wway','ways')||flip(W.cares,'data-wcare','cares'))return;
+  const ci=t.closest('[data-wcity]');if(ci){W.city='';W.local=false;wiz();return}
+  const lo=t.closest('[data-wlocal]');if(lo){W.local=!W.local;lo.setAttribute('aria-pressed',W.local);return}
+  if(t.closest('[data-wmore]')){W.off+=5;wiz();return}
+  if(t.closest('[data-wnext]')){W.step++;W.off=0;wiz();return}
   if(t.closest('[data-wprev]')){W.step--;wiz();return}
-  if(t.closest('[data-wre]')){W.step=0;W.cats=[];W.city='';W.pref=[];wiz();return}
-  const sh=t.closest('[data-wshow]');if(sh){const o=D[+sh.dataset.wshow];closeWiz();S.sel=o.k;S.view='list';render();fly(o);return}
-  if(t.closest('[data-wall]')){closeWiz();Object.assign(S,{c1:W.cats.length===1?W.cats[0]:'',c2:'',q:'',sel:-1,view:'list',city:W.city,per:W.pref.includes('per'),fin:W.pref.includes('fin'),inv:W.pref.includes('inv'),gd:W.pref.includes('gd')});$('q').value='';render();home()}
+  if(t.closest('[data-wre]')){Object.assign(W,{step:0,cats:[],subs:[],city:'',local:false,ways:[],cares:[],off:0});wiz();return}
+  const sh=t.closest('[data-wshow]');if(sh){closeWiz();show(+sh.dataset.wshow);return}
+  if(t.closest('[data-wall]')){const ks=new Set(results().map(r=>r.o.k));closeWiz();Object.assign(S,CLEAR,{only:ks});$('q').value='';render();home();return}
 });
-$('wiz').addEventListener('change',e=>{if(e.target.id==='wcity'){W.city=e.target.value;const b=$('wcard').querySelector('[data-wcity]');if(b)b.setAttribute('aria-pressed',!W.city)}});
-addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('wiz').hidden)closeWiz()});
+$('wiz').addEventListener('change',e=>{if(e.target.id==='wcity'){W.city=e.target.value;W.off=0;const l=$('wcard').querySelector('[data-wlocal]');l.disabled=!W.city;if(!W.city){W.local=false;l.setAttribute('aria-pressed',false)}const b=$('wcard').querySelector('[data-wcity]');if(b)b.setAttribute('aria-pressed',!W.city)}});
+addEventListener('keydown',e=>{if(e.key!=='Escape')return;if(!$('wiz').hidden)closeWiz();else if((S.sel>=0||S.view!=='list')&&!/^(INPUT|TEXTAREA|SELECT)$/.test(document.activeElement.tagName))toList()});
+$('skip').addEventListener('click',e=>{e.preventDefault();$('q').focus()});
 $('recoBtn').addEventListener('click',openWiz);
 $('tabs').addEventListener('click',e=>{const b=e.target.closest('.tab');if(!b)return;S.c1=b.dataset.v;S.c2='';S.sel=-1;S.view='list';render()});
 $('subs').addEventListener('click',e=>{const b=e.target.closest('.sub');if(!b)return;S.c2=S.c2===b.dataset.v?'':b.dataset.v;S.sel=-1;S.view='list';render()});
 $('body').addEventListener('click',e=>{
   const sh=e.target.closest('[data-share]');
-  if(sh){const link=BASE+'#org-'+sh.dataset.share;$('shbox').hidden=false;$('shurl').value=link;
+  if(sh){const o=D[+sh.dataset.share],link=SITE+'org/'+o.k+'.html';
+    if(navigator.share&&matchMedia('(pointer:coarse)').matches){navigator.share({title:o.n+'｜島嶼善行',url:link}).catch(()=>{});return}
+    $('shbox').hidden=false;$('shurl').value=link;
     navigator.clipboard?.writeText(link).then(()=>{$('shmsg').textContent='已複製連結，可以直接貼到社群或 LINE'},()=>{$('shurl').select();$('shmsg').textContent='請長按或複製上面的連結'})??($('shurl').select(),$('shmsg').textContent='請複製上面的連結');return}
+  const rx=e.target.closest('[data-relax]');if(rx){Object.assign(S,relaxed(rx.dataset.relax));render();$('body').focus({preventScroll:true});return}
+  const tq=e.target.closest('[data-q]');if(tq){S.q=$('q').value=tq.dataset.q;render();$('body').focus({preventScroll:true});return}
+  if(e.target.closest('[data-clear]')){$('reset').click();$('body').focus({preventScroll:true});return}
+  if(e.target.closest('[data-only]')){S.only=null;render();$('body').focus({preventScroll:true});return}
   const iv=e.target.closest('[data-inv]');if(iv){const m=$('invmsg');navigator.clipboard?.writeText(iv.dataset.inv).then(()=>{m.textContent='已複製愛心碼 '+iv.dataset.inv},()=>{m.textContent='請記下愛心碼 '+iv.dataset.inv})??(m.textContent='請記下愛心碼 '+iv.dataset.inv);return}
-  const fb=e.target.closest('[data-fb]');if(fb){const o=D[+fb.dataset.fb];S.view='about';S.sel=-1;place();body();$('fbk').value='資料有誤';$('fbo').value=o.n;$('fbh').scrollIntoView();$('fbm').focus({preventScroll:true});return}
+  const fb=e.target.closest('[data-fb]');if(fb){openView('about',fb.dataset.fb==='new'?'new':+fb.dataset.fb);return}
   if(e.target.closest('[data-wiz]')){openWiz();return}
-  if(e.target.closest('[data-learn]')){S.view='learn';S.sel=-1;place();body();$('body').scrollTop=0;return}
-  if(e.target.closest('[data-lucky]')){const L=D.filter(match);const o=L[Math.floor(Math.random()*L.length)];if(o){S.sel=o.k;render();fly(o)}return}
-  if(e.target.closest('[data-back]')){S.sel=-1;S.view='list';render();return}
-  const it=e.target.closest('.item');if(it){const o=D[+it.dataset.k];S.sel=o.k;render();fly(o)}});
+  if(e.target.closest('[data-learn]')){openView('learn');return}
+  if(e.target.closest('[data-lucky]')){const L=D.filter(match);const o=L[Math.floor(Math.random()*L.length)];if(o)show(o.k);return}
+  if(e.target.closest('[data-back]')){toList();return}
+  const it=e.target.closest('.item');if(it)show(+it.dataset.k)});
 const FB='https://api.twislandgood.org/feedback';
 $('body').addEventListener('submit',async e=>{if(e.target.id!=='fbf')return;e.preventDefault();
   const m=$('fbmsg'),b=e.target.querySelector('button[type=submit]'),msg=$('fbm').value.trim(),em=$('fbe').value.trim();
@@ -559,7 +638,7 @@ $('body').addEventListener('submit',async e=>{if(e.target.id!=='fbf')return;e.pr
     if(!r.ok)throw 0;e.target.reset();m.textContent='謝謝你！意見已經送出，我們會盡快查看。'}
   catch(_){m.innerHTML='送出失敗，請改寄信到 <a href="mailto:contact@twislandgood.org">contact@twislandgood.org</a>。'}
   finally{b.disabled=false}});
-$('q').addEventListener('input',e=>{S.q=e.target.value.trim();S.sel=-1;S.view='list';place();list()});
+let qt;$('q').addEventListener('input',e=>{clearTimeout(qt);qt=setTimeout(()=>{S.q=e.target.value.trim();S.sel=-1;S.view='list';render();$('body').scrollTop=0},120)});
 $('city').addEventListener('change',e=>{S.city=e.target.value;S.town='';S.sel=-1;S.view='list';render();zoomArea(S.city,'')});
 $('town').addEventListener('change',e=>{S.town=e.target.value;S.sel=-1;S.view='list';render();zoomArea(S.city,S.town)});
 $('fPer').addEventListener('click',()=>{S.per=!S.per;S.sel=-1;S.view='list';render()});
@@ -567,13 +646,16 @@ $('fFin').addEventListener('click',()=>{S.fin=!S.fin;S.sel=-1;S.view='list';rend
 $('sort').addEventListener('change',e=>{S.sort=e.target.value;S.sel=-1;S.view='list';if(S.sort==='near'&&!S.me){locate();return}render()});
 $('fInv').addEventListener('click',()=>{S.inv=!S.inv;S.sel=-1;S.view='list';render()});
 $('fGd').addEventListener('click',()=>{S.gd=!S.gd;S.sel=-1;S.view='list';render()});
-$('reset').addEventListener('click',()=>{Object.assign(S,{c1:'',c2:'',q:'',sel:-1,view:'list',city:'',town:'',per:false,fin:false,inv:false,gd:false});$('q').value='';render();home()});
-$('aboutBtn').addEventListener('click',()=>{S.view='about';S.sel=-1;place();body();$('body').scrollTop=0});
-{const hs=[22,46,82];let i=1,y0=null,h0=0;const set=v=>document.documentElement.style.setProperty('--sheet',v+'vh');const g=$('grab'),p=$('panel');
- g.addEventListener('pointerdown',e=>{y0=e.clientY;h0=p.getBoundingClientRect().height;g.setPointerCapture(e.pointerId)});
- g.addEventListener('pointermove',e=>{if(y0==null)return;p.style.transition='none';set(Math.min(90,Math.max(14,(h0+y0-e.clientY)/innerHeight*100)))});
- g.addEventListener('pointerup',e=>{p.style.transition='';if(y0==null)return;const cur=p.getBoundingClientRect().height/innerHeight*100;
-   i=Math.abs(e.clientY-y0)>6?hs.reduce((b,v,j)=>Math.abs(v-cur)<Math.abs(hs[b]-cur)?j:b,0):(i+1)%3;set(hs[i]);y0=null});}
+const CLEAR={c1:'',c2:'',q:'',sel:-1,view:'list',city:'',town:'',per:false,fin:false,inv:false,gd:false,only:null};
+$('reset').addEventListener('click',()=>{Object.assign(S,CLEAR);$('q').value='';render();home()});
+$('aboutBtn').addEventListener('click',()=>openView('about'));
+{const hs=[22,innerHeight<=700?58:46,82],nm=['矮','中','高'];let i=1,y0=null,h0=0,moved=false;const set=v=>document.documentElement.style.setProperty('--sheet',v+'vh');const g=$('grab'),p=$('panel');
+ setSheet=n=>{i=n;set(hs[i]);g.setAttribute('aria-label',`清單高度：${nm[i]}，按一下調整`)};
+ g.addEventListener('pointerdown',e=>{y0=e.clientY;h0=p.getBoundingClientRect().height;moved=false;g.setPointerCapture(e.pointerId)});
+ g.addEventListener('pointermove',e=>{if(y0==null)return;if(Math.abs(e.clientY-y0)>6)moved=true;if(moved){p.style.transition='none';set(Math.min(90,Math.max(14,(h0+y0-e.clientY)/innerHeight*100)))}});
+ const up=()=>{p.style.transition='';if(y0==null)return;y0=null;if(moved){const cur=p.getBoundingClientRect().height/innerHeight*100;setSheet(hs.reduce((b,v,j)=>Math.abs(v-cur)<Math.abs(hs[b]-cur)?j:b,0))}};
+ g.addEventListener('pointerup',up);g.addEventListener('pointercancel',up);
+ g.addEventListener('click',()=>{if(moved){moved=false;return}setSheet((i+1)%3)})}
 addEventListener('claude:export',e=>e.detail.setRows('#body',D.filter(match).map(o=>({名稱:o.n,服務對象:o.c1.join('、'),細項:o.c2.join('、'),地址:o.a,官網:o.w,捐款頁:o.d,立案字號:o.reg,勸募許可:o.per,發票愛心碼:o.inv,物資捐贈:o.gd?o.gd.u:'',最後查證:o.v}))));
 if(window.d3&&window.topojson)boot().catch(()=>{$('load').textContent='地圖載入失敗，請重新整理'});else $('load').textContent='地圖元件載入失敗，請重新整理';
 }
