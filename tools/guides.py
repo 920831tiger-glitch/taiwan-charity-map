@@ -71,7 +71,8 @@ def build(D, head, foot, short, base):
            f'<p class="note">說明依據：{a(EINV_DOC, "財政部電子發票平台文件")}、{a(TVBS, "TVBS 整理")}。</p>')
     SRC_INV = (f'<h2>資料來源</h2><p>愛心碼逐筆以統一編號比對財政部{a(MOF, "受捐贈機關或團體捐贈碼清單")}，比對日期 {CHECKED}。'
                f'找不到想捐的團體，可以到財政部的{a(EINV, "捐贈碼查詢")}輸入名稱。</p>')
-    SRC_GD = f'<p class="note">品項與規定取自各團體官網，查看日期 {CHECKED}，連結附在每一則下方。</p>'
+    late = '；' + '、'.join(short(D[k]['n']) for k in goods if D[k]['gd'].get('d')) + '的查看日期見各自的介紹頁' if any(D[k]['gd'].get('d') for k in goods) else ''
+    SRC_GD = f'<p class="note">品項與規定取自各團體官網，查看日期 {CHECKED}{late}，連結附在每一則下方。</p>'
 
     # 1 all invoice codes
     secs = [(f'c{i}', c, [k for k in coded if c in D[k]['c1']]) for i, c in enumerate(CATS)]
@@ -146,12 +147,13 @@ def build(D, head, foot, short, base):
     wild = [(56, '台東的野生動物醫院，需要照護用的設備和物資。寄送前先來信或來電，確認目前缺什麼。'),
             (78, '收 M、L 號寵物尿布墊、沒有脫線的毛巾和浴巾、幼鳥手餵飼料等。寄送前先聯絡確認。')]
     need = {40, 39, 110, 117, 114, 102, 56, 78}
-    have = {k for k in goods if '動物' in D[k]['c1']}
+    more = [k for k in goods if '動物' in D[k]['c1'] and D[k]['gd'].get('d')]   # 來自 data/extra.json，只有一句說明
+    have = {k for k in goods if '動物' in D[k]['c1']} - set(more)
     assert need == have, ('animal supplies out of date', need ^ have)
     urls = {110: 'https://lovedog.tw/medical-donate/supplies/'}
-    supplies = (f'<p class="lead">{len(need)} 個收飼料、罐頭或照護用品的動物團體，以及它們目前缺什麼、不收什麼。</p>'
+    supplies = (f'<p class="lead">{len(need) + len(more)} 個收飼料、罐頭或照護用品的動物團體，以及它們目前缺什麼、不收什麼。</p>'
                 + jump([('dogcat', '流浪貓狗'), ('wild', '野生動物'), ('tips', '挑飼料前先看')])
-                + '<h2 id="dogcat">流浪貓狗</h2>' + ''.join(card(k, t, url=urls.get(k)) for k, t in sup)
+                + '<h2 id="dogcat">流浪貓狗</h2>' + ''.join(card(k, t, url=urls.get(k)) for k, t in sup) + ''.join(card(k, D[k]['gd']['s'] + '。') for k in more)
                 + '<h2 id="wild">野生動物</h2>' + ''.join(card(k, t) for k, t in wild)
                 + '<h2 id="tips">挑飼料前先看</h2><ul class="list"><li>先問缺哪一種。高齡犬、幼犬和生病的貓狗吃的不一樣。</li><li>不要寄開封過或過期的飼料、罐頭。</li><li>效期選 6 個月以上比較保險。</li></ul>'
                 + '<h2>不方便寄東西</h2><p>結帳時捐發票也能幫忙，看<a href="animal-invoice-codes.html">動物團體的發票愛心碼</a>。</p>' + BEFORE + SRC_GD)
@@ -162,8 +164,9 @@ def build(D, head, foot, short, base):
             + '<h2 id="bank">食物銀行</h2>'
             + card(79, '收罐頭、調理包、沙拉油、醬油、米、麵條、泡麵、餅乾，以及偏鄉教室需要的堅果、穀片、保久乳。效期要剩一個月以上、未拆封、有完整中文標示。可在週一至週五 9:00 到 18:00 親送台中市南區；郵寄、冷藏冷凍食品或大量供品，請先電洽 (04)2378-0266。')
             + card(113, '想捐食物可以直接聯絡：0975-937-963。官網列的開放時間是每週一、三、五 15:00 到 16:30，出發前先打電話確認。')
+            + (card(109, D[109]['gd']['s'] + '。') if D[109].get('gd') else '')
             + '<p>這幾個也做食物銀行，但我們沒有在官網首頁找到實物捐贈的規定，請先聯絡再寄：</p><ul class="list">'
-            + ''.join(f'<li>{link(k)}<br><span class="note">{e(D[k]["city"])}・{e(D[k]["i"])}・{a(D[k]["w"], "官網")}</span></li>' for k in by_city([23, 105, 109])) + '</ul>'
+            + ''.join(f'<li>{link(k)}<br><span class="note">{e(D[k]["city"])}・{e(D[k]["i"])}・{a(D[k]["w"], "官網")}</span></li>' for k in by_city([23, 105] + [109] * (not D[109].get('gd')))) + '</ul>'
             + '<h2 id="org">收食品的公益機構</h2>'
             + card(8, '收罐頭、泡麵、麵條、米、沙拉油、常溫調理包、沖泡飲和奶粉。要未拆封，效期 6 個月以上。')
             + card(2, '近期需要不辣的罐頭、調理包和家庭號麵條，保存期限一年以上。先填「我要捐贈」表單，等回覆再寄。')
@@ -180,7 +183,7 @@ def build(D, head, foot, short, base):
         ('animal-invoice-codes', f'動物團體發票愛心碼：流浪貓狗、野生動物共 {len(animals)} 個', f'想把發票捐給動物？整理 {len(animals)} 個動物團體的發票愛心碼，包含流浪貓狗收容、中途認養、TNR 絕育與野生動物救傷，已比對財政部清單。', animal),
         ('donate-goods', f'物資捐贈可以捐去哪？{len(goods)} 個公益團體的需求', f'依北、中、南、東部與離島整理 {len(goods)} 個公布物資需求的公益團體，附收與不收的規定和官方連結。', goods_page),
         ('secondhand', '二手衣、二手物資可以捐去哪？先看誰收、誰不收', '二手衣、鞋子、包包、家電、籠具可以捐給哪些公益團體？整理官網寫明的規定，也列出不收二手物的團體。', secondhand),
-        ('animal-supplies', f'捐飼料、罐頭給流浪動物：{len(need)} 個團體的物資需求', f'{len(need)} 個動物團體目前缺的飼料、罐頭、尿布墊和籠具，附規定、聯絡方式與官方連結。', supplies),
+        ('animal-supplies', f'捐飼料、罐頭給流浪動物：{len(need) + len(more)} 個團體的物資需求', f'{len(need) + len(more)} 個動物團體目前缺的飼料、罐頭、尿布墊和籠具，附規定、聯絡方式與官方連結。', supplies),
         ('food', '食物、米、罐頭可以捐去哪？食物銀行與收食品的團體', '家裡多的米、罐頭、泡麵可以捐給哪些食物銀行和公益機構？整理效期、包裝規定與聯絡方式。', food)]
     ld = lambda obj: '\n<script type="application/ld+json">' + json.dumps(obj, ensure_ascii=False).replace('</', '<\\/') + '</script>'
     fix = lambda h: h.replace('<a href="./">全部團體列表</a>', '<a href="./">主題整理</a>')

@@ -4,7 +4,7 @@
 <link rel="artifact-thumbnail" href="thumb.png">
 <meta charset="utf-8">
 <link rel="icon" href="favicon.ico" sizes="any"><link rel="icon" href="fav.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="apple-touch-icon.png">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://static.cloudflareinsights.com 'sha256-RTMnz4Bc+iDy7ygSeFELUm5ExQWFbnHUCE8LhzUvkM4='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://api.twislandgood.org https://cloudflareinsights.com; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://static.cloudflareinsights.com 'sha256-1y5Wr0K41MoIhkrJ61olJlD1iPFR8TYWPPAPOc/LzMM='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://api.twislandgood.org https://cloudflareinsights.com; object-src 'none'; base-uri 'self'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="依服務對象找台灣公益團體：查證資料、捐款連結、發票愛心碼、物資需求，一張地圖看完。">
@@ -496,6 +496,7 @@ function openView(v,fb){if(S.sel<0&&S.view==='list')S.y=$('body').scrollTop;S.vi
 function toList(){const k=S.sel,y=S.y||0;S.sel=-1;S.view='list';render();$('body').scrollTop=y;const b=k>=0&&$('body').querySelector(`.item[data-k="${k}"]`);(b||$('body')).focus({preventScroll:true})}
 let FACT=null;
 async function loadFacts(){try{FACT=await fetch('facts.json').then(r=>r.ok?r.json():null)}catch(e){}
+  if(FACT){let n=0;D.forEach(o=>{const g=FACT[o.k]?.gd;if(g&&!o.gd){o.gd=g;n++}});if(n&&S.sel<0&&S.view==='list'){const y=$('body').scrollTop,a=document.activeElement?.dataset?.k;render();$('body').scrollTop=y;if(a)$('body').querySelector(`.item[data-k="${a}"]`)?.focus({preventScroll:true})}}
   if(FACT&&S.sel>=0&&S.view==='list'){const f=$('body').contains(document.activeElement),y=$('body').scrollTop;detail(D[S.sel]);$('body').scrollTop=y;if(f)title2()}}
 let setSheet=()=>{};
 const raise=()=>{if(mob()&&$('panel').getBoundingClientRect().height<innerHeight*.4)setSheet(1)};

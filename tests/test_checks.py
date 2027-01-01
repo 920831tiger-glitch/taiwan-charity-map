@@ -61,12 +61,19 @@ class Facts(unittest.TestCase):
 
     def test_permit_wording(self):
         self.assertIn('很可能', self.note('衛部救字第1141364249號'))
-        self.assertIn('可能已經到期', self.note('衛部救字第1151360354號'))
+        self.assertIn('不一定', self.note('衛部救字第1151360354號'))
         self.assertNotIn('很可能', self.note('衛部救字第1151360354號'))
         self.assertEqual(self.note('衛部救字第1161360354號'), '')
         self.assertIn('已經結束', self.note('衛部救字第1141364249號', '勸募許可期間到 2026-12-31'))
         self.assertNotIn('已經結束', self.note('衛部救字第1141364249號', '勸募許可期間到 2026-12-31', day=datetime.date(2026, 12, 31)))
         self.assertIn('2027-06-30', self.note('衛部救字第1151360354號', ext={'v': '衛部救字第1151360354號', 'e': '2027-06-30'}))
+
+    def test_closed_volunteer_call(self):
+        chk = {'moi': {'u': 'm', 'd': '2027-01-02'}, 'mof': {'u': 'f', 'd': '2027-01-02'}, 'o': {}}
+        ex = {'0': {'n': BASE['n'], 'volunteer': {'u': 'https://a.org/v', 's': '1/3 截止', 'd': '2027-01-02', 'e': '2027-01-03'}}}
+        get = lambda day: next(r['v'] for r in facts.one(0, BASE, chk, ex, day)['rows'] if r['l'] == '志工')
+        self.assertEqual(get(datetime.date(2027, 1, 3)), '1/3 截止')
+        self.assertEqual(get(datetime.date(2027, 1, 4)), '志工資訊')
 
     def test_old_check_date_is_not_reused(self):
         chk = {'moi': {'u': 'm', 'd': '2027-01-02'}, 'mof': {'u': 'f', 'd': '2027-01-02'}, 'o': {'0': {'inv': '111'}}}
