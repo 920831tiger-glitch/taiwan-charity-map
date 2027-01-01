@@ -189,11 +189,11 @@ def build(D, head, foot, short, base):
         crumb = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
             {"@type": "ListItem", "position": i + 1, "name": n, "item": base + p} for i, (n, p) in enumerate([('島嶼善行', ''), ('主題整理', 'guide/'), (title, path)])]}
         more = ''.join(f'<li><a href="{s}.html">{e(t)}</a></li>' for s, t, _, _ in pages if s != slug)
-        out = (fix(head(f'{title}｜島嶼善行', desc, path, CSS + ld(crumb))) + f'<main><p class="crumb"><a href="../">首頁</a> › <a href="./">主題整理</a></p><h1>{e(title)}</h1>'
+        out = (fix(head(f'{title}｜島嶼善行', desc, path, CSS + ld(crumb))) + f'<main id="main"><p class="crumb"><a href="../">首頁</a> › <a href="./">主題整理</a></p><h1>{e(title)}</h1>'
                + body + f'<h2>其他主題</h2><ul class="more">{more}</ul><div class="cta"><a class="btn main" href="../">打開公益地圖</a></div></main>\n' + foot)
         open(path, 'w', encoding='utf-8').write(out)
     body = ''.join(f'<li><a href="{s}.html"><strong>{e(t)}</strong></a><br><span class="note">{e(d)}</span></li>' for s, t, d, _ in pages)
     open('guide/index.html', 'w', encoding='utf-8').write(
         fix(head('主題整理：捐發票、捐物資、捐食物｜島嶼善行', '依你想捐的東西找公益團體：發票愛心碼、二手物資、飼料、食物，都附官方來源。', 'guide/', CSS))
-        + f'<main><h1>主題整理</h1><p class="lead">手上有發票、二手物資或食物，想知道可以捐去哪？從這裡開始找。</p><ul class="more">{body}</ul></main>\n' + foot)
+        + f'<main id="main"><h1>主題整理</h1><p class="lead">手上有發票、二手物資或食物，想知道可以捐去哪？從這裡開始找。</p><ul class="more">{body}</ul></main>\n' + foot)
     return ['guide/'] + [f'guide/{s}.html' for s, *_ in pages]

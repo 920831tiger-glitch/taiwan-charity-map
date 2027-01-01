@@ -14,7 +14,7 @@
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
 <style>
-:root{color-scheme:light;--ink:#3b2617;--hot:#bc5e2b;--line:#d9c7ad}
+:root{color-scheme:light;--ink:#3b2617;--hot:#b05524;--hott:#a34d1f;--line:#d9c7ad}
 *{box-sizing:border-box}
 body{margin:0;background:#f5ede0;color:var(--ink);font:16px/1.75 "Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif}
 a{color:#8a3f17}
@@ -28,30 +28,56 @@ h2{font:700 19px/1.4 "Noto Serif TC",serif;margin:28px 0 8px}
 .tags li{border:1px solid var(--line);border-radius:999px;padding:2px 12px;font-size:14px;background:#fbf6ec}
 .lead{font-size:18px;margin:0 0 18px}
 .cta{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0}
-.btn{display:inline-block;padding:10px 22px;border-radius:999px;text-decoration:none;font-weight:700;border:1.5px solid var(--hot);color:var(--hot);background:#fffaf2}
+.btn{display:inline-block;padding:10px 22px;border-radius:999px;text-decoration:none;font-weight:700;border:1.5px solid var(--hot);color:var(--hott);background:#fffaf2}
 .btn.main{background:var(--hot);color:#fff}
 dl{display:grid;grid-template-columns:8em 1fr;gap:8px 14px;margin:0}
 dt{color:#7a5a40}
-dd{margin:0;word-break:break-all}
+dd{margin:0}
 .box{margin:16px 0;padding:12px 16px;border-radius:14px;border:1.5px dashed #6b8e4e;background:#f1f5ea}
 .box.inv{border-color:#c49f2e;background:#fdf6e3}
 .note{font-size:14px;color:#7a5a40}
 ul.list{padding-left:1.2em}
 footer{margin-top:40px;border-top:1px solid var(--line);padding-top:14px;font-size:14px;color:#7a5a40}
-@media(max-width:520px){dl{grid-template-columns:1fr}dt{margin-top:6px}}
+:focus-visible{outline:3px solid #3b2617;outline-offset:3px;border-radius:4px}
+.skip{position:absolute;left:-9999px}.skip:focus{left:12px;top:12px;z-index:9;background:#3b2617;color:#fff;padding:10px 16px;border-radius:10px}
+.crumb{font-size:14px;margin:0 0 10px;color:#7a5a40}
+.top a,.crumb a,footer a,.act a{display:inline-block;padding:6px 0}
+dd small{display:block;font-size:13px;color:#7a5a40;line-height:1.5}
+.open{margin:28px 0;padding:18px 20px 16px;border-radius:18px;background:#fbf6ec;border:1.5px solid #a0522d}
+.open h2{margin:0 0 4px}
+.open ul{list-style:none;margin:12px 0;padding:0;display:grid;gap:12px}
+.open li{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:2px 14px;padding-top:12px;border-top:1px solid var(--line)}
+.open li strong span{display:block;font-weight:500;font-size:13px}
+.open .y span{color:#4c5a24}.open .n span{color:#7a5a40}
+.open details{margin-top:8px}.open summary{cursor:pointer;font-weight:700;padding:8px 0}
+.sim{display:grid;gap:10px;padding:0;margin:0;list-style:none}
+.sim a{display:block;padding:12px 16px;border-radius:14px;background:#fbf6ec;border:1px solid var(--line);text-decoration:none;font-weight:700;color:var(--ink)}
+.sim a:hover{border-color:var(--hot)}.sim span{display:block;font-weight:400;font-size:14px;color:#7a5a40}
+.act{display:flex;flex-wrap:wrap;gap:4px 18px;margin:18px 0 0}
+dd,.open li div{overflow-wrap:anywhere}
+@media(max-width:520px){.wrap{padding:20px 16px 48px}h1{font-size:25px}dl{grid-template-columns:1fr;gap:2px}dt{margin-top:10px}.open li{grid-template-columns:1fr}.open li strong span{display:inline;margin-left:8px}.cta .btn{flex:1 1 40%;text-align:center}}
+@media print{.cta,.act,.sim,.skip{display:none}body{background:#fff}}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NGO", "name": "社團法人台灣導盲犬協會", "url": "https://www.guidedog.org.tw/", "description": "培訓導盲犬並免費提供給需要的視障者", "address": {"@type": "PostalAddress", "streetAddress": "台北市北投區致遠三路160號1樓", "addressRegion": "台北市", "addressCountry": "TW"}}</script>
-</head><body><div class="wrap">
-<div class="top"><a class="brand" href="../">島嶼善行</a><a href="./">全部團體列表</a></div>
-<main>
+</head><body><a class="skip" href="#main">跳到主要內容</a><div class="wrap">
+<header class="top"><a class="brand" href="../">島嶼善行</a><a href="./">全部團體列表</a></header>
+<main id="main">
+<p class="crumb"><a href="./">全部團體</a> › <a href="./#身心障礙">身心障礙</a></p>
 <h1>社團法人台灣導盲犬協會</h1>
 <ul class="tags"><li>身心障礙</li><li>動物</li><li>視障</li></ul>
 <p class="lead">培訓導盲犬並免費提供給需要的視障者</p>
-<div class="cta"><a class="btn main" href="https://web.intersoft.com.tw/donation/OnlineGuideDog/Default.aspx?IsGeneralDonate=Y" rel="noopener">前往捐款</a><a class="btn" href="../#org-89">在地圖上看</a></div>
+<p class="note">台北市北投區・全國服務</p>
+<div class="cta"><a class="btn main" href="https://web.intersoft.com.tw/donation/OnlineGuideDog/Default.aspx?IsGeneralDonate=Y" rel="noopener">前往捐款</a><a class="btn" href="https://www.guidedog.org.tw/" rel="noopener">看官網</a><a class="btn" href="../#org-89">在地圖上看</a></div>
+
+<section class="open" aria-labelledby="op"><h2 id="op">捐款前可以看的公開資料</h2>
+<p class="note">這裡只整理查得到什麼，不是評分，也不代表團體好壞。2026-12-20 核對官網資料。</p><ul><li class="y"><strong>立案<span>查得到</span></strong><div>內政部全國性人民團體名冊序號 650；統一編號 14697346，列在財政部受捐贈清單。</div></li><li class="n"><strong>公開勸募文號<span>還沒找到</span></strong><div>我們在官網上沒有看到文號。沒有列出，不代表違規，可以到衛福部系統用團體名稱查。 <a href="https://sasw.mohw.gov.tw/app39/" rel="noopener">到衛福部系統查</a></div></li><li class="n"><strong>錢怎麼用<span>還沒找到</span></strong><div>我們在官網上沒有找到財報或徵信頁。可以寫信或打電話問團體。</div></li></ul>
+<details><summary>募款的錢，可以花多少在募款上？</summary><p>依<a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0050138" rel="noopener">公益勸募條例</a>第 17 條，辦理公開勸募的必要支出有上限：募得 1,000 萬元以下，最多 15%；超過的部分，比例更低。活動結束後 30 天內，團體要公開募得金額和收支報告（第 18 條）。這是公開勸募的規定，不包含團體其他的收入和支出。</p></details></section>
 <div class="box inv"><strong>發票愛心碼 5299</strong><br>結帳時說「要捐發票」並報這組號碼，就能把發票捐給這個團體（財政部受捐贈機關或團體清單）。<br><a href="../guide/animal-invoice-codes.html">看更多團體的愛心碼</a></div>
-<h2>基本資料</h2><dl><dt>組織類型</dt><dd>社團法人</dd><dt>立案狀態</dt><dd>已立案</dd><dt>服務地區</dt><dd>全國</dd><dt>地址</dt><dd>台北市北投區致遠三路160號1樓</dd><dt>官網</dt><dd><a href="https://www.guidedog.org.tw/" rel="noopener">https://www.guidedog.org.tw/</a></dd><dt>立案字號</dt><dd>官網未列；已列於財政部受捐贈團體清單</dd><dt>統一編號</dt><dd>14697346（財政部受捐贈團體清單）</dd><dt>最後查證</dt><dd>2026-12-20</dd></dl>
+<h2>基本資料</h2><dl><dt>組織類型</dt><dd>社團法人<small>來源：<a href="https://www.guidedog.org.tw/" rel="noopener">團體官網</a>・2026-12-20 查證</small></dd><dt>服務地區</dt><dd>全國<small>來源：<a href="https://www.guidedog.org.tw/" rel="noopener">團體官網</a>・2026-12-20 查證</small></dd><dt>地址</dt><dd>台北市北投區致遠三路160號1樓<small>來源：<a href="https://www.guidedog.org.tw/" rel="noopener">團體官網</a>・2026-12-20 查證</small></dd><dt>內政部名冊</dt><dd>序號 650<small>來源：<a href="https://data.gov.tw/dataset/13603" rel="noopener">內政部全國性人民團體名冊</a>・2027-01-02 查證</small></dd><dt>成立日期</dt><dd>2002-04-13<small>來源：<a href="https://data.gov.tw/dataset/13603" rel="noopener">內政部全國性人民團體名冊</a>・2027-01-02 查證</small></dd><dt>統一編號</dt><dd>14697346<small>來源：<a href="https://data.gov.tw/dataset/31868" rel="noopener">財政部受捐贈機關或團體捐贈碼清單</a>・2027-01-02 查證</small></dd><dt>發票愛心碼</dt><dd>5299<small>來源：<a href="https://data.gov.tw/dataset/31868" rel="noopener">財政部受捐贈機關或團體捐贈碼清單</a>・2027-01-02 查證</small></dd><dt>捐款頁</dt><dd><a href="https://web.intersoft.com.tw/donation/OnlineGuideDog/Default.aspx?IsGeneralDonate=Y" rel="noopener">官網捐款頁</a><small>來源：團體官網・2026-12-20 查證</small></dd></dl>
 <h2>資料來源</h2><ul class="list"><li><a href="https://www.guidedog.org.tw/" rel="noopener">https://www.guidedog.org.tw/</a></li><li><a href="https://data.gov.tw/dataset/13603" rel="noopener">https://data.gov.tw/dataset/13603</a></li></ul>
-<p class="note">同類型團體：<a href="./#身心障礙">身心障礙</a>（視障）・所在地：台北市北投區</p>
+<p class="act"><a href="../#fb-89">資料有誤或想補充</a><a href="../guide/data.html">我們怎麼查證</a></p>
+<h2>也在做類似的事</h2><ul class="sim"><li><a href="11.html">愛盲基金會<span>台北市中正區・視障者生活重建、點字與有聲書、低視能照護</span></a></li><li><a href="90.html">中華民國唐氏症基金會<span>新北市三重區・唐氏症者、身心障礙者與家庭的支持服務</span></a></li><li><a href="100.html">台灣動物輔助活動及治療協會<span>台北市大安區・台灣狗醫生：帶狗狗到機構做動物輔助活動與治療</span></a></li></ul>
+<p class="note">依編號輪流列出同類團體，和推薦程度無關。</p>
 </main>
-<footer>資料由島嶼善行整理，皆附官方來源；捐款前仍建議到團體官網確認最新資訊。<br>
+<footer>資料由島嶼善行整理，捐款前請到團體官網確認最新資訊。<a href="../guide/data.html">資料從哪裡來</a><br>
 <a href="../">回到地圖</a> · <a href="./">全部團體列表</a> · 申請收錄或更新資料：<a href="mailto:contact@twislandgood.org">contact@twislandgood.org</a> · 追蹤 <a href="https://www.threads.com/@twislandgood" rel="noopener">Threads @twislandgood</a></footer></div><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "6d94d6ad04ec4279b04513b9605f6251"}'></script></body></html>

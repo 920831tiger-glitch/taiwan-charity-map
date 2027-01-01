@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="../favicon.ico" sizes="any"><link rel="icon" href="../fav.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src 'self'; script-src https://static.cloudflareinsights.com; connect-src https://cloudflareinsights.com; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>資料從哪裡來：查證方式與來源｜島嶼善行</title>
+<meta name="description" content="128 個公益團體的資料怎麼查、查到多少、還缺什麼，以及各項官方來源和比對日期。">
+<link rel="canonical" href="https://twislandgood.org/guide/data.html">
+<meta property="og:title" content="資料從哪裡來：查證方式與來源｜島嶼善行">
+<meta property="og:description" content="128 個公益團體的資料怎麼查、查到多少、還缺什麼，以及各項官方來源和比對日期。">
+<meta property="og:image" content="https://twislandgood.org/thumb.jpg">
+<meta property="og:url" content="https://twislandgood.org/guide/data.html">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+:root{color-scheme:light;--ink:#3b2617;--hot:#b05524;--hott:#a34d1f;--line:#d9c7ad}
+*{box-sizing:border-box}
+body{margin:0;background:#f5ede0;color:var(--ink);font:16px/1.75 "Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif}
+a{color:#8a3f17}
+.wrap{max-width:760px;margin:0 auto;padding:28px 20px 60px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:22px}
+.brand{font:700 20px/1 "Noto Serif TC",serif;color:var(--ink);text-decoration:none}
+.brand:before{content:"♥ ";color:var(--hot)}
+h1{font:700 30px/1.35 "Noto Serif TC",serif;margin:0 0 10px}
+h2{font:700 19px/1.4 "Noto Serif TC",serif;margin:28px 0 8px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 14px;padding:0;list-style:none}
+.tags li{border:1px solid var(--line);border-radius:999px;padding:2px 12px;font-size:14px;background:#fbf6ec}
+.lead{font-size:18px;margin:0 0 18px}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0}
+.btn{display:inline-block;padding:10px 22px;border-radius:999px;text-decoration:none;font-weight:700;border:1.5px solid var(--hot);color:var(--hott);background:#fffaf2}
+.btn.main{background:var(--hot);color:#fff}
+dl{display:grid;grid-template-columns:8em 1fr;gap:8px 14px;margin:0}
+dt{color:#7a5a40}
+dd{margin:0}
+.box{margin:16px 0;padding:12px 16px;border-radius:14px;border:1.5px dashed #6b8e4e;background:#f1f5ea}
+.box.inv{border-color:#c49f2e;background:#fdf6e3}
+.note{font-size:14px;color:#7a5a40}
+ul.list{padding-left:1.2em}
+footer{margin-top:40px;border-top:1px solid var(--line);padding-top:14px;font-size:14px;color:#7a5a40}
+:focus-visible{outline:3px solid #3b2617;outline-offset:3px;border-radius:4px}
+.skip{position:absolute;left:-9999px}.skip:focus{left:12px;top:12px;z-index:9;background:#3b2617;color:#fff;padding:10px 16px;border-radius:10px}
+.crumb{font-size:14px;margin:0 0 10px;color:#7a5a40}
+.top a,.crumb a,footer a,.act a{display:inline-block;padding:6px 0}
+dd small{display:block;font-size:13px;color:#7a5a40;line-height:1.5}
+.open{margin:28px 0;padding:18px 20px 16px;border-radius:18px;background:#fbf6ec;border:1.5px solid #a0522d}
+.open h2{margin:0 0 4px}
+.open ul{list-style:none;margin:12px 0;padding:0;display:grid;gap:12px}
+.open li{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:2px 14px;padding-top:12px;border-top:1px solid var(--line)}
+.open li strong span{display:block;font-weight:500;font-size:13px}
+.open .y span{color:#4c5a24}.open .n span{color:#7a5a40}
+.open details{margin-top:8px}.open summary{cursor:pointer;font-weight:700;padding:8px 0}
+.sim{display:grid;gap:10px;padding:0;margin:0;list-style:none}
+.sim a{display:block;padding:12px 16px;border-radius:14px;background:#fbf6ec;border:1px solid var(--line);text-decoration:none;font-weight:700;color:var(--ink)}
+.sim a:hover{border-color:var(--hot)}.sim span{display:block;font-weight:400;font-size:14px;color:#7a5a40}
+.act{display:flex;flex-wrap:wrap;gap:4px 18px;margin:18px 0 0}
+dd,.open li div{overflow-wrap:anywhere}
+@media(max-width:520px){.wrap{padding:20px 16px 48px}h1{font-size:25px}dl{grid-template-columns:1fr;gap:2px}dt{margin-top:10px}.open li{grid-template-columns:1fr}.open li strong span{display:inline;margin-left:8px}.cta .btn{flex:1 1 40%;text-align:center}}
+@media print{.cta,.act,.sim,.skip{display:none}body{background:#fff}}
+</style><style>.tw{overflow-x:auto}table{border-collapse:collapse;width:100%}th,td{text-align:start;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}thead th{font-size:14px;color:#7a5a40}td:nth-child(2){white-space:nowrap}</style>
+</head><body><a class="skip" href="#main">跳到主要內容</a><div class="wrap">
+<header class="top"><a class="brand" href="../">島嶼善行</a><a href="./">主題整理</a></header>
+<main id="main"><p class="crumb"><a href="../">首頁</a> › <a href="./">主題整理</a></p><h1>資料從哪裡來</h1>
+<p class="lead">這個網站收錄 128 個公益團體。這一頁說明每項資料怎麼查、查到多少，還有哪些沒查到。</p>
+<h2>查到多少</h2><div class="tw"><table><thead><tr><th scope="col">項目</th><th scope="col">查到</th><th scope="col">怎麼算</th></tr></thead><tbody><tr><th scope="row">立案</th><td>123 / 128</td><td>內政部名冊序號、官網上的立案字號，或財政部清單上的統一編號，至少一項</td></tr><tr><th scope="row">公開勸募文號</th><td>48 / 128</td><td>官網上列出的文號，不代表目前仍在勸募期間</td></tr><tr><th scope="row">財報或捐款徵信頁</th><td>74 / 128</td><td>官網上有公開頁面；我們沒有審核內容</td></tr><tr><th scope="row">官網捐款頁</th><td>121 / 128</td><td>只收官網連過去的捐款頁</td></tr><tr><th scope="row">發票愛心碼</th><td>112 / 128</td><td>逐筆比對財政部清單</td></tr></tbody></table></div>
+<p class="note">沒查到，只表示我們還沒在公開資料裡找到，不代表團體有問題。</p>
+<h2>來源</h2><ul class="list">
+<li><strong>團體官網：</strong>簡介、地址、捐款頁、物資需求、財務資料、勸募文號。每個團體頁都寫了查證日期。</li>
+<li><strong><a href="https://data.gov.tw/dataset/13603" rel="noopener">內政部全國性人民團體名冊</a>：</strong>比對全國性協會的名稱和序號，51 個相符，比對日期 2027-01-02。地方性協會和基金會不在這份名冊裡。</li>
+<li><strong><a href="https://data.gov.tw/dataset/31868" rel="noopener">財政部受捐贈機關或團體捐贈碼清單</a>：</strong>比對愛心碼 112 個、統一編號 112 個，比對日期 2027-01-02。</li></ul>
+<h2>我們沒有做的事</h2><ul class="list"><li>不評分，也不排名。清單每天輪換順序，搜尋時才依關鍵字吻合程度排列。</li>
+<li>沒有審核財報內容，也沒有實地訪查。</li>
+<li>沒有辦法即時知道勸募文號是否到期，請到<a href="https://sasw.mohw.gov.tw/app39/" rel="noopener">衛福部公益勸募管理系統</a>查最新狀態。</li></ul>
+<h2>還在找資料的團體</h2><p>還沒找到可以對照的政府資料：<a href="../org/43.html">基隆市聾啞福利協進會</a>、<a href="../org/44.html">基隆市肢體新生協會</a>、<a href="../org/50.html">天主教若瑟社會福利基金會</a>、<a href="../org/64.html">彭婉如文教基金會</a>、<a href="../org/95.html">中華民國搜救總隊</a>。</p>
+<p>還沒找到線上捐款頁：<a href="../org/17.html">董氏基金會</a>、<a href="../org/22.html">中華民國紅十字會總會</a>、<a href="../org/23.html">中華基督教救助協會</a>、<a href="../org/26.html">中華民國荒野保護協會</a>、<a href="../org/30.html">台灣之心愛護動物協會</a>、<a href="../org/41.html">現代婦女教育基金會</a>、<a href="../org/86.html">台北市婦女救援社會福利事業基金會</a>。</p>
+<h2>最近查證</h2><ul class="list"><li><strong>2026-12-30</strong>　3 個：<a href="../org/19.html">台灣失智症協會</a>、<a href="../org/40.html">台灣搖尾巴友善動物協會</a>、<a href="../org/94.html">台灣懷生相信動物協會</a></li><li><strong>2026-12-27</strong>　8 個：<a href="../org/0.html">台灣兒童暨家庭扶助基金會</a>、<a href="../org/1.html">台灣世界展望會</a>、<a href="../org/2.html">中華民國兒童福利聯盟基金會</a>、<a href="../org/3.html">中華民國兒童癌症基金會</a>、<a href="../org/4.html">台灣早產兒基金會</a>、<a href="../org/6.html">天主教失智老人基金會</a>、<a href="../org/7.html">伊甸社會福利基金會</a>、<a href="../org/8.html">勵馨基金會</a></li><li><strong>2026-12-24</strong>　2 個：<a href="../org/5.html">弘道老人福利基金會</a>、<a href="../org/47.html">台灣石虎保育協會</a></li><li><strong>2026-12-20</strong>　115 個（第一批整理）</li></ul>
+<h2>發現錯誤</h2><p>請<a href="../#about">填意見表</a>或寄信到 <a href="mailto:contact@twislandgood.org">contact@twislandgood.org</a>，附上資料來源，我們查證後更新。</p></main>
+<footer>資料由島嶼善行整理，捐款前請到團體官網確認最新資訊。<a href="../guide/data.html">資料從哪裡來</a><br>
+<a href="../">回到地圖</a> · <a href="../org/">全部團體列表</a> · 申請收錄或更新資料：<a href="mailto:contact@twislandgood.org">contact@twislandgood.org</a> · 追蹤 <a href="https://www.threads.com/@twislandgood" rel="noopener">Threads @twislandgood</a></footer></div><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "6d94d6ad04ec4279b04513b9605f6251"}'></script></body></html>
